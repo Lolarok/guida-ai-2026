@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-11-28T15:58:26.388444+00:00",
-  "total": 4179,
+  "updated_at": "2026-11-29T16:00:34.823619+00:00",
+  "total": 4196,
   "tools": [
     {
       "name": "Cursor",
@@ -376,6 +376,288 @@
       "description_it": "Genera presentazioni da un prompt. Scegli lo stile, l'AI crea slide professionali. Alternativa AI a PowerPoint.",
       "rating": 3,
       "featured": false
+    },
+    {
+      "id": "70bdda095f0f",
+      "name": "Voice Cursor",
+      "url": "https://www.producthunt.com/products/voice-cursor",
+      "source": "Product Hunt AI (feed)",
+      "category": "audio",
+      "tags": [
+        "voice"
+      ],
+      "pricing": "Free tier",
+      "description_it": "Speak to your computer. It handles the rest\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-11-29T16:00:34.703392+00:00"
+    },
+    {
+      "id": "3f2f74d9036d",
+      "name": "Yalqen Browser",
+      "url": "https://www.producthunt.com/products/yalqen-browser",
+      "source": "Product Hunt AI (feed)",
+      "category": "coding",
+      "tags": [
+        "developer",
+        "dev"
+      ],
+      "pricing": "Free",
+      "description_it": "An open-source Arc alternative built for developers\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-11-29T16:00:34.703466+00:00"
+    },
+    {
+      "id": "dd19d1803965",
+      "name": "GLM",
+      "url": "https://www.producthunt.com/products/z-ai",
+      "source": "Product Hunt AI (feed)",
+      "category": "coding",
+      "tags": [
+        "coding"
+      ],
+      "pricing": "Free tier",
+      "description_it": "Z.ai's first loop transformer, built for coding\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-11-29T16:00:34.703516+00:00"
+    },
+    {
+      "id": "db309d415883",
+      "name": "Aide",
+      "url": "https://www.producthunt.com/products/aide-4",
+      "source": "Product Hunt AI (feed)",
+      "category": "coding",
+      "tags": [
+        "ide"
+      ],
+      "pricing": "Free tier",
+      "description_it": "Minimalist Activity Monitor for Mac\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-11-29T16:00:34.703591+00:00"
+    },
+    {
+      "id": "69f2e3811754",
+      "name": "Earth Now",
+      "url": "https://www.producthunt.com/products/earth-now",
+      "source": "Product Hunt AI (feed)",
+      "category": "immagini",
+      "tags": [
+        "art"
+      ],
+      "pricing": "Free tier",
+      "description_it": "The real Earth, right now, as your Mac's wallpaper\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-11-29T16:00:34.703637+00:00"
+    },
+    {
+      "id": "f05c31c2bc8d",
+      "name": "PostMount",
+      "url": "https://www.producthunt.com/products/postmount",
+      "source": "Product Hunt AI (feed)",
+      "category": "altro",
+      "tags": [],
+      "pricing": "Free tier",
+      "description_it": "IMAP, POP3 & SMTP for Legacy Apps on Microsoft 365\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-11-29T16:00:34.703674+00:00"
+    },
+    {
+      "id": "9e18bcb8a5f0",
+      "name": "ContentIn for Agents",
+      "url": "https://www.producthunt.com/products/contentin",
+      "source": "Product Hunt AI (feed)",
+      "category": "chat",
+      "tags": [
+        "chat",
+        "gpt",
+        "claude",
+        "agent",
+        "schedule"
+      ],
+      "pricing": "Free",
+      "description_it": "Schedule LinkedIn posts from Claude or ChatGPT, free\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-11-29T16:00:34.703723+00:00"
+    },
+    {
+      "id": "6951dc9d2de8",
+      "name": "AdsGroom",
+      "url": "https://www.producthunt.com/products/adsgroom",
+      "source": "Product Hunt AI (feed)",
+      "category": "ricerca",
+      "tags": [
+        "search",
+        "ad"
+      ],
+      "pricing": "Free tier",
+      "description_it": "Launch Meta & Google Search Ads with AI\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-11-29T16:00:34.703769+00:00"
+    },
+    {
+      "id": "0b126c8eb9cb",
+      "name": "Nashra",
+      "url": "https://www.producthunt.com/products/nashra-turn-followers-into-clients",
+      "source": "Product Hunt AI (feed)",
+      "category": "altro",
+      "tags": [],
+      "pricing": "Free tier",
+      "description_it": "A Hub to productize your expertise\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-11-29T16:00:34.703799+00:00"
+    },
+    {
+      "id": "e3bbd5b70674",
+      "name": "DissNation",
+      "url": "https://www.producthunt.com/products/dissnation",
+      "source": "Product Hunt AI (feed)",
+      "category": "altro",
+      "tags": [],
+      "pricing": "Free tier",
+      "description_it": "Archive of all diss tracks! And their hidden meaninngs...\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-11-29T16:00:34.703833+00:00"
+    },
+    {
+      "id": "3545a310ed7e",
+      "name": "mellow",
+      "url": "https://www.producthunt.com/products/mellow-9",
+      "source": "Product Hunt AI (feed)",
+      "category": "altro",
+      "tags": [],
+      "pricing": "Free tier",
+      "description_it": "Call AI friends and practice speaking 8 languages\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-11-29T16:00:34.703864+00:00"
+    },
+    {
+      "id": "e8acf44bf714",
+      "name": "Nextcloud Office Desktop",
+      "url": "https://www.producthunt.com/products/nextcloud",
+      "source": "Product Hunt AI (feed)",
+      "category": "altro",
+      "tags": [],
+      "pricing": "Free",
+      "description_it": "Europe's open-source alternative to Microsoft Office\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-11-29T16:00:34.703898+00:00"
+    },
+    {
+      "id": "e746bffce564",
+      "name": "Bobble.do",
+      "url": "https://www.producthunt.com/products/bobble-do",
+      "source": "Product Hunt AI (feed)",
+      "category": "marketing",
+      "tags": [
+        "ad"
+      ],
+      "pricing": "Free tier",
+      "description_it": "Every Mac deserves its own bobblehead\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-11-29T16:00:34.703939+00:00"
+    },
+    {
+      "id": "7f7440e39d95",
+      "name": "DeskVac",
+      "url": "https://www.producthunt.com/products/deskvac",
+      "source": "Product Hunt AI (feed)",
+      "category": "agent",
+      "tags": [
+        "bot"
+      ],
+      "pricing": "Free tier",
+      "description_it": "A robot vacuum that tidies your Mac desktop\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-11-29T16:00:34.703982+00:00"
+    },
+    {
+      "id": "d8b462d34099",
+      "name": "IconJar 3",
+      "url": "https://www.producthunt.com/products/iconjar",
+      "source": "Product Hunt AI (feed)",
+      "category": "immagini",
+      "tags": [
+        "icon",
+        "search"
+      ],
+      "pricing": "Free tier",
+      "description_it": "Every icon you own, in one searchable library on your Mac\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-11-29T16:00:34.704026+00:00"
+    },
+    {
+      "id": "117c3975b9e8",
+      "name": "Pulldog",
+      "url": "https://www.producthunt.com/products/pulldog",
+      "source": "Product Hunt AI (feed)",
+      "category": "altro",
+      "tags": [],
+      "pricing": "Free tier",
+      "description_it": "All your PRs. In your pocket.\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-11-29T16:00:34.704053+00:00"
+    },
+    {
+      "id": "0ef8d00aa398",
+      "name": "curlr",
+      "url": "https://www.producthunt.com/products/curlr",
+      "source": "Product Hunt AI (feed)",
+      "category": "coding",
+      "tags": [
+        "api",
+        "cli"
+      ],
+      "pricing": "Free tier",
+      "description_it": "Fast, keyboard-first API client for macOS, Windows and Linux\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-11-29T16:00:34.704095+00:00"
+    },
+    {
+      "id": "11f683fd1844",
+      "name": "Rudimate",
+      "url": "https://www.producthunt.com/products/rudimate",
+      "source": "Product Hunt AI (feed)",
+      "category": "produttività",
+      "tags": [
+        "note",
+        "ad"
+      ],
+      "pricing": "Free tier",
+      "description_it": "Generate drum grooves, read the notes, and play along\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-11-29T16:00:34.704140+00:00"
+    },
+    {
+      "id": "262b806a02f2",
+      "name": "Skillland",
+      "url": "https://www.producthunt.com/products/skillland",
+      "source": "Product Hunt AI (feed)",
+      "category": "agent",
+      "tags": [
+        "agent"
+      ],
+      "pricing": "Free tier",
+      "description_it": "Agent skills, scored before you install them\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-11-29T16:00:34.704183+00:00"
     },
     {
       "id": "96d7d8936d55",
@@ -26828,19 +27110,6 @@
       "discovered_at": "2026-08-27T18:08:49.308105+00:00"
     },
     {
-      "id": "dd19d1803965",
-      "name": "GLM",
-      "url": "https://www.producthunt.com/products/z-ai",
-      "source": "Product Hunt AI (feed)",
-      "category": "altro",
-      "tags": [],
-      "pricing": "Free tier",
-      "description_it": "The first natively multimodal model in GLM-5 series\n          \n          \n            Discussion\n            |\n            Link",
-      "rating": 2,
-      "featured": false,
-      "discovered_at": "2026-08-27T18:08:49.308159+00:00"
-    },
-    {
       "id": "de8a6dc0a053",
       "name": "Gemini 3.5 Transcribe",
       "url": "https://www.producthunt.com/products/gemini-3-5-transcribe",
@@ -40965,21 +41234,6 @@
       "rating": 2,
       "featured": false,
       "discovered_at": "2026-06-25T10:17:36.157846+00:00"
-    },
-    {
-      "id": "0b126c8eb9cb",
-      "name": "Nashra",
-      "url": "https://www.producthunt.com/products/nashra-turn-followers-into-clients",
-      "source": "Product Hunt AI (feed)",
-      "category": "coding",
-      "tags": [
-        "cli"
-      ],
-      "pricing": "Free tier",
-      "description_it": "Turn followers into clients.\n          \n          \n            Discussion\n            |\n            Link",
-      "rating": 2,
-      "featured": false,
-      "discovered_at": "2026-06-25T10:17:36.158054+00:00"
     },
     {
       "id": "4c437f342952",
