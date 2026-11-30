@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-11-29T16:00:34.823619+00:00",
-  "total": 4196,
+  "updated_at": "2026-11-30T19:57:53.960595+00:00",
+  "total": 4216,
   "tools": [
     {
       "name": "Cursor",
@@ -376,6 +376,312 @@
       "description_it": "Genera presentazioni da un prompt. Scegli lo stile, l'AI crea slide professionali. Alternativa AI a PowerPoint.",
       "rating": 3,
       "featured": false
+    },
+    {
+      "id": "f908f8bb0548",
+      "name": "fastn",
+      "url": "https://www.producthunt.com/products/fastn-ai",
+      "source": "Product Hunt AI (feed)",
+      "category": "agent",
+      "tags": [
+        "agent",
+        "integration"
+      ],
+      "pricing": "Free tier",
+      "description_it": "AI agents build integrations your customers can customize\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-11-30T19:57:53.662291+00:00"
+    },
+    {
+      "id": "b5e9e92e3c77",
+      "name": "Velocity CMS",
+      "url": "https://www.producthunt.com/products/velocity-cms",
+      "source": "Product Hunt AI (feed)",
+      "category": "produttività",
+      "tags": [
+        "crm"
+      ],
+      "pricing": "Free",
+      "description_it": "Open source CMS for Astro with on-page editing and a CRM\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-11-30T19:57:53.662362+00:00"
+    },
+    {
+      "id": "2d908fccbdec",
+      "name": "Stackpulse",
+      "url": "https://www.producthunt.com/products/stackpulse-2",
+      "source": "Product Hunt AI (feed)",
+      "category": "coding",
+      "tags": [
+        "git",
+        "github"
+      ],
+      "pricing": "Free tier",
+      "description_it": "Status of GitHub, AWS, Stripe and 9,700 more in one place\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-11-30T19:57:53.662413+00:00"
+    },
+    {
+      "id": "2b7b1036e3c2",
+      "name": "Trophy 2.0",
+      "url": "https://www.producthunt.com/products/trophy-1-0",
+      "source": "Product Hunt AI (feed)",
+      "category": "agent",
+      "tags": [
+        "agent",
+        "marketing"
+      ],
+      "pricing": "Free tier",
+      "description_it": "AI lifecycle marketing agents for consumer apps\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-11-30T19:57:53.662463+00:00"
+    },
+    {
+      "id": "b873a1d6aca5",
+      "name": "Episode",
+      "url": "https://www.producthunt.com/products/episode-2",
+      "source": "Product Hunt AI (feed)",
+      "category": "chat",
+      "tags": [
+        "claude"
+      ],
+      "pricing": "Free tier",
+      "description_it": "Import Claude or Figma pages and A/B test them live\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-11-30T19:57:53.662510+00:00"
+    },
+    {
+      "id": "b9599dad1cdf",
+      "name": "nullfar",
+      "url": "https://www.producthunt.com/products/nullfar",
+      "source": "Product Hunt AI (feed)",
+      "category": "coding",
+      "tags": [
+        "ide",
+        "video"
+      ],
+      "pricing": "Free tier",
+      "description_it": "Browser video calls over encrypted WebRTC with 0 setup\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-11-30T19:57:53.662556+00:00"
+    },
+    {
+      "id": "4540ab90e278",
+      "name": "AdCtrl",
+      "url": "https://www.producthunt.com/products/adctrl",
+      "source": "Product Hunt AI (feed)",
+      "category": "coding",
+      "tags": [
+        "ide",
+        "ad"
+      ],
+      "pricing": "Free tier",
+      "description_it": "The ad agency inside your AI.\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-11-30T19:57:53.662603+00:00"
+    },
+    {
+      "id": "6773161769ed",
+      "name": "Parallel AI for Google Ads",
+      "url": "https://www.producthunt.com/products/parallel-4",
+      "source": "Product Hunt AI (feed)",
+      "category": "marketing",
+      "tags": [
+        "ad",
+        "campaign"
+      ],
+      "pricing": "Free tier",
+      "description_it": "Stop burning ad spend. Audit, build & run campaigns safely\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-11-30T19:57:53.662657+00:00"
+    },
+    {
+      "id": "a9b1765c29dc",
+      "name": "MAI Cyber 2 Flash",
+      "url": "https://www.producthunt.com/products/mai-image-2-3",
+      "source": "Product Hunt AI (feed)",
+      "category": "altro",
+      "tags": [],
+      "pricing": "Free tier",
+      "description_it": "Microsoft’s low-cost security AI with a 1M-token context\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-11-30T19:57:53.662715+00:00"
+    },
+    {
+      "id": "f29482e0b283",
+      "name": "DeskFit",
+      "url": "https://www.producthunt.com/products/deskfit",
+      "source": "Product Hunt AI (feed)",
+      "category": "altro",
+      "tags": [],
+      "pricing": "Free tier",
+      "description_it": "Your AI movement alarm and accountability app\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-11-30T19:57:53.662747+00:00"
+    },
+    {
+      "id": "edcdaa6d3d8e",
+      "name": "AEOsome",
+      "url": "https://www.producthunt.com/products/aeosome",
+      "source": "Product Hunt AI (feed)",
+      "category": "altro",
+      "tags": [],
+      "pricing": "Free tier",
+      "description_it": "Helps stores get their products recommended by AI\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-11-30T19:57:53.662780+00:00"
+    },
+    {
+      "id": "44b2467f031f",
+      "name": "HeyArlo",
+      "url": "https://www.producthunt.com/products/heyarlo",
+      "source": "Product Hunt AI (feed)",
+      "category": "altro",
+      "tags": [],
+      "pricing": "Free tier",
+      "description_it": "Your app can now sell, demo and support itself\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-11-30T19:57:53.662810+00:00"
+    },
+    {
+      "id": "82ca033e828b",
+      "name": "SIGSHIP",
+      "url": "https://www.producthunt.com/products/sigship",
+      "source": "Product Hunt AI (feed)",
+      "category": "altro",
+      "tags": [],
+      "pricing": "Free tier",
+      "description_it": "The go/no-go check for AI-built apps\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-11-30T19:57:53.662839+00:00"
+    },
+    {
+      "id": "774f468f6ae9",
+      "name": "not24get.me",
+      "url": "https://www.producthunt.com/products/not24get",
+      "source": "Product Hunt AI (feed)",
+      "category": "ricerca",
+      "tags": [
+        "search",
+        "ad"
+      ],
+      "pricing": "Free tier",
+      "description_it": "Now with stored page copies, dead-link checks and AI search\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-11-30T19:57:53.662889+00:00"
+    },
+    {
+      "id": "38cb61c60f5f",
+      "name": "Nobody Knows My App",
+      "url": "https://www.producthunt.com/products/nobody-knows-my-app-nykma",
+      "source": "Product Hunt AI (feed)",
+      "category": "marketing",
+      "tags": [
+        "ad"
+      ],
+      "pricing": "Free tier",
+      "description_it": "The shortest way from an app to its ad\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-11-30T19:57:53.662933+00:00"
+    },
+    {
+      "id": "87efb5ddb64b",
+      "name": "August Cyber",
+      "url": "https://www.producthunt.com/products/august-cyber",
+      "source": "Product Hunt AI (feed)",
+      "category": "ricerca",
+      "tags": [
+        "find"
+      ],
+      "pricing": "Free tier",
+      "description_it": "Find and fix real security bugs in your software\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-11-30T19:57:53.662987+00:00"
+    },
+    {
+      "id": "0060a963e25e",
+      "name": "Kogvio 2.0",
+      "url": "https://www.producthunt.com/products/kogvio",
+      "source": "Product Hunt AI (feed)",
+      "category": "coding",
+      "tags": [
+        "ide",
+        "copilot"
+      ],
+      "pricing": "Free tier",
+      "description_it": "The System-Wide AI Vision Copilot\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-11-30T19:57:53.663028+00:00"
+    },
+    {
+      "id": "18a1b562a949",
+      "name": "CadYam",
+      "url": "https://www.producthunt.com/products/cadyam",
+      "source": "Product Hunt AI (feed)",
+      "category": "coding",
+      "tags": [
+        "ide",
+        "design",
+        "video",
+        "agent",
+        "ad"
+      ],
+      "pricing": "Free tier",
+      "description_it": "Design homes, fashion, videos, and more with your AI agent\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-11-30T19:57:53.663073+00:00"
+    },
+    {
+      "id": "c0458b4d4c3e",
+      "name": "Adject 3.0",
+      "url": "https://www.producthunt.com/products/adject",
+      "source": "Product Hunt AI (feed)",
+      "category": "immagini",
+      "tags": [
+        "visual",
+        "data",
+        "agent",
+        "ad"
+      ],
+      "pricing": "Free tier",
+      "description_it": "AI agent for product data, listings and visuals\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-11-30T19:57:53.663117+00:00"
+    },
+    {
+      "id": "fa294a90240f",
+      "name": "Fere AI 2.0",
+      "url": "https://www.producthunt.com/products/fere-ai",
+      "source": "Product Hunt AI (feed)",
+      "category": "agent",
+      "tags": [
+        "agent",
+        "ad"
+      ],
+      "pricing": "Free tier",
+      "description_it": "Pick an AI agent, fund it, and it trades for you 24/7\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-11-30T19:57:53.663162+00:00"
     },
     {
       "id": "70bdda095f0f",
