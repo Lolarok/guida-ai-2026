@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-11-30T19:57:53.960595+00:00",
-  "total": 4216,
+  "updated_at": "2026-12-02T03:57:16.174577+00:00",
+  "total": 4236,
   "tools": [
     {
       "name": "Cursor",
@@ -376,6 +376,308 @@
       "description_it": "Genera presentazioni da un prompt. Scegli lo stile, l'AI crea slide professionali. Alternativa AI a PowerPoint.",
       "rating": 3,
       "featured": false
+    },
+    {
+      "id": "0f732789aa51",
+      "name": "Upgaze",
+      "url": "https://www.producthunt.com/products/upgaze",
+      "source": "Product Hunt AI (feed)",
+      "category": "altro",
+      "tags": [],
+      "pricing": "Free tier",
+      "description_it": "A teleprompter in your MacBook's notch, right by the camera\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-02T03:57:16.025337+00:00"
+    },
+    {
+      "id": "a4c7e73cfa9f",
+      "name": "slsh.it",
+      "url": "https://www.producthunt.com/products/slsh-it",
+      "source": "Product Hunt AI (feed)",
+      "category": "altro",
+      "tags": [],
+      "pricing": "Free tier",
+      "description_it": "Link shortener with safety checks, private stats and backups\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-02T03:57:16.025410+00:00"
+    },
+    {
+      "id": "79d6e93d142a",
+      "name": "Chores with Friends",
+      "url": "https://www.producthunt.com/products/chores-with-friends",
+      "source": "Product Hunt AI (feed)",
+      "category": "altro",
+      "tags": [],
+      "pricing": "Free tier",
+      "description_it": "Call a friend while you clean\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-02T03:57:16.025465+00:00"
+    },
+    {
+      "id": "a8b9f79eb401",
+      "name": "DripRaven",
+      "url": "https://www.producthunt.com/products/dripraven",
+      "source": "Product Hunt AI (feed)",
+      "category": "marketing",
+      "tags": [
+        "ad",
+        "campaign"
+      ],
+      "pricing": "Free tier",
+      "description_it": "Run WhatsApp campaigns from the AI you already use\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-02T03:57:16.025542+00:00"
+    },
+    {
+      "id": "768caef825f9",
+      "name": "Responsly AI",
+      "url": "https://www.producthunt.com/products/responsly-ai",
+      "source": "Product Hunt AI (feed)",
+      "category": "altro",
+      "tags": [],
+      "pricing": "Free tier",
+      "description_it": "AI that replies to your Google reviews for you\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-02T03:57:16.025596+00:00"
+    },
+    {
+      "id": "529bf4751590",
+      "name": "Browser Layer",
+      "url": "https://www.producthunt.com/products/browser-layer",
+      "source": "Product Hunt AI (feed)",
+      "category": "coding",
+      "tags": [
+        "terminal",
+        "agent"
+      ],
+      "pricing": "Free tier",
+      "description_it": "A terminal browser for AI agents\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-02T03:57:16.025662+00:00"
+    },
+    {
+      "id": "d2fef03aada7",
+      "name": "le Music Replay ’26",
+      "url": "https://www.producthunt.com/products/apple",
+      "source": "Product Hunt AI (feed)",
+      "category": "musica",
+      "tags": [
+        "music"
+      ],
+      "pricing": "Free tier",
+      "description_it": "Your 2026 in music, and every year before it\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-02T03:57:16.025756+00:00"
+    },
+    {
+      "id": "c4bfe042852a",
+      "name": "Hope You Come",
+      "url": "https://www.producthunt.com/products/hope-you-come",
+      "source": "Product Hunt AI (feed)",
+      "category": "coding",
+      "tags": [
+        "cli"
+      ],
+      "pricing": "Free tier",
+      "description_it": "Beautiful event invitations in a few clicks or via MCP\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-02T03:57:16.025829+00:00"
+    },
+    {
+      "id": "584215dde24d",
+      "name": "AWS Quick Docs, Sheets & Slides",
+      "url": "https://www.producthunt.com/products/aws-quick-docs-sheets-slides",
+      "source": "Product Hunt AI (feed)",
+      "category": "coding",
+      "tags": [
+        "ide",
+        "slide"
+      ],
+      "pricing": "Free tier",
+      "description_it": "Amazon's AI-native alternative to Microsoft Office\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-02T03:57:16.025903+00:00"
+    },
+    {
+      "id": "f130f39799f5",
+      "name": "RELAI Agent Eval Loop",
+      "url": "https://www.producthunt.com/products/relai-agent-eval-loop",
+      "source": "Product Hunt AI (feed)",
+      "category": "coding",
+      "tags": [
+        "code",
+        "coding",
+        "agent"
+      ],
+      "pricing": "Free tier",
+      "description_it": "Make your coding agent measurably better at your codebase\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-02T03:57:16.025992+00:00"
+    },
+    {
+      "id": "597b8ac5f0b8",
+      "name": "One",
+      "url": "https://www.producthunt.com/products/one-11",
+      "source": "Product Hunt AI (feed)",
+      "category": "coding",
+      "tags": [
+        "rust",
+        "agent"
+      ],
+      "pricing": "Free tier",
+      "description_it": "The trust layer for AI agents\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-02T03:57:16.026056+00:00"
+    },
+    {
+      "id": "1ebf499371e6",
+      "name": "keypaste",
+      "url": "https://www.producthunt.com/products/keypaste-2",
+      "source": "Product Hunt AI (feed)",
+      "category": "agent",
+      "tags": [
+        "agent"
+      ],
+      "pricing": "Free tier",
+      "description_it": "Passwords, keys and AI agent access in one file you own\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-02T03:57:16.026125+00:00"
+    },
+    {
+      "id": "1c9968df156f",
+      "name": "Hexby.ai",
+      "url": "https://www.producthunt.com/products/hexby-ai",
+      "source": "Product Hunt AI (feed)",
+      "category": "coding",
+      "tags": [
+        "code",
+        "design",
+        "agent"
+      ],
+      "pricing": "Free tier",
+      "description_it": "Design directly in your codebase with your agents & team\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-02T03:57:16.026192+00:00"
+    },
+    {
+      "id": "07960ad27ed3",
+      "name": "Dear Santa",
+      "url": "https://www.producthunt.com/products/dear-santa-2",
+      "source": "Product Hunt AI (feed)",
+      "category": "coding",
+      "tags": [
+        "ide",
+        "video"
+      ],
+      "pricing": "Free tier",
+      "description_it": "Personalized Santa video that says your child's name\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-02T03:57:16.026264+00:00"
+    },
+    {
+      "id": "31ad07e4198d",
+      "name": "Xiaomi",
+      "url": "https://www.producthunt.com/products/xiaomi-lens-0",
+      "source": "Product Hunt AI (feed)",
+      "category": "altro",
+      "tags": [],
+      "pricing": "Free tier",
+      "description_it": "A 4B open model that points to objects at pixel level\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-02T03:57:16.026315+00:00"
+    },
+    {
+      "id": "9c68204a3ba8",
+      "name": "Bare Page",
+      "url": "https://www.producthunt.com/products/bare-page",
+      "source": "Product Hunt AI (feed)",
+      "category": "scrittura",
+      "tags": [
+        "write"
+      ],
+      "pricing": "Free tier",
+      "description_it": "One page for whatever you need to write down right now\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-02T03:57:16.026381+00:00"
+    },
+    {
+      "id": "48bd8f43a0ac",
+      "name": "QuickVOC",
+      "url": "https://www.producthunt.com/products/quickvoc",
+      "source": "Product Hunt AI (feed)",
+      "category": "chat",
+      "tags": [
+        "answer",
+        "agent",
+        "crm"
+      ],
+      "pricing": "Free tier",
+      "description_it": "The CRM with an AI agent that answers, follows up and calls\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-02T03:57:16.026448+00:00"
+    },
+    {
+      "id": "118bb2b344c2",
+      "name": "Obvious",
+      "url": "https://www.producthunt.com/products/obvious",
+      "source": "Product Hunt AI (feed)",
+      "category": "altro",
+      "tags": [],
+      "pricing": "Free tier",
+      "description_it": "Build your dream software factory\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-02T03:57:16.026495+00:00"
+    },
+    {
+      "id": "dae915c8d68c",
+      "name": "VideoGen ChatGPT Plugin",
+      "url": "https://www.producthunt.com/products/videogen",
+      "source": "Product Hunt AI (feed)",
+      "category": "chat",
+      "tags": [
+        "ide",
+        "chat",
+        "gpt",
+        "video"
+      ],
+      "pricing": "Free tier",
+      "description_it": "Generate and edit videos in ChatGPT; ChatGPT video generator\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-02T03:57:16.026568+00:00"
+    },
+    {
+      "id": "2657932cac25",
+      "name": "StandBy Mode Pro 2",
+      "url": "https://www.producthunt.com/products/standby-mode-pro",
+      "source": "Product Hunt AI (feed)",
+      "category": "coding",
+      "tags": [
+        "ide"
+      ],
+      "pricing": "Free tier",
+      "description_it": "Your charging Android as a bedside clock, now with alarms\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-02T03:57:16.026638+00:00"
     },
     {
       "id": "f908f8bb0548",
