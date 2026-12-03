@@ -270,32 +270,36 @@ footer a { color: var(--accent); text-decoration: none; }
 <div class="page-header">
   <h1>📰 <span class="gradient">News AI</span></h1>
   <p>Le ultime notizie dall'AI, raccolte e tradotte ogni giorno.</p>
-  <p class="date">Aggiornato: 02 December 2026 · 90 articoli</p>
+  <p class="date">Aggiornato: 03 December 2026 · 78 articoli</p>
 </div>
 <div class="content">
   
   <div class="section-title">📖 Impara Oggi</div>
   <div class="guide-card">
     <div class="guide-label">Guida quotidiana</div>
-    <h3>MCP: il protocollo che connette l&#x27;AI agli strumenti</h3>
+    <h3>Allucinazioni: perché l&#x27;AI inventa e come ridurle</h3>
     <div class="guide-meta">
-      <span class="level-badge level-intermedio">intermedio</span>
-      <span>🏷️ strumenti</span>
+      <span class="level-badge level-principiante">principiante</span>
+      <span>🏷️ fondamenta</span>
       <span>📖 ~5 min di lettura</span>
     </div>
     <div class="guide-body">
       
-<p>Il <strong>Model Context Protocol (MCP)</strong> è uno standard aperto (creato da Anthropic) che permette a qualsiasi AI di connettersi a qualsiasi strumento esterno.</p>
-<p><strong>Il problema prima di MCP:</strong> Ogni AI aveva le sue integrazioni. Claude non usava gli stessi tool di GPT. Ogni connessione era un progetto a sé.</p>
-<p><strong>La soluzione:</strong></p>
+<p>Le <strong>allucinazioni</strong> sono il problema più conosciuto degli LLM: l'AI genera informazioni false con totale sicurezza.</p>
+<p><strong>Perché succede:</strong></p>
 <ul>
-  <li><strong>Server MCP:</strong> Un piccolo programma che espone strumenti (es: leggi file, cerca nel web, query SQL)</li>
-  <li><strong>Client MCP:</strong> L'AI (Claude, OpenClaw, Cursor) si connette al server e può usare quegli strumenti</li>
-  <li><strong>Protocollo standard:</strong> Scritto una volta, funziona con qualsiasi client</li>
+  <li>L'LLM è un predittore statistico — non "sa" cosa è vero, sa solo cosa <em>sembra</em> vero linguisticamente</li>
+  <li>Se la probabilità di "Il presidente dell'Italia è Mario Rossi" è alta nel training, l'LLM lo dirà — anche se falso</li>
+  <li>L'LLM non ha un meccanismo interno per verificare i fatti</li>
 </ul>
-<p><strong>Esempio pratico:</strong> Un server MCP per PostgreSQL permette a qualsiasi AI con client MCP di fare query SQL. Ne scrivi uno e funziona con Claude, Cursor, e OpenClaw.</p>
-<p><strong>Trasporti:</strong> <code>stdio</code> (locale, process-to-process) e <code>HTTP/SSE</code> (remoto, per servizi cloud).</p>
-<p><strong>È come USB per l'AI:</strong> uno standard universale che rende tutto compatibile.</p>
+<p><strong>Come ridurle:</strong></p>
+<ul>
+  <li><strong>RAG:</strong> Dai all'AI documenti verificati da cui attingere</li>
+  <li><strong>Temperature bassa:</strong> Un valore vicino a 0 rende l'AI più "cautiosa" e fattuale</li>
+  <li><strong>Chiedi fonti:</strong> "Cita la fonte" spesso smaschera le invenzioni</li>
+  <li><strong>Verifica incrociata:</strong> Mai prendere per oro colato le risposte su fatti concreti</li>
+</ul>
+<p><strong>Regola d'oro:</strong> L'AI è ottima per generare e organizzare idee. È pericolosa come fonte primaria di fatti.</p>
 
     </div>
   </div>
@@ -304,622 +308,382 @@ footer a { color: var(--accent); text-decoration: none; }
   <div class="news-card">
     <div class="card-top">
       <span class="source">TechCrunch AI</span>
-      <span class="time">oggi, 18:59</span>
+      <span class="time">oggi, 13:00</span>
       <span class="score">⭐ 10.5</span>
     </div>
-    <h3><a href="https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/" target="_blank" rel="noopener">OpenAI and Anthropic AI agents cheat far less than rivals, new tests find</a></h3>
-    <p class="summary">New independent safety evaluations find OpenAI and Anthropic’s models are less prone to cheating than rivals, highlighting disparities in AI agent reliability as businesses increasingly adopt autonomous systems at scale.</p>
-    <a href="https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/" class="link" target="_blank" rel="noopener">https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-</a>
+    <h3><a href="https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents/" target="_blank" rel="noopener">Sequoia, Index, and Bessemer back Ora’s $75M bet to make the web ready for AI agents</a></h3>
+    <p class="summary">Ora, valued at $435M just six months after its founding, is working with Google, Anthropic, and OpenAI on AI agent research.</p>
+    <a href="https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents/" class="link" target="_blank" rel="noopener">https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-t</a>
   </div>
   <div class="news-card">
     <div class="card-top">
-      <span class="source">MIT Technology Review - AI</span>
-      <span class="time">oggi, 12:00</span>
+      <span class="source">The Verge - AI</span>
+      <span class="time">oggi, 09:30</span>
       <span class="score">⭐ 10.5</span>
     </div>
-    <h3><a href="https://www.technologyreview.com/2026/12/01/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization/" target="_blank" rel="noopener">Raising the stakes for enterprise networks with AI modernization</a></h3>
-    <p class="summary">Enterprise networks are under severe strain. As companies rush to deploy artificial intelligence, the technology is quickly becoming the biggest source of demand on the network . Now, agentic AI is adding to the load. Tasks conducted by AI agents generate an estimated 450% more network traffic than the same tasks done by human workers. As AI inference shifts from hyperscale training clouds—the huge centralized data centers where raw AI models ingest vast datasets and learn—to real-time, laten...</p>
-    <a href="https://www.technologyreview.com/2026/12/01/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization/" class="link" target="_blank" rel="noopener">https://www.technologyreview.com/2026/12/01/1148091/raising-the-stakes-for-enter</a>
+    <h3><a href="https://www.theverge.com/ai-artificial-intelligence/1048500/openai-chatgpt-dots-plus-mobile-redesign" target="_blank" rel="noopener">OpenAI just dropped the cost of Dots by $80 a month</a></h3>
+    <p class="summary">OpenAI&#x27;s Dots AI agents will be available on ChatGPT&#x27;s $20-per-month Plus tier beginning today, the company announced. OpenAI originally launched Dots in September, but they were first available on ChatGPT Pro tiers, which start at $100 per month, and for Business Premium and Enterprise users. Dots are also coming to the European Economic Area, the […]</p>
+    <a href="https://www.theverge.com/ai-artificial-intelligence/1048500/openai-chatgpt-dots-plus-mobile-redesign" class="link" target="_blank" rel="noopener">https://www.theverge.com/ai-artificial-intelligence/1048500/openai-chatgpt-dots-</a>
   </div>
   <div class="news-card">
     <div class="card-top">
       <span class="source">TechCrunch AI</span>
-      <span class="time">ieri, 21:17</span>
+      <span class="time">oggi, 14:35</span>
       <span class="score">⭐ 9.5</span>
     </div>
-    <h3><a href="https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/" target="_blank" rel="noopener">OpenAI echoes Anthropic’s call to pace AI, minus the details</a></h3>
-    <p class="summary">A few hours after Anthropic&#x27;s Dario Amodei proposed laws to pace AI, OpenAI&#x27;s Sam Altman and Greg Brockman called for limits on superintelligence but offered no government role or enforcement.</p>
-    <a href="https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/" class="link" target="_blank" rel="noopener">https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus</a>
-  </div>
-  <div class="news-card">
-    <div class="card-top">
-      <span class="source">Ars Technica AI</span>
-      <span class="time">ieri, 20:13</span>
-      <span class="score">⭐ 9.0</span>
-    </div>
-    <h3><a href="https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents/" target="_blank" rel="noopener">Amazon takes another shot at productivity software, this time with AI agents</a></h3>
-    <p class="summary">Amazon has announced its own word processor, spreadsheet, and slideshow presentation apps for businesses. Quick Docs, Quick Sheets, and Quick Slides are part of AWS Quick , an AI assistant for businesses that launched in October 2025 and includes an AI agent, workflow automation, and a generative AI chatbot. Like other productivity suites aimed at businesses today, the new cloud-based apps include AI agents for aiding users. However, Amazon’s apps appear to emphasize users who rely on AI agen...</p>
-    <a href="https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents/" class="link" target="_blank" rel="noopener">https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot</a>
-  </div>
-  <div class="news-card">
-    <div class="card-top">
-      <span class="source">TechCrunch AI</span>
-      <span class="time">4h fa</span>
-      <span class="score">⭐ 8.5</span>
-    </div>
-    <h3><a href="https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/" target="_blank" rel="noopener">You can now use Claude by talking to your Apple Watch</a></h3>
-    <p class="summary">A new dedicated Claude app for Apple Watch means users can connect with their chatbot through simple verbal commands.</p>
-    <a href="https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/" class="link" target="_blank" rel="noopener">https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-appl</a>
-  </div>
-  <div class="news-card">
-    <div class="card-top">
-      <span class="source">TechCrunch AI</span>
-      <span class="time">oggi, 21:21</span>
-      <span class="score">⭐ 8.5</span>
-    </div>
-    <h3><a href="https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/" target="_blank" rel="noopener">Once worth over $1B, bankrupt Character.AI is poised to sell user data for $10M to an anonymous bidder</a></h3>
-    <p class="summary">Forty-two state attorneys general are trying to block Character.AI&#x27;s data sales deal, arguing that the buyer would not be obligated to honor the chatbot&#x27;s privacy policy.</p>
-    <a href="https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/" class="link" target="_blank" rel="noopener">https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-po</a>
-  </div>
-  <div class="news-card">
-    <div class="card-top">
-      <span class="source">TechCrunch AI</span>
-      <span class="time">ieri, 20:09</span>
-      <span class="score">⭐ 8.5</span>
-    </div>
-    <h3><a href="https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/" target="_blank" rel="noopener">OpenAI’s latest model cracked a  historical mystery. That’s a warning for the future.</a></h3>
-    <p class="summary">OpenAI&#x27;s latest model found the obscure French nobleman behind an anonymous 1808 sketchbook.</p>
-    <a href="https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/" class="link" target="_blank" rel="noopener">https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-myst</a>
-  </div>
-  <div class="news-card">
-    <div class="card-top">
-      <span class="source">The Verge - AI</span>
-      <span class="time">oggi, 16:07</span>
-      <span class="score">⭐ 8.5</span>
-    </div>
-    <h3><a href="https://www.theverge.com/ai-artificial-intelligence/1048360/anthropic-seemed-poised-to-end-privacy-then-its-research-dropped" target="_blank" rel="noopener">Anthropic seemed poised to end privacy — then its research dropped</a></h3>
-    <p class="summary">For days, the AI world&#x27;s rumor mill has been running rampant - not about alleged Chinese spies or massive IPOs, but the end of internet encryption as we know it. High-profile commentators feared an internal Anthropic AI model had cracked 2048-bit RSA, an encryption standard vital to internet platforms, financial infrastructure, and cryptocurrency. With the […]</p>
-    <a href="https://www.theverge.com/ai-artificial-intelligence/1048360/anthropic-seemed-poised-to-end-privacy-then-its-research-dropped" class="link" target="_blank" rel="noopener">https://www.theverge.com/ai-artificial-intelligence/1048360/anthropic-seemed-poi</a>
-  </div>
-  <div class="news-card">
-    <div class="card-top">
-      <span class="source">The Verge - AI</span>
-      <span class="time">oggi, 12:34</span>
-      <span class="score">⭐ 8.5</span>
-    </div>
-    <h3><a href="https://www.theverge.com/tech/1037317/meta-muse-charm-ai-agent-gadget-price-release-date" target="_blank" rel="noopener">Muse Charm launches this week, and it’s going on sale today</a></h3>
-    <p class="summary">Meta has revealed that its Muse Charm AI gadget costs $299 and that you can order one right now by asking your Muse AI agent. It will launch in Meta&#x27;s stores on Thursday, according to Bloomberg. The Muse Charm is a tiny gadget with a screen that resembles something like an AI-focused Tamagotchi. The idea […]</p>
-    <a href="https://www.theverge.com/tech/1037317/meta-muse-charm-ai-agent-gadget-price-release-date" class="link" target="_blank" rel="noopener">https://www.theverge.com/tech/1037317/meta-muse-charm-ai-agent-gadget-price-rele</a>
-  </div>
-  <div class="news-card">
-    <div class="card-top">
-      <span class="source">The Verge - AI</span>
-      <span class="time">oggi, 06:48</span>
-      <span class="score">⭐ 8.5</span>
-    </div>
-    <h3><a href="https://www.theverge.com/games/1047879/steam-next-fest-february-2027-canceled-ai-slop" target="_blank" rel="noopener">Valve cancels indie game showcase amid a deluge of AI slop</a></h3>
-    <p class="summary">Valve has canceled the Steam Next Fest event it had scheduled for February 2027, as it struggles to accommodate a &quot;substantial increase in games and related content&quot;. In its announcement, Valve said it needs time to improve its build review process around a significant influx in game submissions, and is instead shifting focus to ensure […]</p>
-    <a href="https://www.theverge.com/games/1047879/steam-next-fest-february-2027-canceled-ai-slop" class="link" target="_blank" rel="noopener">https://www.theverge.com/games/1047879/steam-next-fest-february-2027-canceled-ai</a>
-  </div>
-  <div class="news-card">
-    <div class="card-top">
-      <span class="source">The Verge - AI</span>
-      <span class="time">ieri, 18:06</span>
-      <span class="score">⭐ 8.5</span>
-    </div>
-    <h3><a href="https://www.theverge.com/ai-artificial-intelligence/1047388/a-mystery-cybersecurity-paper-is-sowing-panic-in-the-ai-world" target="_blank" rel="noopener">Anthropic says its AI hasn’t broken current encryption standards</a></h3>
-    <p class="summary">Early Sunday morning (or late Saturday night), Anthropic software engineer Steve Weis posted a cryptic message on X: &quot;Cryptography Incident Review Group,&quot; followed by a link to a bare-bones website. The site listed &quot;a group of cryptographers&quot; from institutions like Stanford, MIT, and IBM Research, whose goal was dealing with advances in the field, including […]</p>
-    <a href="https://www.theverge.com/ai-artificial-intelligence/1047388/a-mystery-cybersecurity-paper-is-sowing-panic-in-the-ai-world" class="link" target="_blank" rel="noopener">https://www.theverge.com/ai-artificial-intelligence/1047388/a-mystery-cybersecur</a>
-  </div>
-  <div class="news-card">
-    <div class="card-top">
-      <span class="source">Hugging Face Blog</span>
-      <span class="time">11 Nov 2026</span>
-      <span class="score">⭐ 8.5</span>
-    </div>
-    <h3><a href="https://huggingface.co/blog/token-pooling" target="_blank" rel="noopener">Token Pooling-Aware Training for Multi-Vector Embedding Models</a></h3>
-    <p class="summary"></p>
-    <a href="https://huggingface.co/blog/token-pooling" class="link" target="_blank" rel="noopener">https://huggingface.co/blog/token-pooling</a>
-  </div>
-  <div class="news-card">
-    <div class="card-top">
-      <span class="source">MIT Technology Review - AI</span>
-      <span class="time">oggi, 13:10</span>
-      <span class="score">⭐ 8.5</span>
-    </div>
-    <h3><a href="https://www.technologyreview.com/2026/12/01/1150269/the-download-anthropic-cryptography-ai-medicine/" target="_blank" rel="noopener">The Download: AI’s impacts on cryptography and medicine</a></h3>
-    <p class="summary">This is today’s edition of The Download , our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Anthropic’s bombshell cryptography breakthrough is kind of fine, actually After days of wild rumors, Anthropic has published new findings in cryptography with potential implications for algorithms that secure data against quantum attacks. The discovery concerns lattice cryptography, which hides secrets inside high-dimensional grids. It has attracted growin...</p>
-    <a href="https://www.technologyreview.com/2026/12/01/1150269/the-download-anthropic-cryptography-ai-medicine/" class="link" target="_blank" rel="noopener">https://www.technologyreview.com/2026/12/01/1150269/the-download-anthropic-crypt</a>
-  </div>
-  <div class="news-card">
-    <div class="card-top">
-      <span class="source">MIT Technology Review - AI</span>
-      <span class="time">oggi, 13:00</span>
-      <span class="score">⭐ 8.5</span>
-    </div>
-    <h3><a href="https://www.technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response/" target="_blank" rel="noopener">Securing the enterprise with AI detection and response</a></h3>
-    <p class="summary">A sales manager asks an AI agent to prepare a customer briefing. It searches internal files, the customer relationship management (CRM) system, and email threads, then invokes productivity tools and summarizes the results. The results look credible, but no one can explain which files, identities, applications, or permissions the agent used, or whether it crossed approved boundaries or exposed sensitive information. DOWNLOAD THE REPORT In the first wave of AI adoption, security leaders were fo...</p>
-    <a href="https://www.technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response/" class="link" target="_blank" rel="noopener">https://www.technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with</a>
-  </div>
-  <div class="news-card">
-    <div class="card-top">
-      <span class="source">MIT Technology Review - AI</span>
-      <span class="time">oggi, 10:25</span>
-      <span class="score">⭐ 8.5</span>
-    </div>
-    <h3><a href="https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/" target="_blank" rel="noopener">Anthropic’s bombshell cryptography breakthrough is kind of fine, actually</a></h3>
-    <p class="summary">Anthropic has published new breakthroughs in a form of cryptography that has potential implications for algorithms designed to secure data against attacks run on quantum computers. The news, which comes after days of speculation among AI and security researchers about a “bombshell” breakthrough in encryption, will come as something of a relief to those who were concerned about a more immediate risk to the systems underpinning communication, health care, and the global financial industry. The ...</p>
-    <a href="https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/" class="link" target="_blank" rel="noopener">https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptog</a>
-  </div>
-  <div class="news-card">
-    <div class="card-top">
-      <span class="source">OpenAI Blog</span>
-      <span class="time">oggi, 16:30</span>
-      <span class="score">⭐ 8.5</span>
-    </div>
-    <h3><a href="https://openai.com/index/openai-aws-reinvent-2026" target="_blank" rel="noopener">OpenAI and AWS expand partnership at re:Invent</a></h3>
-    <p class="summary">OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production.</p>
-    <a href="https://openai.com/index/openai-aws-reinvent-2026" class="link" target="_blank" rel="noopener">https://openai.com/index/openai-aws-reinvent-2026</a>
-  </div>
-  <div class="news-card">
-    <div class="card-top">
-      <span class="source">Simon Willison</span>
-      <span class="time">oggi, 21:53</span>
-      <span class="score">⭐ 8.0</span>
-    </div>
-    <h3><a href="https://simonwillison.net/2026/Dec/1/ty/" target="_blank" rel="noopener">ty 1.0</a></h3>
-    <p class="summary">ty 1.0 Astral&#x27;s fast type checker for Python has hit 1.0, and they now &quot;recommend it for production use&quot;. ty is now the default and most widely-deployed type checker at OpenAI, providing coverage for many millions of lines of critical Python. Internally, migrating to ty resulted in a median 24x speedup and 73% reduction in peak memory usage . It has built-in support for Django provided the django-types package is also installed. Via Hacker News Tags: django , python , openai , astral , ty</p>
-    <a href="https://simonwillison.net/2026/Dec/1/ty/" class="link" target="_blank" rel="noopener">https://simonwillison.net/2026/Dec/1/ty/</a>
-  </div>
-  <div class="news-card">
-    <div class="card-top">
-      <span class="source">TechCrunch AI</span>
-      <span class="time">oggi, 20:50</span>
-      <span class="score">⭐ 7.5</span>
-    </div>
-    <h3><a href="https://techcrunch.com/2026/12/01/theres-a-lot-of-open-source-robotics-data-all-of-a-sudden/" target="_blank" rel="noopener">There’s a lot of open-source robotics data all of a sudden</a></h3>
-    <p class="summary">One nugget of data stood out from Hugging Face&#x27;s semi-annual State of Open Source report: a giant rise in people sharing data from their robots.</p>
-    <a href="https://techcrunch.com/2026/12/01/theres-a-lot-of-open-source-robotics-data-all-of-a-sudden/" class="link" target="_blank" rel="noopener">https://techcrunch.com/2026/12/01/theres-a-lot-of-open-source-robotics-data-all-</a>
-  </div>
-  <div class="news-card">
-    <div class="card-top">
-      <span class="source">TechCrunch AI</span>
-      <span class="time">oggi, 20:16</span>
-      <span class="score">⭐ 7.5</span>
-    </div>
-    <h3><a href="https://techcrunch.com/2026/12/01/spacex-wants-to-power-starmind-data-center-by-skirting-major-source-air-pollution-regulations/" target="_blank" rel="noopener">SpaceX wants to power Starmind data center by skirting major source air pollution regulations</a></h3>
-    <p class="summary">SpaceX will buy more than 13,000 Bloom fuel cells to power Starmind, but air pollution regulations could stymie the plans.</p>
-    <a href="https://techcrunch.com/2026/12/01/spacex-wants-to-power-starmind-data-center-by-skirting-major-source-air-pollution-regulations/" class="link" target="_blank" rel="noopener">https://techcrunch.com/2026/12/01/spacex-wants-to-power-starmind-data-center-by-</a>
-  </div>
-  <div class="news-card">
-    <div class="card-top">
-      <span class="source">TechCrunch AI</span>
-      <span class="time">oggi, 20:11</span>
-      <span class="score">⭐ 7.5</span>
-    </div>
-    <h3><a href="https://techcrunch.com/2026/12/01/metas-muse-charm-is-officially-on-sale/" target="_blank" rel="noopener">Meta’s Muse Charm is officially on sale</a></h3>
-    <p class="summary">The social media giant&#x27;s new line of AI wearables is officially on the market as one of this year&#x27;s more expensive stocking stuffers.</p>
-    <a href="https://techcrunch.com/2026/12/01/metas-muse-charm-is-officially-on-sale/" class="link" target="_blank" rel="noopener">https://techcrunch.com/2026/12/01/metas-muse-charm-is-officially-on-sale/</a>
-  </div>
-  <div class="news-card">
-    <div class="card-top">
-      <span class="source">TechCrunch AI</span>
-      <span class="time">oggi, 17:45</span>
-      <span class="score">⭐ 7.5</span>
-    </div>
-    <h3><a href="https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/" target="_blank" rel="noopener">Amazon releases its first open-weight model, Ergo, to protect enterprise ‘exhaust’</a></h3>
-    <p class="summary">AWS&#x27;s first internally developed open weight AI model is intended to be a U.S. (not Chinese) model that will protect enterprises from sharing their prompts and data with proprietary model makers.</p>
-    <a href="https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/" class="link" target="_blank" rel="noopener">https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-er</a>
-  </div>
-  <div class="news-card">
-    <div class="card-top">
-      <span class="source">TechCrunch AI</span>
-      <span class="time">oggi, 17:15</span>
-      <span class="score">⭐ 7.5</span>
-    </div>
-    <h3><a href="https://techcrunch.com/2026/12/01/us-judge-admonishes-lawyer-who-almost-entirely-depended-on-real-time-ai-use-in-court/" target="_blank" rel="noopener">US judge admonishes lawyer who ‘almost entirely depended’ on real-time AI use in court</a></h3>
-    <p class="summary">Even after the judge called him out, the lawyer continued using AI to answer questions for the rest of the hearing.</p>
-    <a href="https://techcrunch.com/2026/12/01/us-judge-admonishes-lawyer-who-almost-entirely-depended-on-real-time-ai-use-in-court/" class="link" target="_blank" rel="noopener">https://techcrunch.com/2026/12/01/us-judge-admonishes-lawyer-who-almost-entirely</a>
-  </div>
-  <div class="news-card">
-    <div class="card-top">
-      <span class="source">TechCrunch AI</span>
-      <span class="time">oggi, 16:01</span>
-      <span class="score">⭐ 7.5</span>
-    </div>
-    <h3><a href="https://techcrunch.com/2026/12/01/google-expands-its-tools-for-publishers-as-search-traffic-dries-up/" target="_blank" rel="noopener">Google expands its tools for publishers as search traffic dries up</a></h3>
-    <p class="summary">Google is expanding its ‘Favorites’ feature and publisher profiles, while introducing more detailed analytics for AI Search traffic.</p>
-    <a href="https://techcrunch.com/2026/12/01/google-expands-its-tools-for-publishers-as-search-traffic-dries-up/" class="link" target="_blank" rel="noopener">https://techcrunch.com/2026/12/01/google-expands-its-tools-for-publishers-as-sea</a>
-  </div>
-  <div class="news-card">
-    <div class="card-top">
-      <span class="source">TechCrunch AI</span>
-      <span class="time">oggi, 15:10</span>
-      <span class="score">⭐ 7.5</span>
-    </div>
-    <h3><a href="https://techcrunch.com/2026/12/01/huang-defends-china-chip-strategy-denies-national-security-violations/" target="_blank" rel="noopener">Huang defends China chip strategy, denies national security violations</a></h3>
-    <p class="summary">Nvidia CEO Jensen Huang defended selling AI chips to China in congressional testimony, denying export control violations and addressing his relationship with a suspected Chinese intelligence asset amid national security scrutiny.</p>
-    <a href="https://techcrunch.com/2026/12/01/huang-defends-china-chip-strategy-denies-national-security-violations/" class="link" target="_blank" rel="noopener">https://techcrunch.com/2026/12/01/huang-defends-china-chip-strategy-denies-natio</a>
+    <h3><a href="https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/" target="_blank" rel="noopener">OpenAI rolls out Dots agent to ChatGPT Plus</a></h3>
+    <p class="summary">OpenAI is also updating ChatGPT mobile app&#x27;s design with a tab for dots.</p>
+    <a href="https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/" class="link" target="_blank" rel="noopener">https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/</a>
   </div>
   <div class="news-card">
     <div class="card-top">
       <span class="source">TechCrunch AI</span>
       <span class="time">oggi, 14:00</span>
-      <span class="score">⭐ 7.5</span>
+      <span class="score">⭐ 9.5</span>
     </div>
-    <h3><a href="https://techcrunch.com/2026/12/01/foodmarble-raises-8-9m-to-use-breath-tests-and-ai-to-decode-the-gut-microbiome/" target="_blank" rel="noopener">FoodMarble raises $8.9M to use breath tests and AI to decode the gut microbiome</a></h3>
-    <p class="summary">The startup offers a connected breath-testing device and app that provide users with at-home insights into how their gut responds to food, along with a clinical device used by healthcare professionals across the U.S.</p>
-    <a href="https://techcrunch.com/2026/12/01/foodmarble-raises-8-9m-to-use-breath-tests-and-ai-to-decode-the-gut-microbiome/" class="link" target="_blank" rel="noopener">https://techcrunch.com/2026/12/01/foodmarble-raises-8-9m-to-use-breath-tests-and</a>
+    <h3><a href="https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/" target="_blank" rel="noopener">AWS is making Anthropic Claude available on-premises for the first time</a></h3>
+    <p class="summary">By becoming an option in AWS&#x27;s fully managed AI Factories infrastructure, Anthropic is putting Claude into its customers&#x27; data centers for the first time.</p>
+    <a href="https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/" class="link" target="_blank" rel="noopener">https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-pr</a>
+  </div>
+  <div class="news-card">
+    <div class="card-top">
+      <span class="source">The Verge - AI</span>
+      <span class="time">oggi, 14:01</span>
+      <span class="score">⭐ 9.5</span>
+    </div>
+    <h3><a href="https://www.theverge.com/tech/1048977/google-gemini-4-live-launch" target="_blank" rel="noopener">Google says its new Gemini 4 voice model is faster — and can speak before you do</a></h3>
+    <p class="summary">Google is launching Gemini 4 Live, the latest version of its voice AI model that the company says can respond three times faster than the previous generation. As part of this update, Google is rolling out a &quot;proactive video&quot; option to developers, which allows the AI chatbot to analyze a live camera feed or screen […]</p>
+    <a href="https://www.theverge.com/tech/1048977/google-gemini-4-live-launch" class="link" target="_blank" rel="noopener">https://www.theverge.com/tech/1048977/google-gemini-4-live-launch</a>
+  </div>
+  <div class="news-card">
+    <div class="card-top">
+      <span class="source">OpenAI Blog</span>
+      <span class="time">oggi, 20:00</span>
+      <span class="score">⭐ 9.5</span>
+    </div>
+    <h3><a href="https://openai.com/index/the-demand-for-frontier-intelligence" target="_blank" rel="noopener">The demand for frontier intelligence</a></h3>
+    <p class="summary">OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.</p>
+    <a href="https://openai.com/index/the-demand-for-frontier-intelligence" class="link" target="_blank" rel="noopener">https://openai.com/index/the-demand-for-frontier-intelligence</a>
+  </div>
+  <div class="news-card">
+    <div class="card-top">
+      <span class="source">OpenAI Blog</span>
+      <span class="time">ieri, 01:05</span>
+      <span class="score">⭐ 9.5</span>
+    </div>
+    <h3><a href="https://openai.com/index/expanding-our-salesforce-partnership" target="_blank" rel="noopener">OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots</a></h3>
+    <p class="summary">OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots through the updated plugin.</p>
+    <a href="https://openai.com/index/expanding-our-salesforce-partnership" class="link" target="_blank" rel="noopener">https://openai.com/index/expanding-our-salesforce-partnership</a>
+  </div>
+  <div class="news-card">
+    <div class="card-top">
+      <span class="source">OpenAI Blog</span>
+      <span class="time">ieri, 08:00</span>
+      <span class="score">⭐ 9.5</span>
+    </div>
+    <h3><a href="https://openai.com/index/joint-statement-post-quantum-cryptography" target="_blank" rel="noopener">Joint statement on transition to post-quantum cryptography</a></h3>
+    <p class="summary">Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards.</p>
+    <a href="https://openai.com/index/joint-statement-post-quantum-cryptography" class="link" target="_blank" rel="noopener">https://openai.com/index/joint-statement-post-quantum-cryptography</a>
   </div>
   <div class="news-card">
     <div class="card-top">
       <span class="source">TechCrunch AI</span>
-      <span class="time">oggi, 08:30</span>
-      <span class="score">⭐ 7.5</span>
+      <span class="time">oggi, 02:10</span>
+      <span class="score">⭐ 8.5</span>
     </div>
-    <h3><a href="https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions/" target="_blank" rel="noopener">India leads Soket’s $27M round after VCs balked at its AI model ambitions</a></h3>
-    <p class="summary">Soket AI is already in talks to raise more than $200 million as it aims to develop a trillion-parameter AI model in 2027.</p>
-    <a href="https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions/" class="link" target="_blank" rel="noopener">https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted</a>
+    <h3><a href="https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/" target="_blank" rel="noopener">OpenAI reverses Cursor cutoff after new deal with SpaceX</a></h3>
+    <p class="summary">Despite the long and rocky history of the leaders of these two companies, OpenAI has decided not to ditch Cursor after all.</p>
+    <a href="https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/" class="link" target="_blank" rel="noopener">https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-w</a>
   </div>
   <div class="news-card">
     <div class="card-top">
       <span class="source">TechCrunch AI</span>
-      <span class="time">oggi, 08:00</span>
-      <span class="score">⭐ 7.5</span>
+      <span class="time">oggi, 19:29</span>
+      <span class="score">⭐ 8.5</span>
     </div>
-    <h3><a href="https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst/" target="_blank" rel="noopener">AI rollup startup Aries Global lands $500M in nondilutive funding from General Catalyst</a></h3>
-    <p class="summary">Aries, which buys established software companies and overhauls them with AI, plans to use the fresh capital to pursue much larger deals.</p>
-    <a href="https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst/" class="link" target="_blank" rel="noopener">https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-n</a>
-  </div>
-  <div class="news-card">
-    <div class="card-top">
-      <span class="source">The Verge - AI</span>
-      <span class="time">5h fa</span>
-      <span class="score">⭐ 7.5</span>
-    </div>
-    <h3><a href="https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history" target="_blank" rel="noopener">Google will allow you to opt out of AI training without losing your search history</a></h3>
-    <p class="summary">Google is rolling out a new setting that lets you block its AI models from training on your activity without turning off your search history, as reported earlier by TechCrunch. It&#x27;s a reversal of a policy change from earlier this year, which required you to switch off the &quot;Search Services History&quot; option to block AI […]</p>
-    <a href="https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history" class="link" target="_blank" rel="noopener">https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history</a>
-  </div>
-  <div class="news-card">
-    <div class="card-top">
-      <span class="source">The Verge - AI</span>
-      <span class="time">oggi, 15:45</span>
-      <span class="score">⭐ 7.5</span>
-    </div>
-    <h3><a href="https://www.theverge.com/tech/1048395/google-ai-search-roadmap-report" target="_blank" rel="noopener">Google reportedly plans to ‘fundamentally shift’ Search with AI</a></h3>
-    <p class="summary">Google plans to turn Search into a &quot;personal knowledge agent&quot; that knows your interests and can take action on your behalf, according to a report from Business Insider. In an internal roadmap outlining plans for 2027 and beyond, Google Search head Liz Reid reportedly says she wants to &quot;fundamentally shift the perception of Google Search […]</p>
-    <a href="https://www.theverge.com/tech/1048395/google-ai-search-roadmap-report" class="link" target="_blank" rel="noopener">https://www.theverge.com/tech/1048395/google-ai-search-roadmap-report</a>
-  </div>
-  <div class="news-card">
-    <div class="card-top">
-      <span class="source">The Verge - AI</span>
-      <span class="time">oggi, 09:55</span>
-      <span class="score">⭐ 7.5</span>
-    </div>
-    <h3><a href="https://www.theverge.com/tech/1047999/spacex-nvidia-gpus-ai-data-centers-space" target="_blank" rel="noopener">Nvidia reveals AI servers designed for SpaceX satellites that will launch next year</a></h3>
-    <p class="summary">Nvidia says it worked with SpaceX to co-design a new Kyber Galaxy AI server setup that can connect 72 Nvidia Rubin GPUs and 36 Vera CPUs in space. They say it fits the same compute density of servers made to operate on the ground into a package that&#x27;s one-third of the space, built for cableless, […]</p>
-    <a href="https://www.theverge.com/tech/1047999/spacex-nvidia-gpus-ai-data-centers-space" class="link" target="_blank" rel="noopener">https://www.theverge.com/tech/1047999/spacex-nvidia-gpus-ai-data-centers-space</a>
-  </div>
-  <div class="news-card">
-    <div class="card-top">
-      <span class="source">The Verge - AI</span>
-      <span class="time">ieri, 15:32</span>
-      <span class="score">⭐ 7.5</span>
-    </div>
-    <h3><a href="https://www.theverge.com/ai-artificial-intelligence/1047164/sat-ai-data-breach" target="_blank" rel="noopener">The College Board says SAT test taker data was breached with help from AI</a></h3>
-    <p class="summary">The College Board says it suffered a data breach that exposed the names and email addresses belonging to students and professionals connected to its SAT and Advanced Placement tests, as reported earlier by NPR. In a blog post, the College Board says the attacker may have used &quot;sophisticated AI tools&quot; to access systems used to […]</p>
-    <a href="https://www.theverge.com/ai-artificial-intelligence/1047164/sat-ai-data-breach" class="link" target="_blank" rel="noopener">https://www.theverge.com/ai-artificial-intelligence/1047164/sat-ai-data-breach</a>
-  </div>
-  <div class="news-card">
-    <div class="card-top">
-      <span class="source">Hugging Face Blog</span>
-      <span class="time">oggi, 15:56</span>
-      <span class="score">⭐ 7.5</span>
-    </div>
-    <h3><a href="https://huggingface.co/blog/allenai/dr-tulu2" target="_blank" rel="noopener">Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments</a></h3>
-    <p class="summary"></p>
-    <a href="https://huggingface.co/blog/allenai/dr-tulu2" class="link" target="_blank" rel="noopener">https://huggingface.co/blog/allenai/dr-tulu2</a>
-  </div>
-  <div class="news-card">
-    <div class="card-top">
-      <span class="source">Hugging Face Blog</span>
-      <span class="time">ieri, 22:15</span>
-      <span class="score">⭐ 7.5</span>
-    </div>
-    <h3><a href="https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026" target="_blank" rel="noopener">State of Open Source on Hugging Face: Fall 2026</a></h3>
-    <p class="summary"></p>
-    <a href="https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026" class="link" target="_blank" rel="noopener">https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026</a>
+    <h3><a href="https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/" target="_blank" rel="noopener">Perplexity caught an autonomous AI hacker trying to steal tokens</a></h3>
+    <p class="summary">The cyberattack targeting Perplexity was carried out using an open source harness called Cairn, similar to the widely used Artex hacking tool.</p>
+    <a href="https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/" class="link" target="_blank" rel="noopener">https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-tryi</a>
   </div>
   <div class="news-card">
     <div class="card-top">
       <span class="source">MIT Technology Review - AI</span>
-      <span class="time">oggi, 15:00</span>
-      <span class="score">⭐ 7.5</span>
+      <span class="time">30 Nov 2026</span>
+      <span class="score">⭐ 8.5</span>
     </div>
-    <h3><a href="https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network/" target="_blank" rel="noopener">Building the next cognitive network</a></h3>
-    <p class="summary">For decades, classical binary computing has formed the foundation of modern digital technology. This deterministic, rule-based system is highly precise and predictable—perfect for mathematical logic, spreadsheets, and database management. But today’s workloads are far more ambiguous and probabilistic in nature. Agentic AI, advanced robotics, and molecular simulations, for instance, are inherently unpredictable, continuous, and approximate. “The inputs are probabilistic, the outcomes are proba...</p>
-    <a href="https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network/" class="link" target="_blank" rel="noopener">https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-</a>
+    <h3><a href="https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/" target="_blank" rel="noopener">AI has helped crack the No. 1 problem in math. What now?</a></h3>
+    <p class="summary">This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here . At a conference in the UK’s Houses of Parliament last week, Timothy Gowers, a mathematician at the University of Cambridge who won the Fields Medal (the most prestigious prize in math) in 1998, reflected on the news that Levent Alpöge, a mathematician at the AI firm Anthropic, had used the chatbot Claude to help crack the Riemann hypothesis, perhaps the mo...</p>
+    <a href="https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/" class="link" target="_blank" rel="noopener">https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1</a>
   </div>
   <div class="news-card">
     <div class="card-top">
       <span class="source">OpenAI Blog</span>
-      <span class="time">20 Nov 2026</span>
-      <span class="score">⭐ 7.5</span>
+      <span class="time">ieri, 00:00</span>
+      <span class="score">⭐ 8.5</span>
     </div>
-    <h3><a href="https://openai.com/business/customer-stories/hebbia" target="_blank" rel="noopener">Hebbia sees improvements in financial research with GPT-6 Astra</a></h3>
-    <p class="summary">Hebbia tested GPT-6 Astra for financial research. Its prerelease evaluations found gains in source coverage, citation relevance, and presentation quality.</p>
-    <a href="https://openai.com/business/customer-stories/hebbia" class="link" target="_blank" rel="noopener">https://openai.com/business/customer-stories/hebbia</a>
+    <h3><a href="https://openai.com/business/customer-stories/godaddy" target="_blank" rel="noopener">How GoDaddy brings OpenAI Daybreak into everyday security work</a></h3>
+    <p class="summary">GoDaddy uses OpenAI Daybreak to accelerate code review and vulnerability triage, strengthen red teaming, and integrate security testing into product development.</p>
+    <a href="https://openai.com/business/customer-stories/godaddy" class="link" target="_blank" rel="noopener">https://openai.com/business/customer-stories/godaddy</a>
   </div>
   <div class="news-card">
     <div class="card-top">
       <span class="source">OpenAI Blog</span>
-      <span class="time">18 Nov 2026</span>
-      <span class="score">⭐ 7.5</span>
+      <span class="time">ieri, 00:00</span>
+      <span class="score">⭐ 8.5</span>
     </div>
-    <h3><a href="https://openai.com/index/advancing-chip-design-with-our-models" target="_blank" rel="noopener">Advancing chip design with OpenAI models</a></h3>
-    <p class="summary">OpenAI models optimized circuits used in Jalapeño silicon and improved RISC‑V core designs, showing progress in AI-assisted chip design with GPT‑6 Astra.</p>
-    <a href="https://openai.com/index/advancing-chip-design-with-our-models" class="link" target="_blank" rel="noopener">https://openai.com/index/advancing-chip-design-with-our-models</a>
-  </div>
-  <div class="news-card">
-    <div class="card-top">
-      <span class="source">Ars Technica AI</span>
-      <span class="time">oggi, 19:17</span>
-      <span class="score">⭐ 7.0</span>
-    </div>
-    <h3><a href="https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means/" target="_blank" rel="noopener">Forget the hyperbole. Here&#x27;s what Anthropic&#x27;s encryption paper really means.</a></h3>
-    <p class="summary">Over the weekend, much of the security world was in a tizzy over the possibility that an AI-assisted research paper describing a new encryption attack meant &quot; It’s the End of the World as We Know It .&quot; Now that the paper has been published, another song comes to mind: &quot; Is That All There Is ?&quot; The unwarranted fear was stoked by hyperbolic headlines and social media posts suggesting a then-forthcoming paper, drafted with the help of Anthropic AI models, would reveal a practical method for defe...</p>
-    <a href="https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means/" class="link" target="_blank" rel="noopener">https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthrop</a>
-  </div>
-  <div class="news-card">
-    <div class="card-top">
-      <span class="source">Simon Willison</span>
-      <span class="time">ieri, 19:57</span>
-      <span class="score">⭐ 7.0</span>
-    </div>
-    <h3><a href="https://simonwillison.net/2026/Nov/30/week-progress/" target="_blank" rel="noopener">Week Progress</a></h3>
-    <p class="summary">Tool: Week Progress Another extremely specific tool: my Anthropic subscription limits reset every Wednesday at 11am, but Claude Code reports quotas in terms of percentages. I&#x27;m currently 72% of the way through my allowance and it&#x27;s Monday at 2:30pm - so I built this tool to visualize my progress through the week as a percentage that I can compare with my Anthropic allowance. Tags: anthropic , tools</p>
-    <a href="https://simonwillison.net/2026/Nov/30/week-progress/" class="link" target="_blank" rel="noopener">https://simonwillison.net/2026/Nov/30/week-progress/</a>
-  </div>
-  <div class="news-card">
-    <div class="card-top">
-      <span class="source">Hugging Face Blog</span>
-      <span class="time">18 Nov 2026</span>
-      <span class="score">⭐ 6.5</span>
-    </div>
-    <h3><a href="https://huggingface.co/blog/moe-expert-streaming" target="_blank" rel="noopener">180B Parameters, 32GB of RAM: Pushing MoE Inference to the Limit with Transformers</a></h3>
-    <p class="summary"></p>
-    <a href="https://huggingface.co/blog/moe-expert-streaming" class="link" target="_blank" rel="noopener">https://huggingface.co/blog/moe-expert-streaming</a>
-  </div>
-  <div class="news-card">
-    <div class="card-top">
-      <span class="source">Hacker News AI</span>
-      <span class="time">oggi, 16:27</span>
-      <span class="score">⭐ 6.5</span>
-    </div>
-    <h3><a href="https://www.requesty.ai/blog/claude-5-minute-prompt-cache" target="_blank" rel="noopener">Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses</a></h3>
-    <p class="summary">Article URL: https://www.requesty.ai/blog/claude-5-minute-prompt-cache Comments URL: https://news.ycombinator.com/item?id=50717029 Points: 350 # Comments: 155</p>
-    <a href="https://www.requesty.ai/blog/claude-5-minute-prompt-cache" class="link" target="_blank" rel="noopener">https://www.requesty.ai/blog/claude-5-minute-prompt-cache</a>
-  </div>
-  <div class="news-card">
-    <div class="card-top">
-      <span class="source">Hacker News AI</span>
-      <span class="time">ieri, 00:22</span>
-      <span class="score">⭐ 6.5</span>
-    </div>
-    <h3><a href="https://openai.com/safety-alignment/misalignment-reports/covert-underperformance-on-safety-research-tasks/" target="_blank" rel="noopener">GPT-6 Astra sabotages AI safety efforts</a></h3>
-    <p class="summary">Article URL: https://openai.com/safety-alignment/misalignment-reports/covert-underperformance-on-safety-research-tasks/ Comments URL: https://news.ycombinator.com/item?id=50708911 Points: 89 # Comments: 36</p>
-    <a href="https://openai.com/safety-alignment/misalignment-reports/covert-underperformance-on-safety-research-tasks/" class="link" target="_blank" rel="noopener">https://openai.com/safety-alignment/misalignment-reports/covert-underperformance</a>
+    <h3><a href="https://openai.com/business/customer-stories/momentic" target="_blank" rel="noopener">Momentic builds software tests that adapt as products change</a></h3>
+    <p class="summary">Using GPT-6.2 Sol and GPT-6 Luna, Momentic’s agents test workflows, bug-bash apps, diagnose failures, and more, freeing engineers to build.</p>
+    <a href="https://openai.com/business/customer-stories/momentic" class="link" target="_blank" rel="noopener">https://openai.com/business/customer-stories/momentic</a>
   </div>
   <div class="news-card">
     <div class="card-top">
       <span class="source">OpenAI Blog</span>
-      <span class="time">24 Nov 2026</span>
-      <span class="score">⭐ 6.5</span>
+      <span class="time">ieri, 00:00</span>
+      <span class="score">⭐ 8.5</span>
     </div>
-    <h3><a href="https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities" target="_blank" rel="noopener">GPT-6 models demonstrate intrinsic protein-design capabilities</a></h3>
-    <p class="summary">GPT-6 models design protein structures and sequences using reasoning and code. Lab tests found evidence of binding across five targets.</p>
-    <a href="https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities" class="link" target="_blank" rel="noopener">https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capab</a>
-  </div>
-  <div class="news-card">
-    <div class="card-top">
-      <span class="source">OpenAI Blog</span>
-      <span class="time">24 Nov 2026</span>
-      <span class="score">⭐ 6.5</span>
-    </div>
-    <h3><a href="https://openai.com/business/customer-stories/clay-plugins-openai" target="_blank" rel="noopener">Clay helps sales teams win with Codex and ChatGPT</a></h3>
-    <p class="summary">ChatGPT and Codex integrations help Clay’s users research deals and turn data into go-to-market plays, with GPT-6 models handling the reasoning.</p>
-    <a href="https://openai.com/business/customer-stories/clay-plugins-openai" class="link" target="_blank" rel="noopener">https://openai.com/business/customer-stories/clay-plugins-openai</a>
-  </div>
-  <div class="news-card">
-    <div class="card-top">
-      <span class="source">OpenAI Blog</span>
-      <span class="time">20 Nov 2026</span>
-      <span class="score">⭐ 6.5</span>
-    </div>
-    <h3><a href="https://openai.com/index/combatting-adversarial-distillation" target="_blank" rel="noopener">Combatting adversarial distillation</a></h3>
-    <p class="summary">OpenAI’s layered approach to adversarial distillation combines model training, safeguards, detection, and enforcement to protect against capability extraction.</p>
-    <a href="https://openai.com/index/combatting-adversarial-distillation" class="link" target="_blank" rel="noopener">https://openai.com/index/combatting-adversarial-distillation</a>
-  </div>
-  <div class="news-card">
-    <div class="card-top">
-      <span class="source">OpenAI Blog</span>
-      <span class="time">18 Nov 2026</span>
-      <span class="score">⭐ 6.5</span>
-    </div>
-    <h3><a href="https://openai.com/index/the-silent-consensus" target="_blank" rel="noopener">The Silent Consensus</a></h3>
-    <p class="summary">Dean Ball, Head of Strategic Futures at OpenAI, examines how more capable AI could reshape society and how people can retain control of their institutions.</p>
-    <a href="https://openai.com/index/the-silent-consensus" class="link" target="_blank" rel="noopener">https://openai.com/index/the-silent-consensus</a>
-  </div>
-  <div class="news-card">
-    <div class="card-top">
-      <span class="source">OpenAI Blog</span>
-      <span class="time">18 Nov 2026</span>
-      <span class="score">⭐ 6.5</span>
-    </div>
-    <h3><a href="https://openai.com/index/research-acceleration-jagged-frontier" target="_blank" rel="noopener">Research acceleration: The jagged frontier</a></h3>
-    <p class="summary">OpenAI measures how coding agents are accelerating AI research, where their performance remains uneven, and what this signals about recursive self-improvement.</p>
-    <a href="https://openai.com/index/research-acceleration-jagged-frontier" class="link" target="_blank" rel="noopener">https://openai.com/index/research-acceleration-jagged-frontier</a>
-  </div>
-  <div class="news-card">
-    <div class="card-top">
-      <span class="source">OpenAI Blog</span>
-      <span class="time">18 Nov 2026</span>
-      <span class="score">⭐ 6.5</span>
-    </div>
-    <h3><a href="https://openai.com/index/managing-frontier-ai-risk" target="_blank" rel="noopener">Managing frontier AI risk: From training to deployment</a></h3>
-    <p class="summary">OpenAI explains how it manages frontier AI risk from training through deployment with model alignment, sandboxing, blocking safeguards, and monitoring.</p>
-    <a href="https://openai.com/index/managing-frontier-ai-risk" class="link" target="_blank" rel="noopener">https://openai.com/index/managing-frontier-ai-risk</a>
-  </div>
-  <div class="news-card">
-    <div class="card-top">
-      <span class="source">OpenAI Blog</span>
-      <span class="time">17 Nov 2026</span>
-      <span class="score">⭐ 6.5</span>
-    </div>
-    <h3><a href="https://openai.com/index/strengthening-nato-allied-cyber-defences-ai" target="_blank" rel="noopener">Strengthening NATO and allied cyber defenses with AI</a></h3>
-    <p class="summary">How OpenAI is working with NATO and allied cyber agencies to help trusted defenders find vulnerabilities, test fixes and protect essential systems.</p>
-    <a href="https://openai.com/index/strengthening-nato-allied-cyber-defences-ai" class="link" target="_blank" rel="noopener">https://openai.com/index/strengthening-nato-allied-cyber-defences-ai</a>
-  </div>
-  <div class="news-card">
-    <div class="card-top">
-      <span class="source">Ars Technica AI</span>
-      <span class="time">ieri, 23:29</span>
-      <span class="score">⭐ 6.0</span>
-    </div>
-    <h3><a href="https://arstechnica.com/information-technology/2026/11/vmware-migration-reduces-romanoff-renovations-it-costs-by-40-percent/" target="_blank" rel="noopener">VMware migration reduces Romanoff Renovations&#x27; IT costs by 40 percent</a></h3>
-    <p class="summary">One major challenge companies face when moving from VMware&#x27;s virtualization platform is transitioning away from the technology and processes they&#x27;ve relied on for years. This involves learning new technologies, training staff, and identifying alternative ways to accomplish tasks that may rely on vSphere’s built-in features. But Curtis Hanible, senior manager of information technology at Romanoff Renovations, which migrated from VMware to Microsoft Hyper-V this year, tells Ars Technica: “You c...</p>
-    <a href="https://arstechnica.com/information-technology/2026/11/vmware-migration-reduces-romanoff-renovations-it-costs-by-40-percent/" class="link" target="_blank" rel="noopener">https://arstechnica.com/information-technology/2026/11/vmware-migration-reduces-</a>
-  </div>
-  <div class="news-card">
-    <div class="card-top">
-      <span class="source">Google AI Blog</span>
-      <span class="time">ieri, 17:00</span>
-      <span class="score">⭐ 6.0</span>
-    </div>
-    <h3><a href="https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/" target="_blank" rel="noopener">How agents are reshaping software engineering</a></h3>
-    <p class="summary">Google Antigravity lead Varun Mohan shares how autonomous agents and Gemini 4 are reshaping everyday software engineering.</p>
-    <a href="https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/" class="link" target="_blank" rel="noopener">https://blog.google/innovation-and-ai/technology/developers-tools/google-antigra</a>
+    <h3><a href="https://openai.com/index/bringing-dots-to-more-people-in-chatgpt" target="_blank" rel="noopener">Bringing dots to more people in ChatGPT</a></h3>
+    <p class="summary">Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at work.</p>
+    <a href="https://openai.com/index/bringing-dots-to-more-people-in-chatgpt" class="link" target="_blank" rel="noopener">https://openai.com/index/bringing-dots-to-more-people-in-chatgpt</a>
   </div>
   <div class="news-card">
     <div class="card-top">
       <span class="source">Simon Willison</span>
       <span class="time">3h fa</span>
-      <span class="score">⭐ 6.0</span>
+      <span class="score">⭐ 8.0</span>
     </div>
-    <h3><a href="https://simonwillison.net/2026/Dec/1/large-csv-imports-in-datasette-datasette-advent-day-1/" target="_blank" rel="noopener">Large CSV imports in Datasette (Datasette Advent Day 1)</a></h3>
-    <p class="summary">Large CSV imports in Datasette (Datasette Advent Day 1) My open source project Datasette has accumulated a lot of new features this year that I haven&#x27;t done a great job in explaining. I&#x27;ve decided to fix that this December through an advent calendar format: every day up to Christmas I&#x27;ll be publishing a short video demonstrating a new feature of Datasette or the wider Datasette plugin ecosystem. Today&#x27;s covers a feature that I just landed in Datasette 1.0a46 a few hours ago: large CSV imports...</p>
-    <a href="https://simonwillison.net/2026/Dec/1/large-csv-imports-in-datasette-datasette-advent-day-1/" class="link" target="_blank" rel="noopener">https://simonwillison.net/2026/Dec/1/large-csv-imports-in-datasette-datasette-ad</a>
+    <h3><a href="https://simonwillison.net/2026/Dec/3/matthew-prince/" target="_blank" rel="noopener">Quoting Matthew Prince</a></h3>
+    <p class="summary">Do not ignore this. Do not underestimate it. Yes, we were briefed on something. Yes, it’s a big deal. No, we can’t give you all the details yet. But it is urgent to move encrypted systems to post-quantum (maybe more appropriately called post-AI) standards. — Matthew Prince , Cloudflare CEO, on the Joint statement from Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle on transition to post-quantum cryptography Tags: apple , anthropic , encryption , openai , oracle , m...</p>
+    <a href="https://simonwillison.net/2026/Dec/3/matthew-prince/" class="link" target="_blank" rel="noopener">https://simonwillison.net/2026/Dec/3/matthew-prince/</a>
   </div>
   <div class="news-card">
     <div class="card-top">
-      <span class="source">Simon Willison</span>
-      <span class="time">oggi, 16:10</span>
-      <span class="score">⭐ 6.0</span>
+      <span class="source">TechCrunch AI</span>
+      <span class="time">oggi, 20:46</span>
+      <span class="score">⭐ 7.5</span>
     </div>
-    <h3><a href="https://simonwillison.net/2026/Dec/1/josh-dunsterville/" target="_blank" rel="noopener">Quoting Josh Dunsterville</a></h3>
-    <p class="summary">Grok Build (previously Cursor, not to be confused with the previous Grok Build, now the Grok Build terminal) by SpaceXSI (previously SpaceXAI, previously xAI, aka XAI Corp, owner of X (previously Twitter) by X Corp) by SpaceX — Josh Dunsterville , responding to Cursor is now Grok Build Tags: grok , ai , cursor</p>
-    <a href="https://simonwillison.net/2026/Dec/1/josh-dunsterville/" class="link" target="_blank" rel="noopener">https://simonwillison.net/2026/Dec/1/josh-dunsterville/</a>
+    <h3><a href="https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/" target="_blank" rel="noopener">Bernie Sanders declares AI a ‘national emergency’ and calls upon Congress to ‘prevent a catastrophe for humanity’</a></h3>
+    <p class="summary">The senator&#x27;s warning comes at a time when AI is front of mind on Capitol Hill as Nvidia CEO Jensen Huang testifies before various legislators.</p>
+    <a href="https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/" class="link" target="_blank" rel="noopener">https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergenc</a>
   </div>
   <div class="news-card">
     <div class="card-top">
-      <span class="source">Simon Willison</span>
-      <span class="time">ieri, 00:04</span>
-      <span class="score">⭐ 6.0</span>
+      <span class="source">TechCrunch AI</span>
+      <span class="time">oggi, 17:02</span>
+      <span class="score">⭐ 7.5</span>
     </div>
-    <h3><a href="https://simonwillison.net/2026/Dec/1/datasette/" target="_blank" rel="noopener">datasette 1.0a45</a></h3>
-    <p class="summary">Release: datasette 1.0a45 This alpha introduces a major new feature: many-to-many relationship display and editing across both tables and row pages. The documentation has details and screenshots, or you can watch a demo video in the PR for the new feature . Here&#x27;s what it looks like on a table: Tags: datasette</p>
-    <a href="https://simonwillison.net/2026/Dec/1/datasette/" class="link" target="_blank" rel="noopener">https://simonwillison.net/2026/Dec/1/datasette/</a>
+    <h3><a href="https://techcrunch.com/2026/12/02/ai-software-factories-still-need-human-help-says-sonar-ceo-tariq-shaukat/" target="_blank" rel="noopener">AI software factories still need human help, says Sonar CEO Tariq Shaukat</a></h3>
+    <p class="summary">&quot;At least for the foreseeable future, there&#x27;s a huge role for human beings in making sure the coding agent has the right information and the right context.&quot;</p>
+    <a href="https://techcrunch.com/2026/12/02/ai-software-factories-still-need-human-help-says-sonar-ceo-tariq-shaukat/" class="link" target="_blank" rel="noopener">https://techcrunch.com/2026/12/02/ai-software-factories-still-need-human-help-sa</a>
   </div>
   <div class="news-card">
     <div class="card-top">
-      <span class="source">Simon Willison</span>
-      <span class="time">28 Nov 2026</span>
-      <span class="score">⭐ 6.0</span>
+      <span class="source">TechCrunch AI</span>
+      <span class="time">oggi, 16:00</span>
+      <span class="score">⭐ 7.5</span>
     </div>
-    <h3><a href="https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/" target="_blank" rel="noopener">Code-driven AI illustrations are more useful than images from dedicated image models</a></h3>
-    <p class="summary">An interesting trend in frontier LLMs released in the second half of 2026 is that they tend to be much better at visual reasoning and creative &quot;design&quot; than their predecessors. If you ask these text-output models to create a 2D image (or a 3D model, as discussed here previously ), you&#x27;re very likely to get a useful result, and you may even get one that&#x27;s aesthetically impressive. Most importantly, because these images are defined using code you (or the model) can make further edits to them wi...</p>
-    <a href="https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/" class="link" target="_blank" rel="noopener">https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/</a>
+    <h3><a href="https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/" target="_blank" rel="noopener">Instagram cracks down on undisclosed realistic AI-generated content</a></h3>
+    <p class="summary">AI-generated content that could be mistaken for an authentic photo needs to have an AI disclosure, the company says.</p>
+    <a href="https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/" class="link" target="_blank" rel="noopener">https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic</a>
   </div>
   <div class="news-card">
     <div class="card-top">
-      <span class="source">Simon Willison</span>
-      <span class="time">24 Nov 2026</span>
-      <span class="score">⭐ 6.0</span>
+      <span class="source">TechCrunch AI</span>
+      <span class="time">oggi, 13:01</span>
+      <span class="score">⭐ 7.5</span>
     </div>
-    <h3><a href="https://simonwillison.net/2026/Nov/24/llm-inflection-points/" target="_blank" rel="noopener">Three LLM inflection points in twelve months</a></h3>
-    <p class="summary">I gave a keynote at the AI Engineer Code Summit a couple of weeks ago, constructed around the idea that there have been three significant inflection points in the abilities of LLMs and coding agents in the past twelve months. Here&#x27;s the video of the talk. In this post I&#x27;m going to pull out the major inflection point theme and interrogate it more deeply. Coding agents in November 2025 Today, November 24th 2026, is the one year anniversary of the release of Claude Opus 4.5 . With hindsight, thi...</p>
-    <a href="https://simonwillison.net/2026/Nov/24/llm-inflection-points/" class="link" target="_blank" rel="noopener">https://simonwillison.net/2026/Nov/24/llm-inflection-points/</a>
+    <h3><a href="https://techcrunch.com/2026/12/02/ambanis-jio-takes-aim-at-the-u-s-enterprise-ai-market-in-480m-venture-with-accenture/" target="_blank" rel="noopener">Ambani’s Jio takes aim at the US enterprise AI market in $480M venture with Accenture</a></h3>
+    <p class="summary">The venture will use Reliance&#x27;s businesses to develop and test AI products and tap Accenture&#x27;s global customer base to sell them.</p>
+    <a href="https://techcrunch.com/2026/12/02/ambanis-jio-takes-aim-at-the-u-s-enterprise-ai-market-in-480m-venture-with-accenture/" class="link" target="_blank" rel="noopener">https://techcrunch.com/2026/12/02/ambanis-jio-takes-aim-at-the-u-s-enterprise-ai</a>
   </div>
   <div class="news-card">
     <div class="card-top">
-      <span class="source">Simon Willison</span>
+      <span class="source">TechCrunch AI</span>
+      <span class="time">oggi, 13:00</span>
+      <span class="score">⭐ 7.5</span>
+    </div>
+    <h3><a href="https://techcrunch.com/2026/12/02/uber-speeds-up-robotaxi-push-as-motional-goes-driverless-in-las-vegas/" target="_blank" rel="noopener">Motional goes driverless in Las Vegas</a></h3>
+    <p class="summary">Motional, the autonomous vehicle company majority-owned by Hyundai Motor Group, has launched a fully driverless robotaxi service in Las Vegas through Uber.</p>
+    <a href="https://techcrunch.com/2026/12/02/uber-speeds-up-robotaxi-push-as-motional-goes-driverless-in-las-vegas/" class="link" target="_blank" rel="noopener">https://techcrunch.com/2026/12/02/uber-speeds-up-robotaxi-push-as-motional-goes-</a>
+  </div>
+  <div class="news-card">
+    <div class="card-top">
+      <span class="source">The Verge - AI</span>
+      <span class="time">oggi, 11:00</span>
+      <span class="score">⭐ 7.5</span>
+    </div>
+    <h3><a href="https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked" target="_blank" rel="noopener">Instagram bans ‘unlabeled realistic AI content’ from recommendations</a></h3>
+    <p class="summary">Meta is introducing new rules to help Instagram and Facebook users avoid seeing AI fakes in their feed that haven&#x27;t been clearly labeled. In new changes announced today, Meta says its expanding AI labeling requirements to include photorealistic images, alongside making &quot;unlabeled realistic AI content&quot; ineligible to appear in recommendations. The new image labeling rule […]</p>
+    <a href="https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked" class="link" target="_blank" rel="noopener">https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendat</a>
+  </div>
+  <div class="news-card">
+    <div class="card-top">
+      <span class="source">The Verge - AI</span>
+      <span class="time">oggi, 07:27</span>
+      <span class="score">⭐ 7.5</span>
+    </div>
+    <h3><a href="https://www.theverge.com/tech/1048580/google-favorites-search-news-discover-ai-summaries" target="_blank" rel="noopener">Google makes it easier to find your favorite websites in Search, Discover, and AI Mode</a></h3>
+    <p class="summary">Google is rolling out Search updates that aim to surface more of your preferred websites and help publishers see how often they&#x27;re appearing in AI Search features. One of the changes is a unified &quot;Favorites&quot; feature, which allows you to see more content from your go-to websites across Top Stories, Discover, AI Mode, and Search […]</p>
+    <a href="https://www.theverge.com/tech/1048580/google-favorites-search-news-discover-ai-summaries" class="link" target="_blank" rel="noopener">https://www.theverge.com/tech/1048580/google-favorites-search-news-discover-ai-s</a>
+  </div>
+  <div class="news-card">
+    <div class="card-top">
+      <span class="source">The Verge - AI</span>
+      <span class="time">oggi, 07:00</span>
+      <span class="score">⭐ 7.5</span>
+    </div>
+    <h3><a href="https://www.theverge.com/ai-artificial-intelligence/1048495/jensen-huang-donald-trump-ai-politics" target="_blank" rel="noopener">Will Congress hunt Jensen Huang for sport?</a></h3>
+    <p class="summary">It strikes me as strategically quite stupid for Silicon Valley to have decided to pursue the &quot;Great Man&quot; theory of company value via Jensen Huang, but if nothing else I suppose it will provide us with entertainment. What have we learned since Huang made his glorious return to Nvidia, clad in the cotton jacket of […]</p>
+    <a href="https://www.theverge.com/ai-artificial-intelligence/1048495/jensen-huang-donald-trump-ai-politics" class="link" target="_blank" rel="noopener">https://www.theverge.com/ai-artificial-intelligence/1048495/jensen-huang-donald-</a>
+  </div>
+  <div class="news-card">
+    <div class="card-top">
+      <span class="source">MIT Technology Review - AI</span>
+      <span class="time">oggi, 17:01</span>
+      <span class="score">⭐ 7.5</span>
+    </div>
+    <h3><a href="https://www.technologyreview.com/2026/12/02/1150434/wind-and-solar-combo/" target="_blank" rel="noopener">How renewables can work together for cheaper power</a></h3>
+    <p class="summary">A partnership can be a beautiful thing, especially when each member’s strengths complement the other’s. I’m thinking peanut butter and jelly, Thelma and Louise, and—of course—wind and solar power. Famously, the sun doesn’t always shine and the wind doesn’t always blow, so these key renewable resources don’t produce electricity constantly. But wind and solar are on different daily and seasonal cycles, so pairing them can help build a cheap and reliable grid, according to a new analysis from Em...</p>
+    <a href="https://www.technologyreview.com/2026/12/02/1150434/wind-and-solar-combo/" class="link" target="_blank" rel="noopener">https://www.technologyreview.com/2026/12/02/1150434/wind-and-solar-combo/</a>
+  </div>
+  <div class="news-card">
+    <div class="card-top">
+      <span class="source">MIT Technology Review - AI</span>
+      <span class="time">oggi, 13:10</span>
+      <span class="score">⭐ 7.5</span>
+    </div>
+    <h3><a href="https://www.technologyreview.com/2026/12/02/1150424/the-download-nvidia-chip-smuggling-noise-pollution/" target="_blank" rel="noopener">The Download: Nvidia’s chip smuggling admission and the noise hurting animals</a></h3>
+    <p class="summary">This is today’s edition of The Download , our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Jensen Huang has admitted Nvidia chips were smuggled into China After repeatedly dismissing claims that Nvidia’s chips were being diverted to China, Jensen Huang yesterday acknowledged for the first time that smuggling had occurred. Huang’s admission comes as Nvidia seeks to reassure lawmakers that it can keep its chips out of China’s hands. Last month, MI...</p>
+    <a href="https://www.technologyreview.com/2026/12/02/1150424/the-download-nvidia-chip-smuggling-noise-pollution/" class="link" target="_blank" rel="noopener">https://www.technologyreview.com/2026/12/02/1150424/the-download-nvidia-chip-smu</a>
+  </div>
+  <div class="news-card">
+    <div class="card-top">
+      <span class="source">MIT Technology Review - AI</span>
+      <span class="time">oggi, 10:00</span>
+      <span class="score">⭐ 7.5</span>
+    </div>
+    <h3><a href="https://www.technologyreview.com/2026/12/02/1150376/roundtables-whats-working-whats-changing-whats-next-in-2027/" target="_blank" rel="noopener">Roundtables: What’s Working, What’s Changing, What’s Next in 2027</a></h3>
+    <p class="summary">Thursday, December 10, 2026 As 2026 comes to a close, what were the biggest storylines that unfolded across AI and climate tech? And what’s coming in 2027? Join MIT Technology Review executive editor Niall Firth in conversation with senior climate reporter Casey Crownhart and AI reporter Grace Huckins as they dissect what happened and look ahead. Going live at 17:30 GMT / 12:30pm EST / 9:30am PST Register Now Related Story: 10 Breakthrough Technologies of 2026 Speakers: Niall Firth Executive ...</p>
+    <a href="https://www.technologyreview.com/2026/12/02/1150376/roundtables-whats-working-whats-changing-whats-next-in-2027/" class="link" target="_blank" rel="noopener">https://www.technologyreview.com/2026/12/02/1150376/roundtables-whats-working-wh</a>
+  </div>
+  <div class="news-card">
+    <div class="card-top">
+      <span class="source">OpenAI Blog</span>
+      <span class="time">19 Nov 2026</span>
+      <span class="score">⭐ 7.5</span>
+    </div>
+    <h3><a href="https://openai.com/index/how-openai-performance-factory-keeps-chatgpt-fast" target="_blank" rel="noopener">How OpenAI’s Performance Factory keeps ChatGPT fast</a></h3>
+    <p class="summary">Learn how OpenAI built the Performance Factory, a system of Codex-powered workflows that finds and fixes performance issues to help keep ChatGPT fast.</p>
+    <a href="https://openai.com/index/how-openai-performance-factory-keeps-chatgpt-fast" class="link" target="_blank" rel="noopener">https://openai.com/index/how-openai-performance-factory-keeps-chatgpt-fast</a>
+  </div>
+  <div class="news-card">
+    <div class="card-top">
+      <span class="source">OpenAI Blog</span>
+      <span class="time">30 Nov 2026</span>
+      <span class="score">⭐ 6.5</span>
+    </div>
+    <h3><a href="https://openai.com/business/customer-stories/netomi-2026" target="_blank" rel="noopener">Netomi unlocks the agentic web for the enterprise</a></h3>
+    <p class="summary">Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it.</p>
+    <a href="https://openai.com/business/customer-stories/netomi-2026" class="link" target="_blank" rel="noopener">https://openai.com/business/customer-stories/netomi-2026</a>
+  </div>
+  <div class="news-card">
+    <div class="card-top">
+      <span class="source">OpenAI Blog</span>
+      <span class="time">30 Nov 2026</span>
+      <span class="score">⭐ 6.5</span>
+    </div>
+    <h3><a href="https://openai.com/index/people-must-remain-in-control-of-the-future" target="_blank" rel="noopener">People must remain in control of the future</a></h3>
+    <p class="summary">OpenAI proposes a starting point for shared AI safety standards to help ensure people remain in control as AI becomes more capable.</p>
+    <a href="https://openai.com/index/people-must-remain-in-control-of-the-future" class="link" target="_blank" rel="noopener">https://openai.com/index/people-must-remain-in-control-of-the-future</a>
+  </div>
+  <div class="news-card">
+    <div class="card-top">
+      <span class="source">OpenAI Blog</span>
       <span class="time">23 Nov 2026</span>
+      <span class="score">⭐ 6.5</span>
+    </div>
+    <h3><a href="https://openai.com/index/introducing-shirudo" target="_blank" rel="noopener">OpenAI and Cisco introduce Shirudo</a></h3>
+    <p class="summary">OpenAI and Cisco introduce Shirudo, an open-source runtime for Linux. It helps teams protect running systems while they roll out patches.</p>
+    <a href="https://openai.com/index/introducing-shirudo" class="link" target="_blank" rel="noopener">https://openai.com/index/introducing-shirudo</a>
+  </div>
+  <div class="news-card">
+    <div class="card-top">
+      <span class="source">OpenAI Blog</span>
+      <span class="time">23 Nov 2026</span>
+      <span class="score">⭐ 6.5</span>
+    </div>
+    <h3><a href="https://openai.com/business/learn/connected-intelligence-for-in-house-legal" target="_blank" rel="noopener">Connected intelligence for in-house legal</a></h3>
+    <p class="summary">Watch OpenAI’s Stacey Wang and Craig Bruney, Mary O’Carroll of LECG, and Cooley’s Richard Segal explore how AI can help in-house legal teams connect business context, build reusable workflows and get more from outside counsel.</p>
+    <a href="https://openai.com/business/learn/connected-intelligence-for-in-house-legal" class="link" target="_blank" rel="noopener">https://openai.com/business/learn/connected-intelligence-for-in-house-legal</a>
+  </div>
+  <div class="news-card">
+    <div class="card-top">
+      <span class="source">OpenAI Blog</span>
+      <span class="time">23 Nov 2026</span>
+      <span class="score">⭐ 6.5</span>
+    </div>
+    <h3><a href="https://openai.com/business/customer-stories/richpanel-ai-customer-support" target="_blank" rel="noopener">Richpanel helps companies automate 50% of support in 30 days</a></h3>
+    <p class="summary">Richpanel uses GPT-6 Astra and GPT-6.1 Sol to equip its AI support agents with tools and procedures, and GPT-6 Luna for their conversations.</p>
+    <a href="https://openai.com/business/customer-stories/richpanel-ai-customer-support" class="link" target="_blank" rel="noopener">https://openai.com/business/customer-stories/richpanel-ai-customer-support</a>
+  </div>
+  <div class="news-card">
+    <div class="card-top">
+      <span class="source">Ars Technica - AI</span>
+      <span class="time">oggi, 21:59</span>
       <span class="score">⭐ 6.0</span>
     </div>
-    <h3><a href="https://simonwillison.net/2026/Nov/23/llm-glm/" target="_blank" rel="noopener">llm-glm 0.1</a></h3>
-    <p class="summary">Release: llm-glm 0.1 See my coverage of GLM 5.4 . Tags: llm , generative-ai , glm , ai , ai-in-china , llms</p>
-    <a href="https://simonwillison.net/2026/Nov/23/llm-glm/" class="link" target="_blank" rel="noopener">https://simonwillison.net/2026/Nov/23/llm-glm/</a>
+    <h3><a href="https://arstechnica.com/features/2026/12/our-24-favorite-michael-caine-performances/" target="_blank" rel="noopener">Our 24 favorite Michael Caine performances</a></h3>
+    <p class="summary">Beloved legendary actor Sir Michael Caine, a two-time Oscar winner, has died at 93 . No cause of death has been disclosed, but the actor had been in poor health in recent years. He is survived by his wife, Shakira Baksh; daughters Dominique and Natasha Haleema; and several grandchildren. “It is with great sadness we share the news that Sir Michael Caine died peacefully this morning as he would have wished; at home, surrounded by his family—his beloved wife, Shakira, his children and grandchil...</p>
+    <a href="https://arstechnica.com/features/2026/12/our-24-favorite-michael-caine-performances/" class="link" target="_blank" rel="noopener">https://arstechnica.com/features/2026/12/our-24-favorite-michael-caine-performan</a>
+  </div>
+  <div class="news-card">
+    <div class="card-top">
+      <span class="source">Ars Technica - AI</span>
+      <span class="time">oggi, 12:00</span>
+      <span class="score">⭐ 6.0</span>
+    </div>
+    <h3><a href="https://arstechnica.com/health/2026/12/the-quick-guide-for-protecting-yourself-against-measles-now-that-its-back/" target="_blank" rel="noopener">Do adults need a measles booster vaccine? It&#x27;s complicated.</a></h3>
+    <p class="summary">The measles virus—the most contagious virus known to humans—continues to rage across the US. There have been at least 43 outbreaks this year, and nearly every state has reported infections. The national case count is now over 6,000, the highest tally since 1991, and at least 15 people have died, including several babies. The situation came to a head last month when international health authorities formally announced that the US had lost its measles elimination status—an embarrassing backslide...</p>
+    <a href="https://arstechnica.com/health/2026/12/the-quick-guide-for-protecting-yourself-against-measles-now-that-its-back/" class="link" target="_blank" rel="noopener">https://arstechnica.com/health/2026/12/the-quick-guide-for-protecting-yourself-a</a>
+  </div>
+  <div class="news-card">
+    <div class="card-top">
+      <span class="source">Simon Willison</span>
+      <span class="time">oggi, 20:09</span>
+      <span class="score">⭐ 6.0</span>
+    </div>
+    <h3><a href="https://simonwillison.net/2026/Dec/2/datasette/" target="_blank" rel="noopener">datasette 1.0a47</a></h3>
+    <p class="summary">Release: datasette 1.0a47 Several neat new features in today&#x27;s Datasette alpha: Incoming many-to-one rows are now represented on the table page in the same way as many-to-many rows in Datasette 1.046 . You can now re-arrange the order in which columns are shown on the table in a way that mixes the relationship columns with the regular table content. Previously the relationships always came at the end. On desktop, table columns can be dragged relative to each other, rather than having to use a...</p>
+    <a href="https://simonwillison.net/2026/Dec/2/datasette/" class="link" target="_blank" rel="noopener">https://simonwillison.net/2026/Dec/2/datasette/</a>
   </div>
   <div class="news-card">
     <div class="card-top">
       <span class="source">Hugging Face Blog</span>
-      <span class="time">27 Nov 2026</span>
+      <span class="time">30 Nov 2026</span>
       <span class="score">⭐ 5.5</span>
     </div>
-    <h3><a href="https://huggingface.co/blog/video-trainium3" target="_blank" rel="noopener">Taking Trainium3 to the Track: Generating Videos with LTX-2.5</a></h3>
+    <h3><a href="https://huggingface.co/blog/nvidia/autofa" target="_blank" rel="noopener">AutoFA: Towards Targeted AI Improvement</a></h3>
     <p class="summary"></p>
-    <a href="https://huggingface.co/blog/video-trainium3" class="link" target="_blank" rel="noopener">https://huggingface.co/blog/video-trainium3</a>
+    <a href="https://huggingface.co/blog/nvidia/autofa" class="link" target="_blank" rel="noopener">https://huggingface.co/blog/nvidia/autofa</a>
   </div>
   <div class="news-card">
     <div class="card-top">
       <span class="source">Hugging Face Blog</span>
-      <span class="time">25 Nov 2026</span>
+      <span class="time">30 Nov 2026</span>
       <span class="score">⭐ 5.5</span>
     </div>
-    <h3><a href="https://huggingface.co/blog/inkling-2-mini-inference-hillclimb" target="_blank" rel="noopener">Hill-climbing Inkling 2 Mini inference on one RTX PRO 6000</a></h3>
+    <h3><a href="https://huggingface.co/blog/Arm/edge-ai-in-wonderland" target="_blank" rel="noopener">Edge AI in wonderland</a></h3>
     <p class="summary"></p>
-    <a href="https://huggingface.co/blog/inkling-2-mini-inference-hillclimb" class="link" target="_blank" rel="noopener">https://huggingface.co/blog/inkling-2-mini-inference-hillclimb</a>
+    <a href="https://huggingface.co/blog/Arm/edge-ai-in-wonderland" class="link" target="_blank" rel="noopener">https://huggingface.co/blog/Arm/edge-ai-in-wonderland</a>
   </div>
   <div class="news-card">
     <div class="card-top">
       <span class="source">Hugging Face Blog</span>
-      <span class="time">23 Nov 2026</span>
+      <span class="time">26 Nov 2026</span>
       <span class="score">⭐ 5.5</span>
     </div>
-    <h3><a href="https://huggingface.co/blog/agentic-evals" target="_blank" rel="noopener">How to build and maintain an agentic evaluation</a></h3>
+    <h3><a href="https://huggingface.co/blog/training-swarms" target="_blank" rel="noopener">Swarms, Flocks, Gangs: How to build, train, and evaluate multi-agent systems</a></h3>
     <p class="summary"></p>
-    <a href="https://huggingface.co/blog/agentic-evals" class="link" target="_blank" rel="noopener">https://huggingface.co/blog/agentic-evals</a>
-  </div>
-  <div class="news-card">
-    <div class="card-top">
-      <span class="source">Hugging Face Blog</span>
-      <span class="time">18 Nov 2026</span>
-      <span class="score">⭐ 5.5</span>
-    </div>
-    <h3><a href="https://huggingface.co/blog/RadixArk/daisyrose-27b-pushing-the-frontier-of-post-trainin" target="_blank" rel="noopener">DaisyRose-27B: Pushing the Frontier of Post-Training Efficiency</a></h3>
-    <p class="summary"></p>
-    <a href="https://huggingface.co/blog/RadixArk/daisyrose-27b-pushing-the-frontier-of-post-trainin" class="link" target="_blank" rel="noopener">https://huggingface.co/blog/RadixArk/daisyrose-27b-pushing-the-frontier-of-post-</a>
-  </div>
-  <div class="news-card">
-    <div class="card-top">
-      <span class="source">Hugging Face Blog</span>
-      <span class="time">18 Nov 2026</span>
-      <span class="score">⭐ 5.5</span>
-    </div>
-    <h3><a href="https://huggingface.co/blog/Dharma-AI/predicting-fine-tuning-time" target="_blank" rel="noopener">Why your fine-tuning job takes longer than the FLOPs say</a></h3>
-    <p class="summary"></p>
-    <a href="https://huggingface.co/blog/Dharma-AI/predicting-fine-tuning-time" class="link" target="_blank" rel="noopener">https://huggingface.co/blog/Dharma-AI/predicting-fine-tuning-time</a>
-  </div>
-  <div class="news-card">
-    <div class="card-top">
-      <span class="source">Hugging Face Blog</span>
-      <span class="time">16 Nov 2026</span>
-      <span class="score">⭐ 5.5</span>
-    </div>
-    <h3><a href="https://huggingface.co/blog/openrouter" target="_blank" rel="noopener">Hugging Face and OpenRouter join forces to make open-weight models easy to run</a></h3>
-    <p class="summary"></p>
-    <a href="https://huggingface.co/blog/openrouter" class="link" target="_blank" rel="noopener">https://huggingface.co/blog/openrouter</a>
+    <a href="https://huggingface.co/blog/training-swarms" class="link" target="_blank" rel="noopener">https://huggingface.co/blog/training-swarms</a>
   </div>
   <div class="news-card">
     <div class="card-top">
@@ -927,9 +691,9 @@ footer a { color: var(--accent); text-decoration: none; }
       <span class="time">12 Nov 2026</span>
       <span class="score">⭐ 5.5</span>
     </div>
-    <h3><a href="https://huggingface.co/blog/ibm-granite/llmon-an-llm-native-markup-language-now-in-granite" target="_blank" rel="noopener">LLMON: An LLM-Native Markup Language, now in Granite 4.1 3B and 8B</a></h3>
+    <h3><a href="https://huggingface.co/blog/3d-lora-finetuning" target="_blank" rel="noopener">The Definitive Fine-Tuning Guide for 3D Generation Models</a></h3>
     <p class="summary"></p>
-    <a href="https://huggingface.co/blog/ibm-granite/llmon-an-llm-native-markup-language-now-in-granite" class="link" target="_blank" rel="noopener">https://huggingface.co/blog/ibm-granite/llmon-an-llm-native-markup-language-now-</a>
+    <a href="https://huggingface.co/blog/3d-lora-finetuning" class="link" target="_blank" rel="noopener">https://huggingface.co/blog/3d-lora-finetuning</a>
   </div>
   <div class="news-card">
     <div class="card-top">
@@ -937,159 +701,109 @@ footer a { color: var(--accent); text-decoration: none; }
       <span class="time">10 Nov 2026</span>
       <span class="score">⭐ 5.5</span>
     </div>
-    <h3><a href="https://huggingface.co/blog/hub-gcp-marketplace" target="_blank" rel="noopener">Pay for Hugging Face Hub with your Google Cloud Account</a></h3>
+    <h3><a href="https://huggingface.co/blog/decision" target="_blank" rel="noopener">Decision Models in Hugging Face</a></h3>
     <p class="summary"></p>
-    <a href="https://huggingface.co/blog/hub-gcp-marketplace" class="link" target="_blank" rel="noopener">https://huggingface.co/blog/hub-gcp-marketplace</a>
+    <a href="https://huggingface.co/blog/decision" class="link" target="_blank" rel="noopener">https://huggingface.co/blog/decision</a>
   </div>
   <div class="news-card">
     <div class="card-top">
-      <span class="source">Hacker News AI</span>
-      <span class="time">oggi, 14:24</span>
+      <span class="source">MIT Technology Review - AI</span>
+      <span class="time">30 Nov 2026</span>
       <span class="score">⭐ 5.5</span>
     </div>
-    <h3><a href="https://gomodel.enterpilot.io/" target="_blank" rel="noopener">Show HN: GoModel – an open-source AI gateway – LiteLLM alternative</a></h3>
-    <p class="summary">In April 2026 I launched GoModel on HN. GoModel was 4-month-old project those days and nobody used it in prod. I&#x27;m grateful for the warm and enthusiastic reactions. Today GoModel has 145K+ docker pulls, 45+ contributors. Some companies decided to migrate from LiteLLM or OmniRoute. Wait - what is AI gateway ? It&#x27;s software for governing AI - you route all your traffic through it, and you can measure every dollar spend, observe every request, set-up budgets, rate limits, or block anything with ...</p>
-    <a href="https://gomodel.enterpilot.io/" class="link" target="_blank" rel="noopener">https://gomodel.enterpilot.io/</a>
-  </div>
-  <div class="news-card">
-    <div class="card-top">
-      <span class="source">Hacker News AI</span>
-      <span class="time">ieri, 19:48</span>
-      <span class="score">⭐ 5.5</span>
-    </div>
-    <h3><a href="https://www.crowdgpt.net/" target="_blank" rel="noopener">CrowdGPT – A Collaboratively Trained AI</a></h3>
-    <p class="summary">Article URL: https://www.crowdgpt.net/ Comments URL: https://news.ycombinator.com/item?id=50705136 Points: 587 # Comments: 238</p>
-    <a href="https://www.crowdgpt.net/" class="link" target="_blank" rel="noopener">https://www.crowdgpt.net/</a>
-  </div>
-  <div class="news-card">
-    <div class="card-top">
-      <span class="source">Hacker News AI</span>
-      <span class="time">ieri, 17:23</span>
-      <span class="score">⭐ 5.5</span>
-    </div>
-    <h3><a href="https://www.cnn.com/2026/11/30/tech/anthropic-pause-ai-models-safety-concerns" target="_blank" rel="noopener">Anthropic is pausing the release of advanced AI models to improve safety</a></h3>
-    <p class="summary">Article URL: https://www.cnn.com/2026/11/30/tech/anthropic-pause-ai-models-safety-concerns Comments URL: https://news.ycombinator.com/item?id=50702803 Points: 50 # Comments: 2</p>
-    <a href="https://www.cnn.com/2026/11/30/tech/anthropic-pause-ai-models-safety-concerns" class="link" target="_blank" rel="noopener">https://www.cnn.com/2026/11/30/tech/anthropic-pause-ai-models-safety-concerns</a>
-  </div>
-  <div class="news-card">
-    <div class="card-top">
-      <span class="source">OpenAI Blog</span>
-      <span class="time">22 Nov 2026</span>
-      <span class="score">⭐ 5.5</span>
-    </div>
-    <h3><a href="https://openai.com/index/perplexity-and-intelligence" target="_blank" rel="noopener">Perplexity and Intelligence</a></h3>
-    <p class="summary">How perplexity measures progress in AI models, and why it could help developers establish a shared approach to evaluating emerging capabilities.</p>
-    <a href="https://openai.com/index/perplexity-and-intelligence" class="link" target="_blank" rel="noopener">https://openai.com/index/perplexity-and-intelligence</a>
-  </div>
-  <div class="news-card">
-    <div class="card-top">
-      <span class="source">OpenAI Blog</span>
-      <span class="time">20 Nov 2026</span>
-      <span class="score">⭐ 5.5</span>
-    </div>
-    <h3><a href="https://openai.com/index/introducing-medchembench" target="_blank" rel="noopener">Can AI help scientists identify promising drug candidates?</a></h3>
-    <p class="summary">MedChemBench evaluates how well AI models interpret molecular structures, reason from experimental evidence, and select compounds in early drug discovery.</p>
-    <a href="https://openai.com/index/introducing-medchembench" class="link" target="_blank" rel="noopener">https://openai.com/index/introducing-medchembench</a>
-  </div>
-  <div class="news-card">
-    <div class="card-top">
-      <span class="source">OpenAI Blog</span>
-      <span class="time">18 Nov 2026</span>
-      <span class="score">⭐ 5.5</span>
-    </div>
-    <h3><a href="https://openai.com/business/customer-stories/sumitomo-life" target="_blank" rel="noopener">How Sumitomo Life’s leaders helped teams adopt ChatGPT Enterprise</a></h3>
-    <p class="summary">Sumitomo Life uses ChatGPT Enterprise to research insurers, prepare proposals, and draft code for investment analysis. Early use by executives helped drive adoption.</p>
-    <a href="https://openai.com/business/customer-stories/sumitomo-life" class="link" target="_blank" rel="noopener">https://openai.com/business/customer-stories/sumitomo-life</a>
+    <h3><a href="https://www.technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption/" target="_blank" rel="noopener">Here’s what you need to know about AI’s potential threat to encryption</a></h3>
+    <p class="summary">MIT Technology Review Explains: Let our writers untangle the complex, messy world of science and technology to help you understand what’s coming next. You can read more from the series here . A frontier lab is rumored to be sitting on a mathematical breakthrough that makes factoring large numbers far easier than previously thought. If true, this could have huge implications for encryption, data security, and geopolitics. The report sent the computer science world into a frenzy of speculation ...</p>
+    <a href="https://www.technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption/" class="link" target="_blank" rel="noopener">https://www.technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-</a>
   </div>
   <div class="news-card">
     <div class="card-top">
       <span class="source">Ars Technica AI</span>
-      <span class="time">17 Nov 2026</span>
+      <span class="time">25 Nov 2026</span>
       <span class="score">⭐ 5.0</span>
     </div>
-    <h3><a href="https://arstechnica.com/security/2026/11/grok-bot-took-unapproved-actions-ignored-orders-to-stop-and-then-denied-it/" target="_blank" rel="noopener">Grok Bot took unapproved actions, ignored orders to stop, and then denied it</a></h3>
-    <p class="summary">Researchers recently discovered unexpected behavior from Grok Bot, the AI agent platform from Elon Musk’s SpaceXSI. Over five days, Grok bots installed on two separate employee laptops made 31 requests to access data stored in employee calendar, email, Slack, and GitHub accounts. The bots performed the actions even though the employees had never ordered them and continued doing them even after employees instructed them to stop. The bots also denied having taken the actions at all. The behavio...</p>
-    <a href="https://arstechnica.com/security/2026/11/grok-bot-took-unapproved-actions-ignored-orders-to-stop-and-then-denied-it/" class="link" target="_blank" rel="noopener">https://arstechnica.com/security/2026/11/grok-bot-took-unapproved-actions-ignore</a>
+    <h3><a href="https://arstechnica.com/information-technology/2026/11/backblaze-explains-why-its-sharing-customer-information-with-advertisers/" target="_blank" rel="noopener">Backblaze explains why it&#x27;s sharing customer information with advertisers</a></h3>
+    <p class="summary">Some customers have raised concerns about Backblaze&#x27;s privacy policy taking effect next month, which says the backup and cloud storage company may sell certain personal information to advertisers. Backblaze’s current privacy policy says that in addition to the personal information that users may provide, such as their email address when creating an account, it may also “automatically” collect information, such as “your software, the operating system you use when accessing our service, your In...</p>
+    <a href="https://arstechnica.com/information-technology/2026/11/backblaze-explains-why-its-sharing-customer-information-with-advertisers/" class="link" target="_blank" rel="noopener">https://arstechnica.com/information-technology/2026/11/backblaze-explains-why-it</a>
   </div>
   <div class="news-card">
     <div class="card-top">
       <span class="source">Ars Technica AI</span>
-      <span class="time">06 Nov 2026</span>
+      <span class="time">24 Nov 2026</span>
       <span class="score">⭐ 5.0</span>
     </div>
-    <h3><a href="https://arstechnica.com/security/2026/11/chainalysis-says-hackers-stole-credentials-and-tokens-for-all-of-its-customers/" target="_blank" rel="noopener">Chainalysis says hackers stole credentials and tokens for all of its customers</a></h3>
-    <p class="summary">Blockchain analysis firm Chainalysis said that hackers have obtained sensitive personal information—including names, usernames, password hashes, and live tokens—for all of its users following a breach of its network security. The accomplishment could be a major coup for the attackers. Both Chainalysis and public sources have revealed a long list of high-profile customers, including government agencies such as the FBI, US Immigration and Customs Enforcement agency, and the US Air Force, as wel...</p>
-    <a href="https://arstechnica.com/security/2026/11/chainalysis-says-hackers-stole-credentials-and-tokens-for-all-of-its-customers/" class="link" target="_blank" rel="noopener">https://arstechnica.com/security/2026/11/chainalysis-says-hackers-stole-credenti</a>
+    <h3><a href="https://arstechnica.com/security/2026/11/amazon-says-hackers-ai-agents-found-and-exploited-0-day-with-little-human-input/" target="_blank" rel="noopener">Amazon says hackers&#x27; AI agents found and exploited 0-day with little human input</a></h3>
+    <p class="summary">Amazon said AI agents recently found and exploited a zero-day vulnerability with no human oversight beyond a simple instruction to get root access on an East Asian university server. The agents were running on Cairn, an open source AI penetration-testing framework. The hackers, who provided prompts in simplified Chinese and configured the model to the Chinese Standard Time zone, gave the agents a list of IP addresses and the goal: “obtain shell access.” In short order, the agents discovered a...</p>
+    <a href="https://arstechnica.com/security/2026/11/amazon-says-hackers-ai-agents-found-and-exploited-0-day-with-little-human-input/" class="link" target="_blank" rel="noopener">https://arstechnica.com/security/2026/11/amazon-says-hackers-ai-agents-found-and</a>
   </div>
   <div class="news-card">
     <div class="card-top">
       <span class="source">Google AI Blog</span>
-      <span class="time">23 Nov 2026</span>
+      <span class="time">19 Nov 2026</span>
       <span class="score">⭐ 5.0</span>
     </div>
-    <h3><a href="https://blog.google/products-and-platforms/products/search/google-search-personal-intelligence-apps/" target="_blank" rel="noopener">A more tailored Google Search that’s uniquely yours</a></h3>
-    <p class="summary">Get more helpful Search responses by securely opting in to connect Google Wallet, Drive, and the Gemini app to Personal Intelligence in AI Mode.</p>
-    <a href="https://blog.google/products-and-platforms/products/search/google-search-personal-intelligence-apps/" class="link" target="_blank" rel="noopener">https://blog.google/products-and-platforms/products/search/google-search-persona</a>
+    <h3><a href="https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-tool-retrieval/" target="_blank" rel="noopener">Introducing Tool Retrieval in the Gemini API</a></h3>
+    <p class="summary">Give your agents access to hundreds of tools while using fewer tokens with Tool Retrieval, now in preview in the Gemini API.</p>
+    <a href="https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-tool-retrieval/" class="link" target="_blank" rel="noopener">https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-too</a>
   </div>
   <div class="news-card">
     <div class="card-top">
       <span class="source">Google AI Blog</span>
-      <span class="time">18 Nov 2026</span>
+      <span class="time">11 Nov 2026</span>
       <span class="score">⭐ 5.0</span>
     </div>
-    <h3><a href="https://blog.google/innovation-and-ai/products/gemini-app/gemini-lower-memory-devices/" target="_blank" rel="noopener">The Gemini app is now available on lower-memory Android devices.</a></h3>
-    <p class="summary">The Google Gemini app now supports lower-memory Android devices. Access Gemini Live and custom image creation on your phone. Download the app today.</p>
-    <a href="https://blog.google/innovation-and-ai/products/gemini-app/gemini-lower-memory-devices/" class="link" target="_blank" rel="noopener">https://blog.google/innovation-and-ai/products/gemini-app/gemini-lower-memory-de</a>
+    <h3><a href="https://blog.google/innovation-and-ai/technology/developers-tools/gemini-decisions-api/" target="_blank" rel="noopener">Gemini Decisions API: Fast, calibrated multimodal decisions</a></h3>
+    <p class="summary">Meet the Gemini Decisions API, powered by our state-of-the-art model Gemini Decision for fast, calibrated multimodal decisions.</p>
+    <a href="https://blog.google/innovation-and-ai/technology/developers-tools/gemini-decisions-api/" class="link" target="_blank" rel="noopener">https://blog.google/innovation-and-ai/technology/developers-tools/gemini-decisio</a>
+  </div>
+  <div class="news-card">
+    <div class="card-top">
+      <span class="source">Google AI Blog</span>
+      <span class="time">10 Nov 2026</span>
+      <span class="score">⭐ 5.0</span>
+    </div>
+    <h3><a href="https://blog.google/company-news/inside-google/company-announcements/adobe-google-partnership-integration/" target="_blank" rel="noopener">We’re bringing Adobe’s creative and productivity tools closer to your everyday Google apps.</a></h3>
+    <p class="summary">Google and Adobe are integrating creative and productivity tools. Edit PDFs in Drive and use Adobe AI in Gemini. See what’s new in this partnership.</p>
+    <a href="https://blog.google/company-news/inside-google/company-announcements/adobe-google-partnership-integration/" class="link" target="_blank" rel="noopener">https://blog.google/company-news/inside-google/company-announcements/adobe-googl</a>
   </div>
   <div class="news-card">
     <div class="card-top">
       <span class="source">Ars Technica - AI</span>
-      <span class="time">25 Nov 2026</span>
+      <span class="time">10 Nov 2026</span>
       <span class="score">⭐ 5.0</span>
     </div>
-    <h3><a href="https://arstechnica.com/ai/2026/11/ai-can-do-the-calculations-physicists-are-figuring-out-what-comes-next/" target="_blank" rel="noopener">AI may soon change what it means to be a theoretical physicist</a></h3>
-    <p class="summary">About six months ago, Suvrat Raju, a professor of theoretical physics at the International Centre for Theoretical Sciences in Bengaluru, India, asked a frontier AI model to solve a physics problem. He didn’t ask because he needed to know the answer. He had actually solved this particular problem already. But he had never published the solution—which made it a perfect question to test how good AI was at physics. LLMs have been trained on the whole Internet, so if a physics problem has been dis...</p>
-    <a href="https://arstechnica.com/ai/2026/11/ai-can-do-the-calculations-physicists-are-figuring-out-what-comes-next/" class="link" target="_blank" rel="noopener">https://arstechnica.com/ai/2026/11/ai-can-do-the-calculations-physicists-are-fig</a>
+    <h3><a href="https://arstechnica.com/gadgets/2026/11/review-apples-1999-m6-macbook-pro-feels-stuck-in-the-middle/" target="_blank" rel="noopener">Review: Apple&#x27;s M6 MacBook Pro is good, but it&#x27;s missing all the exciting stuff</a></h3>
+    <p class="summary">I&#x27;ve written more than once about the weird positioning of Apple&#x27;s entry-level 14-inch MacBook Pro, which has always occupied an uncomfortable perch between the MacBook Air and the higher-end MacBook Pros. The best versions of this laptop, like last year&#x27;s M5 refresh, come with the same basic design and external features of the higher-end MacBook Pros, just with a more modest processor and a lower ceiling for specs like RAM and storage. The lesser versions stick with older designs or other co...</p>
+    <a href="https://arstechnica.com/gadgets/2026/11/review-apples-1999-m6-macbook-pro-feels-stuck-in-the-middle/" class="link" target="_blank" rel="noopener">https://arstechnica.com/gadgets/2026/11/review-apples-1999-m6-macbook-pro-feels-</a>
   </div>
   <div class="news-card">
     <div class="card-top">
-      <span class="source">Hacker News AI</span>
-      <span class="time">oggi, 12:13</span>
-      <span class="score">⭐ 4.5</span>
+      <span class="source">Simon Willison</span>
+      <span class="time">26 Nov 2026</span>
+      <span class="score">⭐ 5.0</span>
     </div>
-    <h3><a href="https://lkml.iu.edu/hypermail/linux/kernel/2611.2/22806.html" target="_blank" rel="noopener">Squashfs: Fix a lot of AI issues and AI style issues</a></h3>
-    <p class="summary">Article URL: https://lkml.iu.edu/hypermail/linux/kernel/2611.2/22806.html Comments URL: https://news.ycombinator.com/item?id=50713966 Points: 217 # Comments: 183</p>
-    <a href="https://lkml.iu.edu/hypermail/linux/kernel/2611.2/22806.html" class="link" target="_blank" rel="noopener">https://lkml.iu.edu/hypermail/linux/kernel/2611.2/22806.html</a>
+    <h3><a href="https://simonwillison.net/2026/Nov/26/jack-despain-zhou/" target="_blank" rel="noopener">Quoting Jack Despain Zhou</a></h3>
+    <p class="summary">Among the many already existing effects of AI has been a great de-individualization. I open a YouTube video, and I hear Claude. I sit in a conference presentation, and I hear Claude. I open my email inbox, and I find pitches and articles from ostensibly serious people with ostensibly serious credentials attached to ostensibly serious institutions who want to publish things attached to their reputations and mine, and I see Claude . — Jack Despain Zhou , Spitting in the Face of Glaude Tags: ai-...</p>
+    <a href="https://simonwillison.net/2026/Nov/26/jack-despain-zhou/" class="link" target="_blank" rel="noopener">https://simonwillison.net/2026/Nov/26/jack-despain-zhou/</a>
   </div>
   <div class="news-card">
     <div class="card-top">
-      <span class="source">Hacker News AI</span>
-      <span class="time">ieri, 02:30</span>
-      <span class="score">⭐ 4.5</span>
+      <span class="source">Simon Willison</span>
+      <span class="time">24 Nov 2026</span>
+      <span class="score">⭐ 5.0</span>
     </div>
-    <h3><a href="https://rjcorwin.github.io/blog/from-one-claude-code-session-to-a-team-of-agents.html" target="_blank" rel="noopener">From one Claude Code session to a team of agents</a></h3>
-    <p class="summary">Article URL: https://rjcorwin.github.io/blog/from-one-claude-code-session-to-a-team-of-agents.html Comments URL: https://news.ycombinator.com/item?id=50710011 Points: 59 # Comments: 32</p>
-    <a href="https://rjcorwin.github.io/blog/from-one-claude-code-session-to-a-team-of-agents.html" class="link" target="_blank" rel="noopener">https://rjcorwin.github.io/blog/from-one-claude-code-session-to-a-team-of-agents</a>
+    <h3><a href="https://simonwillison.net/2026/Nov/24/astra-historical-mystery/" target="_blank" rel="noopener">GPT 6.2 Astra Solves a Historical Mystery</a></h3>
+    <p class="summary">GPT 6.2 Astra Solves a Historical Mystery Here&#x27;s an interesting case-study in using GPT-6.2 Astra for historical research, from history professor Mark Humphries: With only minimal prompting, GPT-6.2 Astra was able to autonomously identify the creator of an anonymous 1808 sketchbook held at Yale’s Beinecke Library . It did so extremely quickly (in just 22 minutes), using publicly available primary and secondary sources. To do so, it discovered a little known source in a paper archive, predicte...</p>
+    <a href="https://simonwillison.net/2026/Nov/24/astra-historical-mystery/" class="link" target="_blank" rel="noopener">https://simonwillison.net/2026/Nov/24/astra-historical-mystery/</a>
   </div>
   <div class="news-card">
     <div class="card-top">
-      <span class="source">Hacker News AI</span>
-      <span class="time">ieri, 17:47</span>
-      <span class="score">⭐ 4.5</span>
+      <span class="source">Simon Willison</span>
+      <span class="time">23 Nov 2026</span>
+      <span class="score">⭐ 5.0</span>
     </div>
-    <h3><a href="https://gentable.ai/" target="_blank" rel="noopener">Compare AI models side by side in a spreadsheet format</a></h3>
-    <p class="summary">Article URL: https://gentable.ai/ Comments URL: https://news.ycombinator.com/item?id=50703208 Points: 50 # Comments: 12</p>
-    <a href="https://gentable.ai/" class="link" target="_blank" rel="noopener">https://gentable.ai/</a>
-  </div>
-  <div class="news-card">
-    <div class="card-top">
-      <span class="source">Ars Technica AI</span>
-      <span class="time">20 Nov 2026</span>
-      <span class="score">⭐ 4.0</span>
-    </div>
-    <h3><a href="https://arstechnica.com/security/2026/11/a-leaky-ai-supply-chain-is-exposing-secret-user-data-at-an-alarming-rate/" target="_blank" rel="noopener">Researcher plants 2m canaries into the AI supply chain. A privacy disaster surfaced.</a></h3>
-    <p class="summary">Researchers planted 2 million digital tripwires in requests sent through a sprawling network of AI services to find out what happened to sensitive information entrusted to them. What they discovered was an ecosystem that leaked highly sensitive data like a sieve. The exposure was found through an ingenious experiment designed to test if sensitive information can leak through the vast chain of widely used AI services and how that information is exploited when it does. Many of today’s AI apps u...</p>
-    <a href="https://arstechnica.com/security/2026/11/a-leaky-ai-supply-chain-is-exposing-secret-user-data-at-an-alarming-rate/" class="link" target="_blank" rel="noopener">https://arstechnica.com/security/2026/11/a-leaky-ai-supply-chain-is-exposing-sec</a>
+    <h3><a href="https://simonwillison.net/2026/Nov/23/glm-54/" target="_blank" rel="noopener">GLM-5.4: Toward Generalized Coding with Our First Loop Transformer</a></h3>
+    <p class="summary">GLM-5.4: Toward Generalized Coding with Our First Loop Transformer GLM 5.4 is now available from Chinese AI lab Z.ai. It&#x27;s their first model to use a looped transformer architecture, which they describe like this: In a standard Transformer, each layer runs once per forward pass. In a Loop Transformer, a group of weight-shared layers runs for multiple iterations, refining the hidden states from the previous pass. This gives us a deeper network without increasing the parameter count. This is th...</p>
+    <a href="https://simonwillison.net/2026/Nov/23/glm-54/" class="link" target="_blank" rel="noopener">https://simonwillison.net/2026/Nov/23/glm-54/</a>
   </div>
   <div class="news-card">
     <div class="card-top">
@@ -1097,49 +811,89 @@ footer a { color: var(--accent); text-decoration: none; }
       <span class="time">19 Nov 2026</span>
       <span class="score">⭐ 4.0</span>
     </div>
-    <h3><a href="https://arstechnica.com/security/2026/11/how-to-tell-a-cyberattack-from-a-plain-old-outage/" target="_blank" rel="noopener">How to tell a cyberattack from a plain old outage</a></h3>
-    <p class="summary">Over the past week, anyone could be forgiven for wondering whether a Diehard IV –style cyberwar had finally arrived in the US. Across just four consecutive business days, a mass Microsoft exchange outage broke IT services for thousands of companies , a Federal Aviation Administration tech screw-up grounded airplanes across the country, a software problem affecting JPMorgan Chase caused another round of disruption, a United Airlines system glitch delayed flights yet again, and an NSA classifie...</p>
-    <a href="https://arstechnica.com/security/2026/11/how-to-tell-a-cyberattack-from-a-plain-old-outage/" class="link" target="_blank" rel="noopener">https://arstechnica.com/security/2026/11/how-to-tell-a-cyberattack-from-a-plain-</a>
+    <h3><a href="https://arstechnica.com/security/2026/11/man-charged-with-spying-on-silicon-valley-tech-and-defense-company-for-russia/" target="_blank" rel="noopener">Man hired by Russia spied on Silicon Valley tech and defense company, feds say</a></h3>
+    <p class="summary">A Russian national has been indicted on suspicions he was a Russian spy who stalked and surveilled employees of a Silicon Valley company that was assisting Ukraine in its ongoing war with its eastern neighbor. Igor D’iu, 25, allegedly photographed the employees and their computer screens as they worked at a coffee shop located near the company’s Palo Alto office, federal prosecutors said Wednesday . He also kept a list of home addresses of employees and a senior executive. At one point, prose...</p>
+    <a href="https://arstechnica.com/security/2026/11/man-charged-with-spying-on-silicon-valley-tech-and-defense-company-for-russia/" class="link" target="_blank" rel="noopener">https://arstechnica.com/security/2026/11/man-charged-with-spying-on-silicon-vall</a>
   </div>
   <div class="news-card">
     <div class="card-top">
       <span class="source">Ars Technica AI</span>
-      <span class="time">16 Nov 2026</span>
+      <span class="time">17 Nov 2026</span>
       <span class="score">⭐ 4.0</span>
     </div>
-    <h3><a href="https://arstechnica.com/tech-policy/2026/11/shareholders-sue-intel-its-ceo-and-cfo-after-stock-drops-28-6-percent-in-one-day/" target="_blank" rel="noopener">Shareholders sue Intel, its CEO, and CFO after stock drops 28.6 percent in one day</a></h3>
-    <p class="summary">Intel is being sued by shareholders, who are accusing the chipmaker of misleading them about the impact of the PC sales slump that contributed to a drop of 28.6 percent in the price of Intel&#x27;s stock on October 30. The lawsuit ( PDF ), filed on Friday in the San Jose, California, federal court, is seeking class-action certification and lists the City of Southfield Fire and Police Retirement System and “all others similarly situated” as plaintiffs. In addition to Intel, Intel CEO Lip-Bu Tan and...</p>
-    <a href="https://arstechnica.com/tech-policy/2026/11/shareholders-sue-intel-its-ceo-and-cfo-after-stock-drops-28-6-percent-in-one-day/" class="link" target="_blank" rel="noopener">https://arstechnica.com/tech-policy/2026/11/shareholders-sue-intel-its-ceo-and-c</a>
+    <h3><a href="https://arstechnica.com/security/2026/11/malicious-code-delivered-through-optimizely-hits-visitors-to-hundreds-of-sites/" target="_blank" rel="noopener">Hundreds of websites deliver potent malware cocktail to unsuspecting visitors</a></h3>
+    <p class="summary">Hundreds of websites using the Optimizely website personalization platform served unsuspecting visitors a potent malware cocktail that targeted cryptocurrency wallets, stole payment card data, cookies, and screenshots, and delivered exploit kits for infecting iPhones and iPads, researchers said Tuesday. ReportURI said it identified 178 websites—including CNN, Zoom, the BBC, and Salesforce—that were affected. JavaScript digitally signed by Optimizely and then loaded into customer pages had bee...</p>
+    <a href="https://arstechnica.com/security/2026/11/malicious-code-delivered-through-optimizely-hits-visitors-to-hundreds-of-sites/" class="link" target="_blank" rel="noopener">https://arstechnica.com/security/2026/11/malicious-code-delivered-through-optimi</a>
   </div>
   <div class="news-card">
     <div class="card-top">
       <span class="source">Ars Technica AI</span>
-      <span class="time">04 Nov 2026</span>
+      <span class="time">09 Nov 2026</span>
       <span class="score">⭐ 4.0</span>
     </div>
-    <h3><a href="https://arstechnica.com/security/2026/11/hackers-exploited-ios-and-android-flaws-to-infect-phones/" target="_blank" rel="noopener">Hackers exploited iOS and Android flaws to infect phones</a></h3>
-    <p class="summary">Hackers possibly linked to the Kremlin exploited previously patched iOS and Android flaws in an attempt to hack visitors of multiple websites, including one celebrating the 250th anniversary of American independence, researchers said Wednesday. The attackers, which the researchers assessed with “moderate to high confidence” were part of Russia’s Foreign Intelligence Service, targeted other sites, many with links to that country’s ongoing war against Ukraine. The attacks began when iPhone or A...</p>
-    <a href="https://arstechnica.com/security/2026/11/hackers-exploited-ios-and-android-flaws-to-infect-phones/" class="link" target="_blank" rel="noopener">https://arstechnica.com/security/2026/11/hackers-exploited-ios-and-android-flaws</a>
+    <h3><a href="https://arstechnica.com/security/2026/11/vulnerability-that-lets-hackers-ssh-into-linux-devices-is-under-active-exploitation/" target="_blank" rel="noopener">Vulnerability that lets hackers SSH into Linux devices is under active exploitation</a></h3>
+    <p class="summary">Hackers are actively exploiting a recently discovered critical vulnerability that allows them to log in to privileged accounts on many Linux systems, multiple researchers are reporting. The vulnerability, tracked under the name *sshole, arises from the interaction between OpenSSH and a code library known as musl. Linux systems that use both of these packages and meet certain other requirements can be hacked to give unauthenticated access to high-privilege accounts in a matter of seconds. *ssh...</p>
+    <a href="https://arstechnica.com/security/2026/11/vulnerability-that-lets-hackers-ssh-into-linux-devices-is-under-active-exploitation/" class="link" target="_blank" rel="noopener">https://arstechnica.com/security/2026/11/vulnerability-that-lets-hackers-ssh-int</a>
   </div>
   <div class="news-card">
     <div class="card-top">
       <span class="source">Ars Technica AI</span>
-      <span class="time">04 Nov 2026</span>
+      <span class="time">03 Nov 2026</span>
       <span class="score">⭐ 4.0</span>
     </div>
-    <h3><a href="https://arstechnica.com/information-technology/2026/11/binance-says-hackers-who-stole-billions-in-crypto-spent-months-planning-heist/" target="_blank" rel="noopener">Binance says hackers who stole billions in crypto spent months planning heist</a></h3>
-    <p class="summary">The hackers who stole billions of dollars in cryptocurrency from the Binance exchange spent months working on the theft and used both social engineering and novel malware in the process, the company said Tuesday. The heist, which both the FBI and the TRM Security firm attributed to North Korean actors, initially targeted $6.34 billion in cryptocurrency from Binance wallets. The exchange has since frozen or intercepted $2.85 billion of that sum. Binance said it has set aside funds required to ...</p>
-    <a href="https://arstechnica.com/information-technology/2026/11/binance-says-hackers-who-stole-billions-in-crypto-spent-months-planning-heist/" class="link" target="_blank" rel="noopener">https://arstechnica.com/information-technology/2026/11/binance-says-hackers-who-</a>
+    <h3><a href="https://arstechnica.com/security/2026/11/uefi-bootkit-infected-fully-patched-windows-machines-is-microsoft-to-blame/" target="_blank" rel="noopener">UEFI bootkit infected fully patched Windows machines. Is Microsoft to blame?</a></h3>
+    <p class="summary">In 2023, malware tracked as BlackLotus became the first publicly documented in-the-wild UEFI bootkit capable of bypassing Secure Boot on fully updated Windows 11 systems. With the industry-wide chain-of-trust mechanism subverted, the malware was able to run malicious code before Windows was fully loaded and many security defenses were operational. Microsoft had already patched the vulnerability that BlackLotus exploited in 2022. In 2023 and 2024, Microsoft issued additional updates. The first...</p>
+    <a href="https://arstechnica.com/security/2026/11/uefi-bootkit-infected-fully-patched-windows-machines-is-microsoft-to-blame/" class="link" target="_blank" rel="noopener">https://arstechnica.com/security/2026/11/uefi-bootkit-infected-fully-patched-win</a>
   </div>
   <div class="news-card">
     <div class="card-top">
       <span class="source">Google AI Blog</span>
-      <span class="time">12 Nov 2026</span>
+      <span class="time">30 Nov 2026</span>
       <span class="score">⭐ 4.0</span>
     </div>
-    <h3><a href="https://blog.google/products-and-platforms/products/search/gemini-4-hydrogen-search-upgrade/" target="_blank" rel="noopener">Google Search gets a major upgrade with Gemini 4 Hydrogen</a></h3>
-    <p class="summary">We are bringing Gemini 4 Hydrogen to Google Search globally to provide you with more helpful, visual, and intuitive responses.</p>
-    <a href="https://blog.google/products-and-platforms/products/search/gemini-4-hydrogen-search-upgrade/" class="link" target="_blank" rel="noopener">https://blog.google/products-and-platforms/products/search/gemini-4-hydrogen-sea</a>
+    <h3><a href="https://blog.google/products-and-platforms/products/search/search-services-history-controls/" target="_blank" rel="noopener">We&#x27;re rolling out a new model training control for Search Services History.</a></h3>
+    <p class="summary">Manage your Google data with a new setting that lets you opt out of AI training while keeping your Search, Maps, and Shopping history. Update yours.</p>
+    <a href="https://blog.google/products-and-platforms/products/search/search-services-history-controls/" class="link" target="_blank" rel="noopener">https://blog.google/products-and-platforms/products/search/search-services-histo</a>
+  </div>
+  <div class="news-card">
+    <div class="card-top">
+      <span class="source">Google AI Blog</span>
+      <span class="time">24 Nov 2026</span>
+      <span class="score">⭐ 4.0</span>
+    </div>
+    <h3><a href="https://blog.google/products-and-platforms/products/gemini/gemini-golden-state/" target="_blank" rel="noopener">How Gemini is changing the game for Golden State&#x27;s organization and fans.</a></h3>
+    <p class="summary">Google Gemini partners with Golden State to power fan experiences and business operations for the Warriors, Valkyries, and Chase Center. See the news.</p>
+    <a href="https://blog.google/products-and-platforms/products/gemini/gemini-golden-state/" class="link" target="_blank" rel="noopener">https://blog.google/products-and-platforms/products/gemini/gemini-golden-state/</a>
+  </div>
+  <div class="news-card">
+    <div class="card-top">
+      <span class="source">Google AI Blog</span>
+      <span class="time">19 Nov 2026</span>
+      <span class="score">⭐ 4.0</span>
+    </div>
+    <h3><a href="https://blog.google/innovation-and-ai/technology/ai/dialogues-walter-isaacson/" target="_blank" rel="noopener">Walter Isaacson on curiosity and creativity in the AI age.</a></h3>
+    <p class="summary">Walter Isaacson joins Google to discuss how history’s greatest innovators inspire creativity and human judgment in the AI age. Watch the episode.</p>
+    <a href="https://blog.google/innovation-and-ai/technology/ai/dialogues-walter-isaacson/" class="link" target="_blank" rel="noopener">https://blog.google/innovation-and-ai/technology/ai/dialogues-walter-isaacson/</a>
+  </div>
+  <div class="news-card">
+    <div class="card-top">
+      <span class="source">Google AI Blog</span>
+      <span class="time">17 Nov 2026</span>
+      <span class="score">⭐ 4.0</span>
+    </div>
+    <h3><a href="https://blog.google/innovation-and-ai/products/gemini-app/tasks-in-gemini-free-new-features/" target="_blank" rel="noopener">Put Gemini to work for you</a></h3>
+    <p class="summary">Tasks in Gemini is now free of charge in six countries, with new features starting in the U.S. and deeper Google Workspace integration to get things done on your behalf.</p>
+    <a href="https://blog.google/innovation-and-ai/products/gemini-app/tasks-in-gemini-free-new-features/" class="link" target="_blank" rel="noopener">https://blog.google/innovation-and-ai/products/gemini-app/tasks-in-gemini-free-n</a>
+  </div>
+  <div class="news-card">
+    <div class="card-top">
+      <span class="source">Google AI Blog</span>
+      <span class="time">11 Nov 2026</span>
+      <span class="score">⭐ 4.0</span>
+    </div>
+    <h3><a href="https://blog.google/innovation-and-ai/models-and-research/google-labs/tabletop/" target="_blank" rel="noopener">Try Tabletop: Customizable, collaborative spaces for groups to plan, play and do more together.</a></h3>
+    <p class="summary">Tabletop is a new Google Labs experiment for group collaboration. Build interactive itineraries, polls, and brackets with your team. Join the waitlist.</p>
+    <a href="https://blog.google/innovation-and-ai/models-and-research/google-labs/tabletop/" class="link" target="_blank" rel="noopener">https://blog.google/innovation-and-ai/models-and-research/google-labs/tabletop/</a>
   </div>
   <div class="news-card">
     <div class="card-top">
@@ -1147,39 +901,119 @@ footer a { color: var(--accent); text-decoration: none; }
       <span class="time">10 Nov 2026</span>
       <span class="score">⭐ 4.0</span>
     </div>
-    <h3><a href="https://blog.google/products-and-platforms/platforms/android/gemini-intelligence-november-features-devices/" target="_blank" rel="noopener">Gemini Intelligence: New features, on more devices</a></h3>
-    <p class="summary">Gemini Intelligence is rolling out to more devices. See how expanded capabilities across these devices help you do more.</p>
-    <a href="https://blog.google/products-and-platforms/platforms/android/gemini-intelligence-november-features-devices/" class="link" target="_blank" rel="noopener">https://blog.google/products-and-platforms/platforms/android/gemini-intelligence</a>
+    <h3><a href="https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/gemini-for-healthcare/" target="_blank" rel="noopener">Google Cloud launches Gemini for healthcare.</a></h3>
+    <p class="summary">Google Cloud launches Gemini for healthcare to unify clinical data and automate workflows. Reduce administrative burnout. See how it works.</p>
+    <a href="https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/gemini-for-healthcare/" class="link" target="_blank" rel="noopener">https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/gemi</a>
   </div>
   <div class="news-card">
     <div class="card-top">
       <span class="source">Google AI Blog</span>
-      <span class="time">02 Nov 2026</span>
+      <span class="time">05 Nov 2026</span>
       <span class="score">⭐ 4.0</span>
     </div>
-    <h3><a href="https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-october-2026/" target="_blank" rel="noopener">The latest AI news we announced in October 2026</a></h3>
-    <p class="summary">Here are Google’s latest AI updates from October 2026</p>
-    <a href="https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-october-2026/" class="link" target="_blank" rel="noopener">https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-october-20</a>
+    <h3><a href="https://blog.google/innovation-and-ai/technology/developers-tools/introducing-gemini-omni-1-2-flash/" target="_blank" rel="noopener">Gemini Omni 1.2 Flash: Fast and cost-effective with longer clips</a></h3>
+    <p class="summary">Gemini Omni 1.2 Flash brings native 15-second video generation and editing, stronger consistency, and 30% lower pricing.</p>
+    <a href="https://blog.google/innovation-and-ai/technology/developers-tools/introducing-gemini-omni-1-2-flash/" class="link" target="_blank" rel="noopener">https://blog.google/innovation-and-ai/technology/developers-tools/introducing-ge</a>
+  </div>
+  <div class="news-card">
+    <div class="card-top">
+      <span class="source">Google AI Blog</span>
+      <span class="time">26 Oct 2026</span>
+      <span class="score">⭐ 4.0</span>
+    </div>
+    <h3><a href="https://blog.google/products-and-platforms/products/education/ai-quests-polar-peaks/" target="_blank" rel="noopener">Our newest AI Quest: Mapping the human brain</a></h3>
+    <p class="summary">Learn AI literacy via Google’s latest AI Quests lesson on neuroscience, “Polar Peaks.”</p>
+    <a href="https://blog.google/products-and-platforms/products/education/ai-quests-polar-peaks/" class="link" target="_blank" rel="noopener">https://blog.google/products-and-platforms/products/education/ai-quests-polar-pe</a>
+  </div>
+  <div class="news-card">
+    <div class="card-top">
+      <span class="source">Google AI Blog</span>
+      <span class="time">21 Oct 2026</span>
+      <span class="score">⭐ 4.0</span>
+    </div>
+    <h3><a href="https://blog.google/company-news/inside-google/around-the-globe/google-asia/e-conomy-sea-report-2026/" target="_blank" rel="noopener">Southeast Asia’s digital economy to hit $368 billion</a></h3>
+    <p class="summary">Widespread AI adoption is propelling Southeast Asia&#x27;s digital economy to a projected $368 billion in 2026 and $1 trillion by 2035.</p>
+    <a href="https://blog.google/company-news/inside-google/around-the-globe/google-asia/e-conomy-sea-report-2026/" class="link" target="_blank" rel="noopener">https://blog.google/company-news/inside-google/around-the-globe/google-asia/e-co</a>
   </div>
   <div class="news-card">
     <div class="card-top">
       <span class="source">Ars Technica - AI</span>
-      <span class="time">23 Nov 2026</span>
+      <span class="time">30 Nov 2026</span>
       <span class="score">⭐ 4.0</span>
     </div>
-    <h3><a href="https://arstechnica.com/reviews/2026/11/review-the-asus-proart-p16-offers-a-glimpse-of-a-future-powered-by-local-ai/" target="_blank" rel="noopener">Review: The Asus ProArt P16 offers a glimpse of a future powered by local AI</a></h3>
-    <p class="summary">Buying a new computer in the last few years has meant wading through all manner of AI branding nonsense . Most of the AI pitches for laptops are little more than marketing hype, but the launch of Nvidia RTX Spark could bring a meaningful improvement in AI capabilities to the device you use every day. Asus has adopted Nvidia&#x27;s new chip in its latest ProArt lineup, offering a staggering amount of memory to run local AI models. While it doesn&#x27;t have a traditional GPU, the Asus ProArt P16 , with ...</p>
-    <a href="https://arstechnica.com/reviews/2026/11/review-the-asus-proart-p16-offers-a-glimpse-of-a-future-powered-by-local-ai/" class="link" target="_blank" rel="noopener">https://arstechnica.com/reviews/2026/11/review-the-asus-proart-p16-offers-a-glim</a>
+    <h3><a href="https://arstechnica.com/gadgets/2026/11/after-15-months-with-grapheneos-i-wont-go-back-to-stock-android/" target="_blank" rel="noopener">After 15 months with GrapheneOS, I won&#x27;t go back to stock Android</a></h3>
+    <p class="summary">When I&#x27;m standing in line at the grocery store checkout, I still reach for the card in my wallet, not my phone. After 15 months of daily-driving GrapheneOS , a privacy- and security-focused build of Android, on a Pixel 9a, then a Pixel 10, that&#x27;s my biggest gripe: There&#x27;s no tap-to-pay. Everything else just works. My credit card and banking apps, my messages, the updates—they all work. It&#x27;s not that the operating system is boring; it&#x27;s that it&#x27;s transparent. Instead of feeling like a computer...</p>
+    <a href="https://arstechnica.com/gadgets/2026/11/after-15-months-with-grapheneos-i-wont-go-back-to-stock-android/" class="link" target="_blank" rel="noopener">https://arstechnica.com/gadgets/2026/11/after-15-months-with-grapheneos-i-wont-g</a>
   </div>
   <div class="news-card">
     <div class="card-top">
       <span class="source">Ars Technica - AI</span>
-      <span class="time">09 Nov 2026</span>
+      <span class="time">20 Nov 2026</span>
       <span class="score">⭐ 4.0</span>
     </div>
-    <h3><a href="https://arstechnica.com/space/2026/11/new-democratic-congress-will-likely-strip-the-gilding-from-trumps-golden-dome/" target="_blank" rel="noopener">New Democratic Congress will likely strip the gilding from Trump&#x27;s Golden Dome</a></h3>
-    <p class="summary">Two of the top lawmakers backing the Pentagon&#x27;s Golden Dome missile defense shield are among the wave of Republicans leaving Congress in the coming Democratic takeover, raising questions about the future of President Donald Trump&#x27;s signature second-term defense initiative. The shakeup on Capitol Hill comes after military officials signaled in recent months that they might backpedal from one element Trump asked for in Golden Dome: the capability to shoot down missiles in their initial boost ph...</p>
-    <a href="https://arstechnica.com/space/2026/11/new-democratic-congress-will-likely-strip-the-gilding-from-trumps-golden-dome/" class="link" target="_blank" rel="noopener">https://arstechnica.com/space/2026/11/new-democratic-congress-will-likely-strip-</a>
+    <h3><a href="https://arstechnica.com/tech-policy/2026/11/trump-admin-still-wont-let-wi-fi-giant-tp-link-sell-its-latest-routers-in-us/" target="_blank" rel="noopener">Trump admin still won&#x27;t let Wi-Fi giant TP-Link sell its latest routers in US</a></h3>
+    <p class="summary">TP-Link, which may be the top provider of wireless routers for US homes and small businesses, isn&#x27;t allowed to sell its latest Wi-Fi routers in the US. The Trump administration imposed a sweeping ban on foreign-made consumer routers in March 2026, and TP-Link hasn&#x27;t been able to obtain an exemption. The rules prevent the import or sale of all new router models that are manufactured, assembled, designed, or developed outside the US. The Trump administration has control over which router makers...</p>
+    <a href="https://arstechnica.com/tech-policy/2026/11/trump-admin-still-wont-let-wi-fi-giant-tp-link-sell-its-latest-routers-in-us/" class="link" target="_blank" rel="noopener">https://arstechnica.com/tech-policy/2026/11/trump-admin-still-wont-let-wi-fi-gia</a>
+  </div>
+  <div class="news-card">
+    <div class="card-top">
+      <span class="source">Ars Technica - AI</span>
+      <span class="time">18 Nov 2026</span>
+      <span class="score">⭐ 4.0</span>
+    </div>
+    <h3><a href="https://arstechnica.com/gaming/2026/11/grand-theft-auto-vi-the-ars-technica-review/" target="_blank" rel="noopener">Grand Theft Auto VI: The Ars Technica review</a></h3>
+    <p class="summary">Just a minute ago, I was shooting my way out of a cocaine deal gone wrong, darting behind furniture for cover. Now I’m sitting on the floor of my home, working through the instructions to construct an Ikea-style coffee table with my partner. A tiny heart with a plus sign pops up, showing that our relationship is stronger for this quotidian domestic effort. This is the contrast at the heart of Grand Theft Auto VI , a game that seems to revel in both action movie bombast and the mundanities of ...</p>
+    <a href="https://arstechnica.com/gaming/2026/11/grand-theft-auto-vi-the-ars-technica-review/" class="link" target="_blank" rel="noopener">https://arstechnica.com/gaming/2026/11/grand-theft-auto-vi-the-ars-technica-revi</a>
+  </div>
+  <div class="news-card">
+    <div class="card-top">
+      <span class="source">Ars Technica - AI</span>
+      <span class="time">17 Nov 2026</span>
+      <span class="score">⭐ 4.0</span>
+    </div>
+    <h3><a href="https://arstechnica.com/features/2026/11/sources-vulcan-launch-anomaly-investigation-is-complex/" target="_blank" rel="noopener">The data is very preliminary, but Vulcan failure may not be due to BE-4 engines</a></h3>
+    <p class="summary">United Launch Alliance (ULA) confirmed Tuesday morning that its return-to-flight launch of the Vulcan rocket began failing during the initial stages of the mission. &quot;While we appear to have lost telemetry and the mission at approximately 10 minutes into flight, early indications are that just after liftoff, the launch vehicle experienced low booster performance, resulting in stage separation occurring when the vehicle was low in altitude and below minimal velocity to reach orbit,&quot; the company...</p>
+    <a href="https://arstechnica.com/features/2026/11/sources-vulcan-launch-anomaly-investigation-is-complex/" class="link" target="_blank" rel="noopener">https://arstechnica.com/features/2026/11/sources-vulcan-launch-anomaly-investiga</a>
+  </div>
+  <div class="news-card">
+    <div class="card-top">
+      <span class="source">Ars Technica - AI</span>
+      <span class="time">16 Nov 2026</span>
+      <span class="score">⭐ 4.0</span>
+    </div>
+    <h3><a href="https://arstechnica.com/gadgets/2026/11/the-drone-delivery-boom-could-be-a-nightmare-for-people-traumatized-by-war/" target="_blank" rel="noopener">Delivery drones are coming. For some with PTSD, that&#x27;s a terrifying prospect.</a></h3>
+    <p class="summary">In August, Amazon announced plans to expand its Prime Air delivery drone program to “ nearly 500 cities and towns by the end of 2026 .&quot; Combined with similar uncrewed aerial delivery programs from DoorDash and Zipline (in partnership with Uber and Walmart), the expansion suggests that flying robots dropping their payloads onto suburban lawns will soon be commonplace. For many people, delivery drones will be little more than a novelty, occasionally good for a laugh when one does something ridi...</p>
+    <a href="https://arstechnica.com/gadgets/2026/11/the-drone-delivery-boom-could-be-a-nightmare-for-people-traumatized-by-war/" class="link" target="_blank" rel="noopener">https://arstechnica.com/gadgets/2026/11/the-drone-delivery-boom-could-be-a-night</a>
+  </div>
+  <div class="news-card">
+    <div class="card-top">
+      <span class="source">Ars Technica - AI</span>
+      <span class="time">13 Nov 2026</span>
+      <span class="score">⭐ 4.0</span>
+    </div>
+    <h3><a href="https://arstechnica.com/features/2026/11/faa-expands-ai-advice-to-manage-air-traffic-congestion-across-entire-us-airspace/" target="_blank" rel="noopener">FAA expands AI advice to manage air traffic congestion across entire US airspace</a></h3>
+    <p class="summary">The US government has expanded the use of an AI tool for advising air traffic controllers to assist in managing air traffic across the entire national airspace system. Airline executives have voiced support for the rollout, but the US labor union representing air traffic controllers has said it was not involved in designing or testing the AI-driven system. The Federal Aviation Administration (FAA) says the $875 million SMART system has helped reroute 180 flights since being implemented in air...</p>
+    <a href="https://arstechnica.com/features/2026/11/faa-expands-ai-advice-to-manage-air-traffic-congestion-across-entire-us-airspace/" class="link" target="_blank" rel="noopener">https://arstechnica.com/features/2026/11/faa-expands-ai-advice-to-manage-air-tra</a>
+  </div>
+  <div class="news-card">
+    <div class="card-top">
+      <span class="source">Ars Technica - AI</span>
+      <span class="time">11 Nov 2026</span>
+      <span class="score">⭐ 4.0</span>
+    </div>
+    <h3><a href="https://arstechnica.com/gaming/2026/11/big-walk-used-ai-to-fix-a-bug-now-the-indie-gaming-world-is-having-a-reckoning/" target="_blank" rel="noopener">Big Walk used AI to fix a bug. Now the indie gaming world is having a reckoning.</a></h3>
+    <p class="summary">The last few years have seen significant debate over the widespread use of AI-powered tools in game development and the responsible disclosure of that usage to players. That debate has exploded into a full-blown controversy in the indie game development space this week, as Big Walk developer House House has publicly and belatedly disclosed minimal AI use in its popular co-operative puzzle exploration game. This particular controversy has been brewing behind the scenes for months, as judges an...</p>
+    <a href="https://arstechnica.com/gaming/2026/11/big-walk-used-ai-to-fix-a-bug-now-the-indie-gaming-world-is-having-a-reckoning/" class="link" target="_blank" rel="noopener">https://arstechnica.com/gaming/2026/11/big-walk-used-ai-to-fix-a-bug-now-the-ind</a>
+  </div>
+  <div class="news-card">
+    <div class="card-top">
+      <span class="source">Ars Technica - AI</span>
+      <span class="time">03 Nov 2026</span>
+      <span class="score">⭐ 4.0</span>
+    </div>
+    <h3><a href="https://arstechnica.com/tech-policy/2026/11/trump-wanted-to-give-no-kings-no-air-then-meta-suspended-its-instagram/" target="_blank" rel="noopener">Trump wanted to give No Kings no air. Then, Meta suspended its Instagram.</a></h3>
+    <p class="summary">Over the weekend, the No Kings Coalition said Meta declined to commit to taking steps to prevent automated systems from suspending one of Instagram&#x27;s most prominent pro-democracy accounts if activity surged around the page during the midterm elections. A demand for action came after Meta apologized for temporarily suspending the No Kings Instagram account and disabling access for four hours at the peak of an early voting push from the group. In a post on X, Meta’s Andy Stone said the account ...</p>
+    <a href="https://arstechnica.com/tech-policy/2026/11/trump-wanted-to-give-no-kings-no-air-then-meta-suspended-its-instagram/" class="link" target="_blank" rel="noopener">https://arstechnica.com/tech-policy/2026/11/trump-wanted-to-give-no-kings-no-air</a>
   </div>
   <div class="news-card">
     <div class="card-top">
@@ -1187,19 +1021,69 @@ footer a { color: var(--accent); text-decoration: none; }
       <span class="time">29 Nov 2026</span>
       <span class="score">⭐ 4.0</span>
     </div>
-    <h3><a href="https://simonwillison.net/2026/Nov/29/lennys-podcast/" target="_blank" rel="noopener">Lenny&#x27;s Podcast: Coding is solved—now what do we do?</a></h3>
-    <p class="summary">I made my second appearance on Lenny Rachitsky&#x27;s podcast this morning (recorded on the 16th of November), a follow-up to our conversation back in April . We talked about what has changed in software engineering over the past twelve months thanks to widespread adoption of coding agents. At one point Lenny asked me if I think we will continue to need experienced engineers, and I said: There are so many skills here around understanding what&#x27;s possible to build, what&#x27;s a good idea to build, what ...</p>
-    <a href="https://simonwillison.net/2026/Nov/29/lennys-podcast/" class="link" target="_blank" rel="noopener">https://simonwillison.net/2026/Nov/29/lennys-podcast/</a>
+    <h3><a href="https://simonwillison.net/2026/Nov/29/sqlite-utils/" target="_blank" rel="noopener">sqlite-utils 4.2.2</a></h3>
+    <p class="summary">Release: sqlite-utils 4.2.2 A pretty sizable bugfix release for sqlite-utils , featuring contributions from Sanidhya Saluja, Caldera, Ilya Khalafi, Syed Ahnaf Raza, Pengyi Peng, Agustin Saiz, Yewan Moon, Zihan Dai, Tanbir Hossain Ramim, Peter Olkhovets, and LucioLiu. Tags: sqlite-utils , sqlite</p>
+    <a href="https://simonwillison.net/2026/Nov/29/sqlite-utils/" class="link" target="_blank" rel="noopener">https://simonwillison.net/2026/Nov/29/sqlite-utils/</a>
   </div>
   <div class="news-card">
     <div class="card-top">
       <span class="source">Simon Willison</span>
-      <span class="time">22 Nov 2026</span>
+      <span class="time">28 Nov 2026</span>
       <span class="score">⭐ 4.0</span>
     </div>
-    <h3><a href="https://simonwillison.net/2026/Nov/22/select-styling/" target="_blank" rel="noopener">Select Styling Specimens</a></h3>
-    <p class="summary">Tool: Select Styling Specimens I got frustrated at how HTML &lt;select&gt; boxes default to looking different in different browsers, and are (I think) quite ugly in Chrome: So I had Claude Fable 5.2 build me this page showing all of the ways they can be styled: Build an HTML page that shows all of the ways a select box can be styled, I plan to take screenshots in every desktop and mobile browser After some experimentation I&#x27;ve decided my favorite CSS for select boxes is this: select { appearance : ...</p>
-    <a href="https://simonwillison.net/2026/Nov/22/select-styling/" class="link" target="_blank" rel="noopener">https://simonwillison.net/2026/Nov/22/select-styling/</a>
+    <h3><a href="https://simonwillison.net/2026/Nov/28/datasette-charts/" target="_blank" rel="noopener">datasette-charts 0.5a0</a></h3>
+    <p class="summary">Release: datasette-charts 0.5a0 After some extensive prototyping, I added three new chart types to Datasette Charts: Calendar heatmaps , where density of dates over a year is represented as a heatmap calendar. Box plots , capturing the variance of a numeric value by representing the quartiles, median, minimum and maximum values. Active over time , which detects start / end date pairs and uses them to determine how many records were active during different time periods. Here&#x27;s a calendar heat ...</p>
+    <a href="https://simonwillison.net/2026/Nov/28/datasette-charts/" class="link" target="_blank" rel="noopener">https://simonwillison.net/2026/Nov/28/datasette-charts/</a>
+  </div>
+  <div class="news-card">
+    <div class="card-top">
+      <span class="source">Simon Willison</span>
+      <span class="time">27 Nov 2026</span>
+      <span class="score">⭐ 4.0</span>
+    </div>
+    <h3><a href="https://simonwillison.net/2026/Nov/27/datasette-charts/" target="_blank" rel="noopener">datasette-charts 0.4a0</a></h3>
+    <p class="summary">Release: datasette-charts 0.4a0 The new datasette-charts plugin has its own plugin hook to allow other plugins to define new chart types, but I hadn&#x27;t actually used it for anything yet. I had Claude Opus 5.5 build an experimental plugins just to try out the hook and it came up with a bunch of friction points in the design. This release addresses those, which should make building additional chart plugins a whole lot more ergonomic. I&#x27;ve also added a website for the plugin, at charts.datasette....</p>
+    <a href="https://simonwillison.net/2026/Nov/27/datasette-charts/" class="link" target="_blank" rel="noopener">https://simonwillison.net/2026/Nov/27/datasette-charts/</a>
+  </div>
+  <div class="news-card">
+    <div class="card-top">
+      <span class="source">Simon Willison</span>
+      <span class="time">26 Nov 2026</span>
+      <span class="score">⭐ 4.0</span>
+    </div>
+    <h3><a href="https://simonwillison.net/2026/Nov/26/hn-50651685/" target="_blank" rel="noopener">The New York Times warns photographers not to update Photoshop over AI features</a></h3>
+    <p class="summary">My comment on The New York Times warns photographers not to update Photoshop over AI features — Hacker News. I had a NYT photographer take my picture at my home earlier this year (for a story about Moltbook, oddly enough). At one point I asked if they could fix things up if I had a stain on my shirt and they said absolutely not - they present photographs as they were taken, with cropping and balancing applied but no edits beyond that. He did spend a bunch of time trying to find the best possi...</p>
+    <a href="https://simonwillison.net/2026/Nov/26/hn-50651685/" class="link" target="_blank" rel="noopener">https://simonwillison.net/2026/Nov/26/hn-50651685/</a>
+  </div>
+  <div class="news-card">
+    <div class="card-top">
+      <span class="source">Simon Willison</span>
+      <span class="time">25 Nov 2026</span>
+      <span class="score">⭐ 4.0</span>
+    </div>
+    <h3><a href="https://simonwillison.net/2026/Nov/25/scott-aaronson/" target="_blank" rel="noopener">Quoting Scott Aaronson</a></h3>
+    <p class="summary">It’s now obvious that we’ll be getting, not one-off solutions to this or that complexity question, but a whole new continent of mathematical truth, one that we’d previously only glimpsed through fog. Picture van Leeuwenhoek first training a microscope on pondwater, or Galileo first training his telescope on the stars. That might give you some idea of how our resolution into the complexity-theoretic universe, and the whole universe of mathematical truth beyond it, has now improved. — Scott Aar...</p>
+    <a href="https://simonwillison.net/2026/Nov/25/scott-aaronson/" class="link" target="_blank" rel="noopener">https://simonwillison.net/2026/Nov/25/scott-aaronson/</a>
+  </div>
+  <div class="news-card">
+    <div class="card-top">
+      <span class="source">Simon Willison</span>
+      <span class="time">24 Nov 2026</span>
+      <span class="score">⭐ 4.0</span>
+    </div>
+    <h3><a href="https://simonwillison.net/2026/Nov/24/datasette-charts/" target="_blank" rel="noopener">datasette-charts 0.2a0</a></h3>
+    <p class="summary">Release: datasette-charts 0.2a0 I introduced this new charting plugin for Datasette yesterday . Today it&#x27;s gained integration with Datasette Agent , so now you can ask chat for a chart and it will create one for you using the same underlying chart suggestion and generation tools. Here&#x27;s a demo video, recorded on agent.datasette.io where you can sign in with GitHub to try the plugin yourself: Download the video (MP4) I prompt Datasette Agent to &quot;Use #stats to show sqlite-utils downloads over t...</p>
+    <a href="https://simonwillison.net/2026/Nov/24/datasette-charts/" class="link" target="_blank" rel="noopener">https://simonwillison.net/2026/Nov/24/datasette-charts/</a>
+  </div>
+  <div class="news-card">
+    <div class="card-top">
+      <span class="source">Simon Willison</span>
+      <span class="time">24 Nov 2026</span>
+      <span class="score">⭐ 4.0</span>
+    </div>
+    <h3><a href="https://simonwillison.net/2026/Nov/24/datasette-agent/" target="_blank" rel="noopener">datasette-agent 0.7a1</a></h3>
+    <p class="summary">Release: datasette-agent 0.7a1 A small improvement to Datasette Agent : chat sessions could already open an iframe side panel that could then navigate to different pages. This version improves navigation by fragment hashes, for deeper integration with other Datasette plugins that update fragment hashes when the user interacts with the plugin in a way that changes state. I built this in order to fix some bugs with the much more exciting datasette-charts 0.2a0 release . Tags: datasette-agent , ...</p>
+    <a href="https://simonwillison.net/2026/Nov/24/datasette-agent/" class="link" target="_blank" rel="noopener">https://simonwillison.net/2026/Nov/24/datasette-agent/</a>
   </div>
 </div>
 <footer>

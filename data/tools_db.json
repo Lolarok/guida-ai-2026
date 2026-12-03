@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-02T03:57:16.174577+00:00",
-  "total": 4236,
+  "updated_at": "2026-12-03T08:40:35.568180+00:00",
+  "total": 4255,
   "tools": [
     {
       "name": "Cursor",
@@ -376,6 +376,314 @@
       "description_it": "Genera presentazioni da un prompt. Scegli lo stile, l'AI crea slide professionali. Alternativa AI a PowerPoint.",
       "rating": 3,
       "featured": false
+    },
+    {
+      "id": "916410035b6c",
+      "name": "Capstacker",
+      "url": "https://www.producthunt.com/products/capstacker",
+      "source": "Product Hunt AI (feed)",
+      "category": "altro",
+      "tags": [],
+      "pricing": "Free tier",
+      "description_it": "Hire execs and senior talent. Pay on results. \n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-03T08:40:35.333719+00:00"
+    },
+    {
+      "id": "2091145d9c86",
+      "name": "Wiro AI",
+      "url": "https://www.producthunt.com/products/wiro-ai",
+      "source": "Product Hunt AI (feed)",
+      "category": "agent",
+      "tags": [
+        "agent"
+      ],
+      "pricing": "Free tier",
+      "description_it": "AI agents with their own computer do the work you outsource\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-03T08:40:35.333812+00:00"
+    },
+    {
+      "id": "608025525c96",
+      "name": "Rook for Agent Assurance",
+      "url": "https://www.producthunt.com/products/lambdatest",
+      "source": "Product Hunt AI (feed)",
+      "category": "agent",
+      "tags": [
+        "agent",
+        "workflow",
+        "action"
+      ],
+      "pricing": "Free",
+      "description_it": "Test your AI agents across workflows, tools and actions\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-03T08:40:35.333891+00:00"
+    },
+    {
+      "id": "d9304ca8fb55",
+      "name": "Dark Studio",
+      "url": "https://www.producthunt.com/products/dark-studio",
+      "source": "Product Hunt AI (feed)",
+      "category": "coding",
+      "tags": [
+        "ide",
+        "editor",
+        "video",
+        "agent"
+      ],
+      "pricing": "Free tier",
+      "description_it": "Turns AI agents into skilled video editors\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-03T08:40:35.333962+00:00"
+    },
+    {
+      "id": "55d92ab95932",
+      "name": "Lexi's World",
+      "url": "https://www.producthunt.com/products/lexi-s-world",
+      "source": "Product Hunt AI (feed)",
+      "category": "altro",
+      "tags": [],
+      "pricing": "Freemium",
+      "description_it": "Kids use words as spells to bring a planet to life\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-03T08:40:35.334009+00:00"
+    },
+    {
+      "id": "4d3a1c9050f2",
+      "name": "Muse Charm",
+      "url": "https://www.producthunt.com/products/meta",
+      "source": "Product Hunt AI (feed)",
+      "category": "altro",
+      "tags": [],
+      "pricing": "Free tier",
+      "description_it": "Your Muse has a new home\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-03T08:40:35.334052+00:00"
+    },
+    {
+      "id": "6ef7aebbb177",
+      "name": "Backdrop",
+      "url": "https://www.producthunt.com/products/backdrop",
+      "source": "Product Hunt AI (feed)",
+      "category": "agent",
+      "tags": [
+        "workflow"
+      ],
+      "pricing": "Free tier",
+      "description_it": "Create AI coworkers for any workflow\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-03T08:40:35.334119+00:00"
+    },
+    {
+      "id": "b63be2a150af",
+      "name": "Faraday for iPhone",
+      "url": "https://www.producthunt.com/products/faraday-4",
+      "source": "Product Hunt AI (feed)",
+      "category": "produttività",
+      "tags": [
+        "email",
+        "organiz",
+        "ad"
+      ],
+      "pricing": "Free tier",
+      "description_it": "The tidy & clever email inbox for organized mail\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-03T08:40:35.334203+00:00"
+    },
+    {
+      "id": "fcf0d01d99cd",
+      "name": "AltaSec",
+      "url": "https://www.producthunt.com/products/altasec",
+      "source": "Product Hunt AI (feed)",
+      "category": "chat",
+      "tags": [
+        "chat",
+        "voice",
+        "agent"
+      ],
+      "pricing": "Free tier",
+      "description_it": "Quality and security testing for AI chat and voice agents\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-03T08:40:35.334273+00:00"
+    },
+    {
+      "id": "7aa54c82e6fa",
+      "name": "Reverbot",
+      "url": "https://www.producthunt.com/products/reverbot",
+      "source": "Product Hunt AI (feed)",
+      "category": "chat",
+      "tags": [
+        "assistant",
+        "answer",
+        "voice",
+        "bot"
+      ],
+      "pricing": "Free",
+      "description_it": "Voice assistant that answers in your earbuds, hands-free\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-03T08:40:35.334340+00:00"
+    },
+    {
+      "id": "70e142a5bee2",
+      "name": "Eevi",
+      "url": "https://www.producthunt.com/products/eevi",
+      "source": "Product Hunt AI (feed)",
+      "category": "chat",
+      "tags": [
+        "talk"
+      ],
+      "pricing": "Free tier",
+      "description_it": "An AI language tutor you talk with, now with Apple CarPlay\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-03T08:40:35.334406+00:00"
+    },
+    {
+      "id": "147126f6c8d5",
+      "name": "Aera",
+      "url": "https://www.producthunt.com/products/aera-browser",
+      "source": "Product Hunt AI (feed)",
+      "category": "agent",
+      "tags": [
+        "agent"
+      ],
+      "pricing": "Free tier",
+      "description_it": "A team of agents, built for you, that get real work done\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-03T08:40:35.334472+00:00"
+    },
+    {
+      "id": "2cb6cb4ff757",
+      "name": "BiteBye",
+      "url": "https://www.producthunt.com/products/bitebye",
+      "source": "Product Hunt AI (feed)",
+      "category": "altro",
+      "tags": [],
+      "pricing": "Free tier",
+      "description_it": "Catch nail biting in real time with your webcam\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-03T08:40:35.334518+00:00"
+    },
+    {
+      "id": "b3f5eec3a433",
+      "name": "athletedata MCP",
+      "url": "https://www.producthunt.com/products/athletedata-mcp",
+      "source": "Product Hunt AI (feed)",
+      "category": "chat",
+      "tags": [
+        "ide",
+        "chat",
+        "gpt",
+        "claude",
+        "data"
+      ],
+      "pricing": "Free tier",
+      "description_it": "Garmin, WHOOP and 40+ apps, all inside Claude and ChatGPT\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-03T08:40:35.334583+00:00"
+    },
+    {
+      "id": "c90e7e976426",
+      "name": "CreateOS Sandbox OSS",
+      "url": "https://www.producthunt.com/products/createos",
+      "source": "Product Hunt AI (feed)",
+      "category": "agent",
+      "tags": [
+        "agent"
+      ],
+      "pricing": "Free",
+      "description_it": "Open-source sandboxes for AI agents. Fast and secure.\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-03T08:40:35.334653+00:00"
+    },
+    {
+      "id": "90d728709d87",
+      "name": "Chui: AI Meeting Notes",
+      "url": "https://www.producthunt.com/products/chui-ai-meeting-notes",
+      "source": "Product Hunt AI (feed)",
+      "category": "produttività",
+      "tags": [
+        "voice",
+        "note",
+        "meeting"
+      ],
+      "pricing": "Free tier",
+      "description_it": "Meeting notes, plus scripts, live help and a voice keyboard\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-03T08:40:35.334726+00:00"
+    },
+    {
+      "id": "a1dc9d7728a7",
+      "name": "Waku Agent",
+      "url": "https://www.producthunt.com/products/waku-one",
+      "source": "Product Hunt AI (feed)",
+      "category": "agent",
+      "tags": [
+        "agent"
+      ],
+      "pricing": "Free tier",
+      "description_it": "Say it once on your phone, and every AI agent remembers\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-03T08:40:35.334794+00:00"
+    },
+    {
+      "id": "73ef2f68eeb1",
+      "name": "hiCreator",
+      "url": "https://www.producthunt.com/products/hicreator",
+      "source": "Product Hunt AI (feed)",
+      "category": "marketing",
+      "tags": [
+        "campaign"
+      ],
+      "pricing": "Free tier",
+      "description_it": "Turn a product link into a signed influencer campaign\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-03T08:40:35.334860+00:00"
+    },
+    {
+      "id": "c62830f09b89",
+      "name": "MAI Realtime 1",
+      "url": "https://www.producthunt.com/products/mai-image-2-3",
+      "source": "Product Hunt AI (feed)",
+      "category": "audio",
+      "tags": [
+        "speech"
+      ],
+      "pricing": "Freemium",
+      "description_it": "Microsoft's first speech-to-speech model, from $0.01/min\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-03T08:40:35.334926+00:00"
+    },
+    {
+      "id": "97ea8b4b9f22",
+      "name": "SPHEREx Space",
+      "url": "https://www.producthunt.com/products/spherex-space",
+      "source": "Product Hunt AI (feed)",
+      "category": "altro",
+      "tags": [],
+      "pricing": "Freemium",
+      "description_it": "Hunt for Planet Nine in NASA's infrared sky\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-03T08:40:35.334971+00:00"
     },
     {
       "id": "0f732789aa51",
@@ -14482,21 +14790,6 @@
       "rating": 2,
       "featured": false,
       "discovered_at": "2026-10-15T12:27:52.205502+00:00"
-    },
-    {
-      "id": "6ef7aebbb177",
-      "name": "Backdrop",
-      "url": "https://www.producthunt.com/products/backdrop",
-      "source": "Product Hunt AI (feed)",
-      "category": "agent",
-      "tags": [
-        "workflow"
-      ],
-      "pricing": "Free tier",
-      "description_it": "Build AI coworkers for any workflow, any industry\n          \n          \n            Discussion\n            |\n            Link",
-      "rating": 2,
-      "featured": false,
-      "discovered_at": "2026-10-15T12:27:52.205544+00:00"
     },
     {
       "id": "f92c77373604",
