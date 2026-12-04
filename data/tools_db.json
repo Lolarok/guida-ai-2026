@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-03T08:40:35.568180+00:00",
-  "total": 4255,
+  "updated_at": "2026-12-04T15:40:30.539021+00:00",
+  "total": 4275,
   "tools": [
     {
       "name": "Cursor",
@@ -376,6 +376,320 @@
       "description_it": "Genera presentazioni da un prompt. Scegli lo stile, l'AI crea slide professionali. Alternativa AI a PowerPoint.",
       "rating": 3,
       "featured": false
+    },
+    {
+      "id": "4536389fd7aa",
+      "name": "Stuck Hunt",
+      "url": "https://www.producthunt.com/products/stuck-hunt",
+      "source": "Product Hunt AI (feed)",
+      "category": "altro",
+      "tags": [],
+      "pricing": "Free tier",
+      "description_it": "Rex session cleanup game\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-04T15:40:30.376294+00:00"
+    },
+    {
+      "id": "abd261023062",
+      "name": "Pictory",
+      "url": "https://www.producthunt.com/products/pictory",
+      "source": "Product Hunt AI (feed)",
+      "category": "chat",
+      "tags": [
+        "ide",
+        "chat",
+        "gpt",
+        "claude",
+        "video"
+      ],
+      "pricing": "Free tier",
+      "description_it": "Make complete videos in Pictory, Claude, or ChatGPT\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-04T15:40:30.376366+00:00"
+    },
+    {
+      "id": "1e47813b338d",
+      "name": "Chrupio",
+      "url": "https://www.producthunt.com/products/chrupio",
+      "source": "Product Hunt AI (feed)",
+      "category": "coding",
+      "tags": [
+        "code",
+        "claude",
+        "voice"
+      ],
+      "pricing": "Free tier",
+      "description_it": "Records Slack huddles, knows voices, runs on Claude Code\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-04T15:40:30.376426+00:00"
+    },
+    {
+      "id": "ad741ade2664",
+      "name": "Capies",
+      "url": "https://www.producthunt.com/products/capies",
+      "source": "Product Hunt AI (feed)",
+      "category": "coding",
+      "tags": [
+        "api",
+        "workflow"
+      ],
+      "pricing": "Free tier",
+      "description_it": "Your desktop companion for a smoother workflow\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-04T15:40:30.376487+00:00"
+    },
+    {
+      "id": "297fe91d22e6",
+      "name": "sploithound",
+      "url": "https://www.producthunt.com/products/sploithound",
+      "source": "Product Hunt AI (feed)",
+      "category": "coding",
+      "tags": [
+        "git",
+        "github"
+      ],
+      "pricing": "Free tier",
+      "description_it": "Spot fake exploits and hidden malware in GitHub repos\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-04T15:40:30.376545+00:00"
+    },
+    {
+      "id": "3032cc223aff",
+      "name": "MiniMax M4",
+      "url": "https://www.producthunt.com/products/minimax",
+      "source": "Product Hunt AI (feed)",
+      "category": "altro",
+      "tags": [],
+      "pricing": "Free tier",
+      "description_it": "Scaling intelligence under compute constraints\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-04T15:40:30.376587+00:00"
+    },
+    {
+      "id": "62b314bb631c",
+      "name": "Doodle 1.0 for Windows",
+      "url": "https://www.producthunt.com/products/doodle-5",
+      "source": "Product Hunt AI (feed)",
+      "category": "produttività",
+      "tags": [
+        "talk",
+        "note",
+        "meeting"
+      ],
+      "pricing": "Free tier",
+      "description_it": "Talk into any app, get meeting notes, grow new skills\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-04T15:40:30.376663+00:00"
+    },
+    {
+      "id": "d5b7a0d823ec",
+      "name": "Deeta",
+      "url": "https://www.producthunt.com/products/deeta",
+      "source": "Product Hunt AI (feed)",
+      "category": "altro",
+      "tags": [],
+      "pricing": "Free tier",
+      "description_it": "Remembers what you need to know about your contacts\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-04T15:40:30.376709+00:00"
+    },
+    {
+      "id": "8a4e0af50b0f",
+      "name": "NotchOne",
+      "url": "https://www.producthunt.com/products/notchone",
+      "source": "Product Hunt AI (feed)",
+      "category": "coding",
+      "tags": [
+        "code",
+        "claude"
+      ],
+      "pricing": "Free tier",
+      "description_it": "Claude Code and Codex, living in your notch\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-04T15:40:30.376764+00:00"
+    },
+    {
+      "id": "2c656cc72798",
+      "name": "MAI Transcribe 2.5",
+      "url": "https://www.producthunt.com/products/mai-image-2-3",
+      "source": "Product Hunt AI (feed)",
+      "category": "audio",
+      "tags": [
+        "audio",
+        "speech",
+        "transcri"
+      ],
+      "pricing": "Freemium",
+      "description_it": "Speech-to-text for 65 languages at $0.10 per audio hour\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-04T15:40:30.376824+00:00"
+    },
+    {
+      "id": "217b05e0f258",
+      "name": "Netclicker",
+      "url": "https://www.producthunt.com/products/netclicker",
+      "source": "Product Hunt AI (feed)",
+      "category": "coding",
+      "tags": [
+        "cli",
+        "stream"
+      ],
+      "pricing": "Free tier",
+      "description_it": "Turn your phone into a streaming remote for your computer\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-04T15:40:30.376881+00:00"
+    },
+    {
+      "id": "32ff4119267c",
+      "name": "Padistry",
+      "url": "https://www.producthunt.com/products/padistry-trackpad-haptics-gestures",
+      "source": "Product Hunt AI (feed)",
+      "category": "marketing",
+      "tags": [
+        "ad"
+      ],
+      "pricing": "Free tier",
+      "description_it": "Textures and shortcuts for your Mac trackpad\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-04T15:40:30.376935+00:00"
+    },
+    {
+      "id": "c06b8897f354",
+      "name": "Glen",
+      "url": "https://www.producthunt.com/products/glen",
+      "source": "Product Hunt AI (feed)",
+      "category": "agent",
+      "tags": [
+        "agent"
+      ],
+      "pricing": "Free tier",
+      "description_it": "A shared memory for all your companies agents.\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-04T15:40:30.376988+00:00"
+    },
+    {
+      "id": "6a288ae1afa9",
+      "name": "Laravel Rust",
+      "url": "https://www.producthunt.com/products/laravel-framework",
+      "source": "Product Hunt AI (feed)",
+      "category": "coding",
+      "tags": [
+        "full-stack",
+        "rust"
+      ],
+      "pricing": "Free tier",
+      "description_it": "Laravel's full-stack framework, reimagined in Rust\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-04T15:40:30.377045+00:00"
+    },
+    {
+      "id": "dc513fa868b8",
+      "name": "Notchy",
+      "url": "https://www.producthunt.com/products/notchy-2",
+      "source": "Product Hunt AI (feed)",
+      "category": "chat",
+      "tags": [
+        "talk",
+        "ad"
+      ],
+      "pricing": "Free tier",
+      "description_it": "The notch Windows never had. Now it talks back.\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-04T15:40:30.377097+00:00"
+    },
+    {
+      "id": "b0e37b0253ab",
+      "name": "Daymoon",
+      "url": "https://www.producthunt.com/products/daymoon",
+      "source": "Product Hunt AI (feed)",
+      "category": "chat",
+      "tags": [
+        "chat",
+        "gpt",
+        "find",
+        "ad"
+      ],
+      "pricing": "Free tier",
+      "description_it": "Can ChatGPT read your docs? Find out and fix what it can't\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-04T15:40:30.377151+00:00"
+    },
+    {
+      "id": "0b3c1915ac61",
+      "name": "Zeniscan",
+      "url": "https://www.producthunt.com/products/zeniscan",
+      "source": "Product Hunt AI (feed)",
+      "category": "agent",
+      "tags": [
+        "agent",
+        "ad"
+      ],
+      "pricing": "Free tier",
+      "description_it": "Accessibility risk scan & AI agent readiness, in 5 minutes\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-04T15:40:30.377207+00:00"
+    },
+    {
+      "id": "080e869afae4",
+      "name": "SoduWork",
+      "url": "https://www.producthunt.com/products/soduwork",
+      "source": "Product Hunt AI (feed)",
+      "category": "altro",
+      "tags": [],
+      "pricing": "Free tier",
+      "description_it": "AI that works for every role\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-04T15:40:30.377244+00:00"
+    },
+    {
+      "id": "e90024284e0e",
+      "name": "finerd split",
+      "url": "https://www.producthunt.com/products/finerd-split",
+      "source": "Product Hunt AI (feed)",
+      "category": "chat",
+      "tags": [
+        "chat",
+        "agent"
+      ],
+      "pricing": "Free tier",
+      "description_it": "An AI agent for splitting expenses in your group chat\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-04T15:40:30.377299+00:00"
+    },
+    {
+      "id": "fe662dc2a4b4",
+      "name": "Google Search Console AI Insights",
+      "url": "https://www.producthunt.com/products/google",
+      "source": "Product Hunt AI (feed)",
+      "category": "ricerca",
+      "tags": [
+        "search",
+        "insight"
+      ],
+      "pricing": "Free tier",
+      "description_it": "Track your website's visibility in Google AI Search\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-04T15:40:30.377358+00:00"
     },
     {
       "id": "916410035b6c",
