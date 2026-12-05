@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-04T15:40:30.539021+00:00",
-  "total": 4275,
+  "updated_at": "2026-12-05T16:06:27.752570+00:00",
+  "total": 4295,
   "tools": [
     {
       "name": "Cursor",
@@ -376,6 +376,302 @@
       "description_it": "Genera presentazioni da un prompt. Scegli lo stile, l'AI crea slide professionali. Alternativa AI a PowerPoint.",
       "rating": 3,
       "featured": false
+    },
+    {
+      "id": "ce3931b63654",
+      "name": "DockDoor Pro",
+      "url": "https://www.producthunt.com/products/dockdoor-pro",
+      "source": "Product Hunt AI (feed)",
+      "category": "altro",
+      "tags": [],
+      "pricing": "Free tier",
+      "description_it": "A Mac Dock with window previews, on every display\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-05T16:06:27.608058+00:00"
+    },
+    {
+      "id": "e7c17d632872",
+      "name": "Clipjack",
+      "url": "https://www.producthunt.com/products/clipjack",
+      "source": "Product Hunt AI (feed)",
+      "category": "video",
+      "tags": [
+        "cli",
+        "clip",
+        "stream"
+      ],
+      "pricing": "Free tier",
+      "description_it": "Turn GTA VI streams into clips people replay\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-05T16:06:27.608151+00:00"
+    },
+    {
+      "id": "2f1a48112fd4",
+      "name": "Deskora",
+      "url": "https://www.producthunt.com/products/deskora-desktop-effects-for-mac",
+      "source": "Product Hunt AI (feed)",
+      "category": "altro",
+      "tags": [],
+      "pricing": "Free tier",
+      "description_it": "Animated seasonal effects over your Mac desktop\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-05T16:06:27.608207+00:00"
+    },
+    {
+      "id": "11e09594961c",
+      "name": "Marsell",
+      "url": "https://www.producthunt.com/products/marsell",
+      "source": "Product Hunt AI (feed)",
+      "category": "marketing",
+      "tags": [
+        "marketing",
+        "content"
+      ],
+      "pricing": "Free tier",
+      "description_it": "Content, marketing and sales on autopilot\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-05T16:06:27.608284+00:00"
+    },
+    {
+      "id": "e29eecc0616e",
+      "name": "Toat",
+      "url": "https://www.producthunt.com/products/toat",
+      "source": "Product Hunt AI (feed)",
+      "category": "chat",
+      "tags": [
+        "assistant"
+      ],
+      "pricing": "Free tier",
+      "description_it": "AI assistant with its own phone, so you can put yours down\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-05T16:06:27.608354+00:00"
+    },
+    {
+      "id": "9044342f408e",
+      "name": "CybeDefend Open Source",
+      "url": "https://www.producthunt.com/products/cybedefend",
+      "source": "Product Hunt AI (feed)",
+      "category": "coding",
+      "tags": [
+        "coding",
+        "agent"
+      ],
+      "pricing": "Free",
+      "description_it": "The open source Snyk alternative your coding agent runs\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-05T16:06:27.608436+00:00"
+    },
+    {
+      "id": "3a582dbe5d6d",
+      "name": "Backup Atlas",
+      "url": "https://www.producthunt.com/products/backup-atlas",
+      "source": "Product Hunt AI (feed)",
+      "category": "altro",
+      "tags": [],
+      "pricing": "Free tier",
+      "description_it": "Menu-bar companion for Apple's Time Machine\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-05T16:06:27.608494+00:00"
+    },
+    {
+      "id": "0202e7c29559",
+      "name": "Personae",
+      "url": "https://www.producthunt.com/products/personae-4",
+      "source": "Product Hunt AI (feed)",
+      "category": "chat",
+      "tags": [
+        "claude"
+      ],
+      "pricing": "Free tier",
+      "description_it": "Run multiple Claude accounts at once\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-05T16:06:27.608562+00:00"
+    },
+    {
+      "id": "c2b9b269d0a7",
+      "name": "Excalideo",
+      "url": "https://www.producthunt.com/products/excalideo",
+      "source": "Product Hunt AI (feed)",
+      "category": "coding",
+      "tags": [
+        "ide",
+        "editor",
+        "video",
+        "agent"
+      ],
+      "pricing": "Free tier",
+      "description_it": "The video editor for humans and AI agents\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-05T16:06:27.608628+00:00"
+    },
+    {
+      "id": "908af4a96955",
+      "name": "Naksa",
+      "url": "https://www.producthunt.com/products/naksa",
+      "source": "Product Hunt AI (feed)",
+      "category": "altro",
+      "tags": [],
+      "pricing": "Free",
+      "description_it": "Free self-hostable PDF signing, whiteboard & diagram studio\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-05T16:06:27.608679+00:00"
+    },
+    {
+      "id": "a953004bc893",
+      "name": "SHOTCOUNT",
+      "url": "https://www.producthunt.com/products/shotcount",
+      "source": "Product Hunt AI (feed)",
+      "category": "chat",
+      "tags": [
+        "ask"
+      ],
+      "pricing": "Free tier",
+      "description_it": "AI that counts every basketball shot, live, from your phone\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-05T16:06:27.608767+00:00"
+    },
+    {
+      "id": "1e1ed5853075",
+      "name": "Catchy 2.0",
+      "url": "https://www.producthunt.com/products/catchy",
+      "source": "Product Hunt AI (feed)",
+      "category": "altro",
+      "tags": [],
+      "pricing": "Free tier",
+      "description_it": "The Pomodoro timer for Figma that turns focus into Pokémon\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-05T16:06:27.608827+00:00"
+    },
+    {
+      "id": "6e861304ff41",
+      "name": "Quantum Guard for Mac",
+      "url": "https://www.producthunt.com/products/quantum-guard-for-mac",
+      "source": "Product Hunt AI (feed)",
+      "category": "ricerca",
+      "tags": [
+        "find"
+      ],
+      "pricing": "Free tier",
+      "description_it": "Find and fix the post-quantum gaps on your Mac\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-05T16:06:27.608896+00:00"
+    },
+    {
+      "id": "3a98ca2d4cf8",
+      "name": "still.boom",
+      "url": "https://www.producthunt.com/products/still-boom",
+      "source": "Product Hunt AI (feed)",
+      "category": "musica",
+      "tags": [
+        "music",
+        "deck"
+      ],
+      "pricing": "Free tier",
+      "description_it": "Apple Music on a cassette deck you can flip\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-05T16:06:27.608965+00:00"
+    },
+    {
+      "id": "31717bace288",
+      "name": "Automono",
+      "url": "https://www.producthunt.com/products/automono",
+      "source": "Product Hunt AI (feed)",
+      "category": "immagini",
+      "tags": [
+        "photo",
+        "automat"
+      ],
+      "pricing": "Free tier",
+      "description_it": "A black & white print of every iPhone photo, automatically\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-05T16:06:27.609033+00:00"
+    },
+    {
+      "id": "7fb0ac91cda9",
+      "name": "Wispr Flow Canto",
+      "url": "https://www.producthunt.com/products/wisprflow",
+      "source": "Product Hunt AI (feed)",
+      "category": "audio",
+      "tags": [
+        "speech"
+      ],
+      "pricing": "Free tier",
+      "description_it": "Wispr Flow's new speech model, 10x bigger than Canto-1\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-05T16:06:27.609101+00:00"
+    },
+    {
+      "id": "f60b6068af00",
+      "name": "posy",
+      "url": "https://www.producthunt.com/products/posy-3",
+      "source": "Product Hunt AI (feed)",
+      "category": "altro",
+      "tags": [],
+      "pricing": "Free tier",
+      "description_it": "Say how you feel, and posy grows the flowers that say it\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-05T16:06:27.609150+00:00"
+    },
+    {
+      "id": "332964313560",
+      "name": "Burrow for Mac",
+      "url": "https://www.producthunt.com/products/burrow-for-mac-2",
+      "source": "Product Hunt AI (feed)",
+      "category": "ricerca",
+      "tags": [
+        "find"
+      ],
+      "pricing": "Free tier",
+      "description_it": "Finder meets Notion, on your own files\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-05T16:06:27.609213+00:00"
+    },
+    {
+      "id": "05e0bfae6ccd",
+      "name": "ccdeck",
+      "url": "https://www.producthunt.com/products/ccdeck",
+      "source": "Product Hunt AI (feed)",
+      "category": "coding",
+      "tags": [
+        "ide",
+        "deck"
+      ],
+      "pricing": "Free tier",
+      "description_it": "Credit card comparison sourced directly from provider terms\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-05T16:06:27.609280+00:00"
+    },
+    {
+      "id": "76c724591cdc",
+      "name": "Molmo 3",
+      "url": "https://www.producthunt.com/products/allen-institute-of-artificial-intelligence",
+      "source": "Product Hunt AI (feed)",
+      "category": "altro",
+      "tags": [],
+      "pricing": "Free tier",
+      "description_it": "Open 4B/8B vision-language models with 3D grounding\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-05T16:06:27.609329+00:00"
     },
     {
       "id": "4536389fd7aa",
