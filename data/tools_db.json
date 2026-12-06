@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-05T16:06:27.752570+00:00",
-  "total": 4295,
+  "updated_at": "2026-12-06T16:08:35.882968+00:00",
+  "total": 4313,
   "tools": [
     {
       "name": "Cursor",
@@ -376,6 +376,307 @@
       "description_it": "Genera presentazioni da un prompt. Scegli lo stile, l'AI crea slide professionali. Alternativa AI a PowerPoint.",
       "rating": 3,
       "featured": false
+    },
+    {
+      "id": "514da5d9985a",
+      "name": "2026 Year in Code",
+      "url": "https://www.producthunt.com/products/2026-year-in-code",
+      "source": "Product Hunt AI (feed)",
+      "category": "coding",
+      "tags": [
+        "code",
+        "coding",
+        "git",
+        "github",
+        "summarize"
+      ],
+      "pricing": "Free tier",
+      "description_it": "Your coding year summarized with GitHub Wrapped\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-06T16:08:35.739672+00:00"
+    },
+    {
+      "id": "905f1d861b28",
+      "name": "SixWings",
+      "url": "https://www.producthunt.com/products/sixwings",
+      "source": "Product Hunt AI (feed)",
+      "category": "altro",
+      "tags": [],
+      "pricing": "Free tier",
+      "description_it": "Turn GEO into a service your agency can sell and deliver\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-06T16:08:35.739734+00:00"
+    },
+    {
+      "id": "626034906c30",
+      "name": "Where Did I Go? Travel Recap",
+      "url": "https://www.producthunt.com/products/where-did-i-go-travel-recap",
+      "source": "Product Hunt AI (feed)",
+      "category": "immagini",
+      "tags": [
+        "photo",
+        "ad"
+      ],
+      "pricing": "Free tier",
+      "description_it": "Your photos already know every country you've been to\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-06T16:08:35.739800+00:00"
+    },
+    {
+      "id": "04dd564c1809",
+      "name": "Rex by Superlogical",
+      "url": "https://www.producthunt.com/products/superlogical",
+      "source": "Product Hunt AI (feed)",
+      "category": "coding",
+      "tags": [
+        "terminal"
+      ],
+      "pricing": "Free tier",
+      "description_it": "The magical, modern terminal\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-06T16:08:35.739861+00:00"
+    },
+    {
+      "id": "4cb15d5203c6",
+      "name": "TixSight",
+      "url": "https://www.producthunt.com/products/tixsight",
+      "source": "Product Hunt AI (feed)",
+      "category": "altro",
+      "tags": [],
+      "pricing": "Free tier",
+      "description_it": "Know what your tickets are worth and when to sell\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-06T16:08:35.739904+00:00"
+    },
+    {
+      "id": "8013a03e96ae",
+      "name": "Spelly",
+      "url": "https://www.producthunt.com/products/spelly-ai",
+      "source": "Product Hunt AI (feed)",
+      "category": "altro",
+      "tags": [],
+      "pricing": "Free tier",
+      "description_it": "See where your pronunciation goes wrong, and how to fix it\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-06T16:08:35.739948+00:00"
+    },
+    {
+      "id": "0f16f588f381",
+      "name": "HeyDock",
+      "url": "https://www.producthunt.com/products/heydock",
+      "source": "Product Hunt AI (feed)",
+      "category": "altro",
+      "tags": [],
+      "pricing": "Free tier",
+      "description_it": "A Mac Dock that changes with whatever you're working on\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-06T16:08:35.739995+00:00"
+    },
+    {
+      "id": "97c878653040",
+      "name": "Taonest",
+      "url": "https://www.producthunt.com/products/taonest",
+      "source": "Product Hunt AI (feed)",
+      "category": "altro",
+      "tags": [],
+      "pricing": "Free tier",
+      "description_it": "Share everyday moments around the interests you love\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-06T16:08:35.740039+00:00"
+    },
+    {
+      "id": "0414a58c0705",
+      "name": "HideTheRest",
+      "url": "https://www.producthunt.com/products/hidetherest",
+      "source": "Product Hunt AI (feed)",
+      "category": "coding",
+      "tags": [
+        "ide",
+        "art",
+        "screen"
+      ],
+      "pricing": "Free tier",
+      "description_it": "Hide, blur or black out any part of your Mac screen.\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-06T16:08:35.740097+00:00"
+    },
+    {
+      "id": "2883a75c1bcb",
+      "name": "the kluc",
+      "url": "https://www.producthunt.com/products/the-kluc",
+      "source": "Product Hunt AI (feed)",
+      "category": "altro",
+      "tags": [],
+      "pricing": "Free tier",
+      "description_it": "Key, BPM and loudness for DJs, offline on Mac and Windows\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-06T16:08:35.740138+00:00"
+    },
+    {
+      "id": "1f7df9f80144",
+      "name": "musicrank",
+      "url": "https://www.producthunt.com/products/musicrank",
+      "source": "Product Hunt AI (feed)",
+      "category": "immagini",
+      "tags": [
+        "art",
+        "music",
+        "stream",
+        "ad"
+      ],
+      "pricing": "Free tier",
+      "description_it": "Every streaming chart, added up into one\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-06T16:08:35.740213+00:00"
+    },
+    {
+      "id": "94c3a4c10206",
+      "name": "Spyfolio",
+      "url": "https://www.producthunt.com/products/spyfolio",
+      "source": "Product Hunt AI (feed)",
+      "category": "ricerca",
+      "tags": [
+        "analysis",
+        "email"
+      ],
+      "pricing": "Free tier",
+      "description_it": "SaaS competitor analysis with 48-hour email updates\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-06T16:08:35.740269+00:00"
+    },
+    {
+      "id": "bfa402d6a345",
+      "name": "Nibbu",
+      "url": "https://www.producthunt.com/products/nibbu",
+      "source": "Product Hunt AI (feed)",
+      "category": "coding",
+      "tags": [
+        "code",
+        "ide",
+        "claude"
+      ],
+      "pricing": "Free tier",
+      "description_it": "A Dynamic Island for every Mac, with Claude Code inside\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-06T16:08:35.740324+00:00"
+    },
+    {
+      "id": "36c3f73ad6fb",
+      "name": "Ultramock",
+      "url": "https://www.producthunt.com/products/ultramock",
+      "source": "Product Hunt AI (feed)",
+      "category": "immagini",
+      "tags": [
+        "design",
+        "visual"
+      ],
+      "pricing": "Free tier",
+      "description_it": "The design tool for creating premium product visuals\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-06T16:08:35.740383+00:00"
+    },
+    {
+      "id": "02e9d257ba50",
+      "name": "Human Required",
+      "url": "https://www.producthunt.com/products/human-required",
+      "source": "Product Hunt AI (feed)",
+      "category": "coding",
+      "tags": [
+        "coding"
+      ],
+      "pricing": "Free tier",
+      "description_it": "Human Required is a Mac focus app for AI coding\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-06T16:08:35.740436+00:00"
+    },
+    {
+      "id": "db111431f461",
+      "name": "dl.new",
+      "url": "https://www.producthunt.com/products/dl-new",
+      "source": "Product Hunt AI (feed)",
+      "category": "coding",
+      "tags": [
+        "coding",
+        "agent"
+      ],
+      "pricing": "Free tier",
+      "description_it": "A router with a flat bill for your coding agent\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-06T16:08:35.740488+00:00"
+    },
+    {
+      "id": "3e869b3e4b13",
+      "name": "Mira",
+      "url": "https://www.producthunt.com/products/mirasim",
+      "source": "Product Hunt AI (feed)",
+      "category": "agent",
+      "tags": [
+        "agent"
+      ],
+      "pricing": "Free tier",
+      "description_it": "The agent workspace for builders who can't stop shipping\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-06T16:08:35.740541+00:00"
+    },
+    {
+      "id": "99b0df7b303a",
+      "name": "DirectConnect",
+      "url": "https://www.producthunt.com/products/directconnect",
+      "source": "Product Hunt AI (feed)",
+      "category": "agent",
+      "tags": [
+        "connect"
+      ],
+      "pricing": "Free tier",
+      "description_it": "Easily transfer files between computers over USB-C\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-06T16:08:35.740597+00:00"
+    },
+    {
+      "id": "c5dfed278dc5",
+      "name": "Qwen4",
+      "url": "https://www.producthunt.com/products/qwen3",
+      "source": "Product Hunt AI (feed)",
+      "category": "altro",
+      "tags": [],
+      "pricing": "Free tier",
+      "description_it": "The first open-weight Qwen4 model built for local setups\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-06T16:08:35.740638+00:00"
+    },
+    {
+      "id": "57cfeb8d057d",
+      "name": "PandaProbe",
+      "url": "https://www.producthunt.com/products/pandaprobe",
+      "source": "Product Hunt AI (feed)",
+      "category": "agent",
+      "tags": [
+        "agent"
+      ],
+      "pricing": "Free tier",
+      "description_it": "Help your agents make fewer mistakes.\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-06T16:08:35.740690+00:00"
     },
     {
       "id": "ce3931b63654",
@@ -5381,21 +5682,6 @@
       "rating": 2,
       "featured": false,
       "discovered_at": "2026-11-18T16:10:39.957643+00:00"
-    },
-    {
-      "id": "c5dfed278dc5",
-      "name": "Qwen4",
-      "url": "https://www.producthunt.com/products/qwen3",
-      "source": "Product Hunt AI (feed)",
-      "category": "agent",
-      "tags": [
-        "agent"
-      ],
-      "pricing": "Free tier",
-      "description_it": "Qwen's new flagship for long-running agent work\n          \n          \n            Discussion\n            |\n            Link",
-      "rating": 2,
-      "featured": false,
-      "discovered_at": "2026-11-18T16:10:39.957695+00:00"
     },
     {
       "id": "6e23e603b262",
@@ -55454,21 +55740,6 @@
       "rating": 2,
       "featured": false,
       "discovered_at": "2026-05-04T09:19:16.429863+00:00"
-    },
-    {
-      "id": "57cfeb8d057d",
-      "name": "PandaProbe",
-      "url": "https://www.producthunt.com/products/pandaprobe",
-      "source": "Product Hunt AI (feed)",
-      "category": "agent",
-      "tags": [
-        "agent"
-      ],
-      "pricing": "Freemium",
-      "description_it": "open source agent engineering platform\n          \n          \n            Discussion\n            |\n            Link",
-      "rating": 2,
-      "featured": false,
-      "discovered_at": "2026-05-04T09:19:16.429936+00:00"
     },
     {
       "id": "6031f2de2205",
