@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-06T16:08:35.882968+00:00",
-  "total": 4313,
+  "updated_at": "2026-12-07T20:30:32.000854+00:00",
+  "total": 4332,
   "tools": [
     {
       "name": "Cursor",
@@ -376,6 +376,320 @@
       "description_it": "Genera presentazioni da un prompt. Scegli lo stile, l'AI crea slide professionali. Alternativa AI a PowerPoint.",
       "rating": 3,
       "featured": false
+    },
+    {
+      "id": "050650dc3298",
+      "name": "Motn 2.0",
+      "url": "https://www.producthunt.com/products/motn-ai",
+      "source": "Product Hunt AI (feed)",
+      "category": "chat",
+      "tags": [
+        "ide",
+        "chat",
+        "gpt",
+        "claude",
+        "video"
+      ],
+      "pricing": "Free tier",
+      "description_it": "Make video ads in Claude & ChatGPT, edit them on a canvas\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-07T20:30:31.742313+00:00"
+    },
+    {
+      "id": "881c9c28a7d3",
+      "name": "Index for Mac",
+      "url": "https://www.producthunt.com/products/unite-for-macos",
+      "source": "Product Hunt AI (feed)",
+      "category": "ricerca",
+      "tags": [
+        "find",
+        "index"
+      ],
+      "pricing": "Free tier",
+      "description_it": "A Finder that finds things for you\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-07T20:30:31.742379+00:00"
+    },
+    {
+      "id": "7db250bfe4d4",
+      "name": "Human Context MCP",
+      "url": "https://www.producthunt.com/products/socialprofiler",
+      "source": "Product Hunt AI (feed)",
+      "category": "ricerca",
+      "tags": [
+        "insight"
+      ],
+      "pricing": "Free tier",
+      "description_it": "Insights & icebreakers for every contact from Socialprofiler\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-07T20:30:31.742433+00:00"
+    },
+    {
+      "id": "a3f3929aa201",
+      "name": "Opaline",
+      "url": "https://www.producthunt.com/products/rudel",
+      "source": "Product Hunt AI (feed)",
+      "category": "coding",
+      "tags": [
+        "code",
+        "claude",
+        "analyt"
+      ],
+      "pricing": "Free tier",
+      "description_it": "Local analytics for Claude Code, Codex and Antigravity\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-07T20:30:31.742484+00:00"
+    },
+    {
+      "id": "062053ffaa61",
+      "name": "numen",
+      "url": "https://www.producthunt.com/products/numen-2",
+      "source": "Product Hunt AI (feed)",
+      "category": "chat",
+      "tags": [
+        "assistant"
+      ],
+      "pricing": "Free tier",
+      "description_it": "A proactive AI assistant without an app\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-07T20:30:31.742526+00:00"
+    },
+    {
+      "id": "9ef97d7ad539",
+      "name": "Xtensio for Claude and ChatGPT",
+      "url": "https://www.producthunt.com/products/xtensio",
+      "source": "Product Hunt AI (feed)",
+      "category": "chat",
+      "tags": [
+        "cli",
+        "chat",
+        "gpt",
+        "claude",
+        "design"
+      ],
+      "pricing": "Free tier",
+      "description_it": "AI researches, writes, designs. Team edits. Client says yes.\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-07T20:30:31.742570+00:00"
+    },
+    {
+      "id": "83f56e4fb27d",
+      "name": "Refgrow 3.0",
+      "url": "https://www.producthunt.com/products/refgrow",
+      "source": "Product Hunt AI (feed)",
+      "category": "coding",
+      "tags": [
+        "ide"
+      ],
+      "pricing": "Free tier",
+      "description_it": "Turn your users into affiliates, inside your app\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-07T20:30:31.742620+00:00"
+    },
+    {
+      "id": "ac5435491125",
+      "name": "Virtual Audio Cable",
+      "url": "https://www.producthunt.com/products/virtual-audio-cable",
+      "source": "Product Hunt AI (feed)",
+      "category": "musica",
+      "tags": [
+        "audio"
+      ],
+      "pricing": "Free tier",
+      "description_it": "Record, route and mix audio between Windows apps\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-07T20:30:31.742671+00:00"
+    },
+    {
+      "id": "6e7527f98fa6",
+      "name": "Alesia",
+      "url": "https://www.producthunt.com/products/alesia",
+      "source": "Product Hunt AI (feed)",
+      "category": "coding",
+      "tags": [
+        "dev",
+        "data",
+        "agent",
+        "ad"
+      ],
+      "pricing": "Free tier",
+      "description_it": "On-device AI Firewall for Agents, Data & Shadow AI\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-07T20:30:31.742717+00:00"
+    },
+    {
+      "id": "d32c0b6b6b9a",
+      "name": "Hook Demo",
+      "url": "https://www.producthunt.com/products/hook-demo",
+      "source": "Product Hunt AI (feed)",
+      "category": "marketing",
+      "tags": [
+        "content"
+      ],
+      "pricing": "Free tier",
+      "description_it": "Social content for your app, cut from your own footage\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-07T20:30:31.742764+00:00"
+    },
+    {
+      "id": "a4fed75b7ebe",
+      "name": "OpenBase by Afterfault",
+      "url": "https://www.producthunt.com/products/openbase-by-afterfault",
+      "source": "Product Hunt AI (feed)",
+      "category": "agent",
+      "tags": [
+        "agent"
+      ],
+      "pricing": "Free tier",
+      "description_it": "Browser infrastructure for AI agents\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-07T20:30:31.742809+00:00"
+    },
+    {
+      "id": "8ab33b13a62b",
+      "name": "Verduni",
+      "url": "https://www.producthunt.com/products/verduni",
+      "source": "Product Hunt AI (feed)",
+      "category": "marketing",
+      "tags": [
+        "ad"
+      ],
+      "pricing": "Free tier",
+      "description_it": "Language learning, Tap-to-translate PDF & eBook reader\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-07T20:30:31.742854+00:00"
+    },
+    {
+      "id": "9f134ad63093",
+      "name": "SubQ Savant",
+      "url": "https://www.producthunt.com/products/subq-savant",
+      "source": "Product Hunt AI (feed)",
+      "category": "coding",
+      "tags": [
+        "code",
+        "document"
+      ],
+      "pricing": "Free tier",
+      "description_it": "A 4M-token reasoning model for long documents and code\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-07T20:30:31.742900+00:00"
+    },
+    {
+      "id": "6644e673d636",
+      "name": "HelpRange",
+      "url": "https://www.producthunt.com/products/helprange",
+      "source": "Product Hunt AI (feed)",
+      "category": "chat",
+      "tags": [
+        "ask",
+        "data"
+      ],
+      "pricing": "Free tier",
+      "description_it": "Let buyers ask their own AI about your data room\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-07T20:30:31.742954+00:00"
+    },
+    {
+      "id": "9855cc199578",
+      "name": "Cruise",
+      "url": "https://www.producthunt.com/products/cruise-2",
+      "source": "Product Hunt AI (feed)",
+      "category": "altro",
+      "tags": [],
+      "pricing": "Free",
+      "description_it": "Open-source software factory: from ticket to reviewed PR\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-07T20:30:31.742987+00:00"
+    },
+    {
+      "id": "1c28018debe2",
+      "name": "Lossless Locker",
+      "url": "https://www.producthunt.com/products/lossless-locker",
+      "source": "Product Hunt AI (feed)",
+      "category": "musica",
+      "tags": [
+        "music",
+        "stream"
+      ],
+      "pricing": "Free",
+      "description_it": "Take your music back. Stream it everywhere.\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-07T20:30:31.743030+00:00"
+    },
+    {
+      "id": "889d10488365",
+      "name": "HippO",
+      "url": "https://www.producthunt.com/products/hippo-3",
+      "source": "Product Hunt AI (feed)",
+      "category": "coding",
+      "tags": [
+        "coding",
+        "agent"
+      ],
+      "pricing": "Free tier",
+      "description_it": "Your workstation's AI coding agents, in your pocket\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-07T20:30:31.743073+00:00"
+    },
+    {
+      "id": "2c079415618d",
+      "name": "Ante",
+      "url": "https://www.producthunt.com/products/ante-3",
+      "source": "Product Hunt AI (feed)",
+      "category": "altro",
+      "tags": [],
+      "pricing": "Free tier",
+      "description_it": "The knowledge base for the AI era\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-07T20:30:31.743101+00:00"
+    },
+    {
+      "id": "b5c81afaba42",
+      "name": "OpenPencil",
+      "url": "https://www.producthunt.com/products/openpencil-2",
+      "source": "Product Hunt AI (feed)",
+      "category": "immagini",
+      "tags": [
+        "design"
+      ],
+      "pricing": "Free",
+      "description_it": "Open-source, self-hostable Figma-compatible design workspace\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-07T20:30:31.743147+00:00"
+    },
+    {
+      "id": "3c99e24e007c",
+      "name": "Morrow",
+      "url": "https://www.producthunt.com/products/morrow-5",
+      "source": "Product Hunt AI (feed)",
+      "category": "agent",
+      "tags": [
+        "agent"
+      ],
+      "pricing": "Free tier",
+      "description_it": "One brain for your company's people and AI agents\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-07T20:30:31.743189+00:00"
     },
     {
       "id": "514da5d9985a",
@@ -21569,22 +21883,6 @@
       "rating": 2,
       "featured": false,
       "discovered_at": "2026-09-24T12:33:06.050972+00:00"
-    },
-    {
-      "id": "a3f3929aa201",
-      "name": "Opaline",
-      "url": "https://www.producthunt.com/products/rudel",
-      "source": "Product Hunt AI (feed)",
-      "category": "coding",
-      "tags": [
-        "code",
-        "claude"
-      ],
-      "pricing": "Free tier",
-      "description_it": "PostHog for team Claude Code and Codex sessions.\n          \n          \n            Discussion\n            |\n            Link",
-      "rating": 2,
-      "featured": false,
-      "discovered_at": "2026-09-24T12:33:06.051045+00:00"
     },
     {
       "id": "e4f6fd540faf",
