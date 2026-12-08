@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-07T20:30:32.000854+00:00",
-  "total": 4332,
+  "updated_at": "2026-12-08T19:18:19.577321+00:00",
+  "total": 4352,
   "tools": [
     {
       "name": "Cursor",
@@ -376,6 +376,315 @@
       "description_it": "Genera presentazioni da un prompt. Scegli lo stile, l'AI crea slide professionali. Alternativa AI a PowerPoint.",
       "rating": 3,
       "featured": false
+    },
+    {
+      "id": "759c6493006c",
+      "name": "Yarkr",
+      "url": "https://www.producthunt.com/products/yarkr",
+      "source": "Product Hunt AI (feed)",
+      "category": "ricerca",
+      "tags": [
+        "explore",
+        "agent"
+      ],
+      "pricing": "Free tier",
+      "description_it": "Explore 469k+ skills, agents and MCP configs for your AI\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-08T19:18:19.353461+00:00"
+    },
+    {
+      "id": "ac9d0487c36b",
+      "name": "Shotik",
+      "url": "https://www.producthunt.com/products/shotik",
+      "source": "Product Hunt AI (feed)",
+      "category": "marketing",
+      "tags": [
+        "growth"
+      ],
+      "pricing": "Free tier",
+      "description_it": "The AI growth engineer for your app\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-08T19:18:19.353517+00:00"
+    },
+    {
+      "id": "9c4a32b3cfe8",
+      "name": "Concourse",
+      "url": "https://www.producthunt.com/products/concourse-2",
+      "source": "Product Hunt AI (feed)",
+      "category": "ricerca",
+      "tags": [
+        "data",
+        "agent"
+      ],
+      "pricing": "Free tier",
+      "description_it": "Build proactive finance AI agents on your data\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-08T19:18:19.353564+00:00"
+    },
+    {
+      "id": "37f0fa93b718",
+      "name": "HappyWan",
+      "url": "https://www.producthunt.com/products/happywan-4",
+      "source": "Product Hunt AI (feed)",
+      "category": "coding",
+      "tags": [
+        "ide",
+        "video"
+      ],
+      "pricing": "Free tier",
+      "description_it": "Alibaba's next-generation video model\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-08T19:18:19.353613+00:00"
+    },
+    {
+      "id": "c89f09cd87aa",
+      "name": "Shotmaxxing",
+      "url": "https://www.producthunt.com/products/shotmaxxing",
+      "source": "Product Hunt AI (feed)",
+      "category": "video",
+      "tags": [
+        "film",
+        "screen",
+        "agent"
+      ],
+      "pricing": "Free tier",
+      "description_it": "The screen recorder for your AI agent to film demos\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-08T19:18:19.353658+00:00"
+    },
+    {
+      "id": "c15f5f33f70b",
+      "name": "redu.cloud Sandboxes",
+      "url": "https://www.producthunt.com/products/redu-cloud",
+      "source": "Product Hunt AI (feed)",
+      "category": "altro",
+      "tags": [],
+      "pricing": "Free",
+      "description_it": "Open-source performance sandboxes\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-08T19:18:19.353691+00:00"
+    },
+    {
+      "id": "d7bb4ce2142e",
+      "name": "coemic",
+      "url": "https://www.producthunt.com/products/coemic",
+      "source": "Product Hunt AI (feed)",
+      "category": "audio",
+      "tags": [
+        "voice",
+        "ad"
+      ],
+      "pricing": "Free tier",
+      "description_it": "Voice comics you can watch, listen to, read and flip\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-08T19:18:19.353739+00:00"
+    },
+    {
+      "id": "e6675a967eaf",
+      "name": "Reflex Workflows",
+      "url": "https://www.producthunt.com/products/reflex-5",
+      "source": "Product Hunt AI (feed)",
+      "category": "agent",
+      "tags": [
+        "workflow"
+      ],
+      "pricing": "Free tier",
+      "description_it": "Build AI workflows into the software that runs your business\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-08T19:18:19.353789+00:00"
+    },
+    {
+      "id": "a0a936fb8ad5",
+      "name": "Evals by Agnost AI",
+      "url": "https://www.producthunt.com/products/agnost-ai",
+      "source": "Product Hunt AI (feed)",
+      "category": "agent",
+      "tags": [
+        "agent"
+      ],
+      "pricing": "Free tier",
+      "description_it": "Self-maintaining evals for your AI agents\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-08T19:18:19.353833+00:00"
+    },
+    {
+      "id": "d772908afb4e",
+      "name": "Weave Code Max",
+      "url": "https://www.producthunt.com/products/weave",
+      "source": "Product Hunt AI (feed)",
+      "category": "coding",
+      "tags": [
+        "code",
+        "coding",
+        "agent"
+      ],
+      "pricing": "Freemium",
+      "description_it": "High-quality coding agent work for $10 / month\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-08T19:18:19.353885+00:00"
+    },
+    {
+      "id": "1af6206d2661",
+      "name": "Signal",
+      "url": "https://www.producthunt.com/products/vouch-4",
+      "source": "Product Hunt AI (feed)",
+      "category": "marketing",
+      "tags": [
+        "campaign"
+      ],
+      "pricing": "Free tier",
+      "description_it": "Turn one customer interview into a full case study campaign \n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-08T19:18:19.353929+00:00"
+    },
+    {
+      "id": "5dc5faec811f",
+      "name": "Buffy by Freebuff",
+      "url": "https://www.producthunt.com/products/freebuff-2",
+      "source": "Product Hunt AI (feed)",
+      "category": "chat",
+      "tags": [
+        "assistant"
+      ],
+      "pricing": "Free",
+      "description_it": "Your 100% free, unlimited personal AI assistant\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-08T19:18:19.353973+00:00"
+    },
+    {
+      "id": "19f007df2154",
+      "name": "Triagic",
+      "url": "https://www.producthunt.com/products/triagic",
+      "source": "Product Hunt AI (feed)",
+      "category": "altro",
+      "tags": [],
+      "pricing": "Free tier",
+      "description_it": "AI that investigates support tickets on your own systems.\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-08T19:18:19.354004+00:00"
+    },
+    {
+      "id": "86eabcb455dd",
+      "name": "Sayo",
+      "url": "https://www.producthunt.com/products/sayo",
+      "source": "Product Hunt AI (feed)",
+      "category": "coding",
+      "tags": [
+        "ide",
+        "video"
+      ],
+      "pricing": "Free tier",
+      "description_it": "Real-time AI translator for calls and videos\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-08T19:18:19.354047+00:00"
+    },
+    {
+      "id": "deaf3a39c6a2",
+      "name": "ProhostAI",
+      "url": "https://www.producthunt.com/products/prohostai",
+      "source": "Product Hunt AI (feed)",
+      "category": "chat",
+      "tags": [
+        "chat",
+        "agent"
+      ],
+      "pricing": "Free tier",
+      "description_it": "Chat with AI agents & people in group chats, channels + DMs\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-08T19:18:19.354090+00:00"
+    },
+    {
+      "id": "c094ad9f5c54",
+      "name": "Pen Buddy",
+      "url": "https://www.producthunt.com/products/pen-buddy",
+      "source": "Product Hunt AI (feed)",
+      "category": "produttività",
+      "tags": [
+        "note"
+      ],
+      "pricing": "Free tier",
+      "description_it": "Notes and study, rebuilt for the AI era\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-08T19:18:19.354129+00:00"
+    },
+    {
+      "id": "a84ff987b17f",
+      "name": "Makelead",
+      "url": "https://www.producthunt.com/products/makelead",
+      "source": "Product Hunt AI (feed)",
+      "category": "produttività",
+      "tags": [
+        "meeting",
+        "ad"
+      ],
+      "pricing": "Free tier",
+      "description_it": "The AI sales rep that books meetings for you\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-08T19:18:19.354168+00:00"
+    },
+    {
+      "id": "11b0c90e50f1",
+      "name": "Hestia",
+      "url": "https://www.producthunt.com/products/hestia",
+      "source": "Product Hunt AI (feed)",
+      "category": "agent",
+      "tags": [
+        "agent"
+      ],
+      "pricing": "Free tier",
+      "description_it": "A calm to-do list that forgives, for you and your agents\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-08T19:18:19.354210+00:00"
+    },
+    {
+      "id": "6bd9a0a32440",
+      "name": "Callhome by Casco",
+      "url": "https://www.producthunt.com/products/callhome-by-casco",
+      "source": "Product Hunt AI (feed)",
+      "category": "coding",
+      "tags": [
+        "coding",
+        "agent"
+      ],
+      "pricing": "Free tier",
+      "description_it": "Test webhooks without leaving your coding agent\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-08T19:18:19.354253+00:00"
+    },
+    {
+      "id": "4adcb4398829",
+      "name": "Exaflop by Luminal",
+      "url": "https://www.producthunt.com/products/exaflop-by-luminal",
+      "source": "Product Hunt AI (feed)",
+      "category": "coding",
+      "tags": [
+        "coding",
+        "agent"
+      ],
+      "pricing": "Free tier",
+      "description_it": "Launch a swarm of coding agents that check their work.\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-08T19:18:19.354296+00:00"
     },
     {
       "id": "050650dc3298",

@@ -1,9 +1,9 @@
 {
-  "title": "Chain-of-Thought: insegnare l'AI a ragionare",
-  "level": "intermedio",
-  "tag": "tecnica",
+  "title": "Vector DB: Pinecone, Weaviate, Chroma a confronto",
+  "level": "avanzato",
+  "tag": "strumenti",
   "content_html": "<p>Questa guida sarà generata automaticamente dal sistema AI. Controlla domani!</p>",
-  "selected_at": "2026-12-07T20:30:32.075554+00:00",
-  "day_of_year": 341,
-  "topic_index": 11
+  "selected_at": "2026-12-08T19:18:19.652061+00:00",
+  "day_of_year": 342,
+  "topic_index": 12
 }
