@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-08T19:18:19.577321+00:00",
-  "total": 4352,
+  "updated_at": "2026-12-09T22:02:11.834878+00:00",
+  "total": 4371,
   "tools": [
     {
       "name": "Cursor",
@@ -376,6 +376,305 @@
       "description_it": "Genera presentazioni da un prompt. Scegli lo stile, l'AI crea slide professionali. Alternativa AI a PowerPoint.",
       "rating": 3,
       "featured": false
+    },
+    {
+      "id": "2ef364b18334",
+      "name": "Amnify",
+      "url": "https://www.producthunt.com/products/amnify",
+      "source": "Product Hunt AI (feed)",
+      "category": "ricerca",
+      "tags": [
+        "find",
+        "agent"
+      ],
+      "pricing": "Free tier",
+      "description_it": "AI agents that find security issues and fix them via PRs\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-09T22:02:11.595849+00:00"
+    },
+    {
+      "id": "93406106aada",
+      "name": "Fencer Intel",
+      "url": "https://www.producthunt.com/products/fencer-intel",
+      "source": "Product Hunt AI (feed)",
+      "category": "ricerca",
+      "tags": [
+        "find"
+      ],
+      "pricing": "Free",
+      "description_it": "Find exploited vulnerabilities in your dependencies, free\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-09T22:02:11.595947+00:00"
+    },
+    {
+      "id": "f88fdeec93d8",
+      "name": "Career Visibility Report by Trove",
+      "url": "https://www.producthunt.com/products/career-visibility-report-by-trove",
+      "source": "Product Hunt AI (feed)",
+      "category": "altro",
+      "tags": [],
+      "pricing": "Free",
+      "description_it": "See what AI tells people about you for free\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-09T22:02:11.596022+00:00"
+    },
+    {
+      "id": "27f4791c803d",
+      "name": "Cora by Canva",
+      "url": "https://www.producthunt.com/products/canva",
+      "source": "Product Hunt AI (feed)",
+      "category": "agent",
+      "tags": [
+        "agent",
+        "project"
+      ],
+      "pricing": "Free tier",
+      "description_it": "Canva's AI agent that builds whole projects, fully editable\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-09T22:02:11.596106+00:00"
+    },
+    {
+      "id": "e54e58cde5bc",
+      "name": "Nano Banana 3",
+      "url": "https://www.producthunt.com/products/nano-banana-3-6",
+      "source": "Product Hunt AI (feed)",
+      "category": "immagini",
+      "tags": [
+        "image"
+      ],
+      "pricing": "Free tier",
+      "description_it": "Google's image model with 8K output, transparency and layers\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-09T22:02:11.596180+00:00"
+    },
+    {
+      "id": "614c75db15d7",
+      "name": "Mistral Crashtral",
+      "url": "https://www.producthunt.com/products/mistral-7b",
+      "source": "Product Hunt AI (feed)",
+      "category": "chat",
+      "tags": [
+        "mistral"
+      ],
+      "pricing": "Free tier",
+      "description_it": "Mistral's physics model for frontal crash simulation\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-09T22:02:11.596253+00:00"
+    },
+    {
+      "id": "39b25a766772",
+      "name": "Mina 2.0",
+      "url": "https://www.producthunt.com/products/mina-meeting-assistant",
+      "source": "Product Hunt AI (feed)",
+      "category": "altro",
+      "tags": [],
+      "pricing": "Free tier",
+      "description_it": "AI sales teammate that works the whole call with your reps\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-09T22:02:11.596313+00:00"
+    },
+    {
+      "id": "6176147f1116",
+      "name": "Viktor Jobs",
+      "url": "https://www.producthunt.com/products/viktor",
+      "source": "Product Hunt AI (feed)",
+      "category": "chat",
+      "tags": [
+        "ask",
+        "task"
+      ],
+      "pricing": "Free tier",
+      "description_it": "Delegate outcomes, not tasks\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-09T22:02:11.596381+00:00"
+    },
+    {
+      "id": "47c24feccd87",
+      "name": "Switch AI",
+      "url": "https://www.producthunt.com/products/switch-11",
+      "source": "Product Hunt AI (feed)",
+      "category": "agent",
+      "tags": [
+        "agent"
+      ],
+      "pricing": "Free tier",
+      "description_it": "Your AI agents are now teammates in Slack or Teams\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-09T22:02:11.596451+00:00"
+    },
+    {
+      "id": "e1ef0c61596a",
+      "name": "Solid",
+      "url": "https://www.producthunt.com/products/solid-3",
+      "source": "Product Hunt AI (feed)",
+      "category": "altro",
+      "tags": [],
+      "pricing": "Free tier",
+      "description_it": "Autonomymaxxing your business.\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-09T22:02:11.596497+00:00"
+    },
+    {
+      "id": "c532a82086e7",
+      "name": "Nekomi",
+      "url": "https://www.producthunt.com/products/nekomi",
+      "source": "Product Hunt AI (feed)",
+      "category": "video",
+      "tags": [
+        "subtitle"
+      ],
+      "pricing": "Free tier",
+      "description_it": "Mixed-language AI subtitles on web, Premiere & Resolve\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-09T22:02:11.596565+00:00"
+    },
+    {
+      "id": "a45ef3f27205",
+      "name": "ForeverLink",
+      "url": "https://www.producthunt.com/products/foreverlink",
+      "source": "Product Hunt AI (feed)",
+      "category": "altro",
+      "tags": [],
+      "pricing": "Free tier",
+      "description_it": "The MCP for your World of Warcraft character\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-09T22:02:11.596615+00:00"
+    },
+    {
+      "id": "a5cebed927f8",
+      "name": "Termi",
+      "url": "https://www.producthunt.com/products/termi-3",
+      "source": "Product Hunt AI (feed)",
+      "category": "coding",
+      "tags": [
+        "coding",
+        "terminal",
+        "agent"
+      ],
+      "pricing": "Free tier",
+      "description_it": "A macOS terminal for coding agents\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-09T22:02:11.596679+00:00"
+    },
+    {
+      "id": "2496704a6826",
+      "name": "Little Snitch 7",
+      "url": "https://www.producthunt.com/products/launchbar-6",
+      "source": "Product Hunt AI (feed)",
+      "category": "altro",
+      "tags": [],
+      "pricing": "Free tier",
+      "description_it": "The #1 network monitor and application firewall for Mac\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-09T22:02:11.596736+00:00"
+    },
+    {
+      "id": "3ab946f71446",
+      "name": "GrowDesk",
+      "url": "https://www.producthunt.com/products/growdesk",
+      "source": "Product Hunt AI (feed)",
+      "category": "chat",
+      "tags": [
+        "chat",
+        "gpt"
+      ],
+      "pricing": "Free tier",
+      "description_it": "See what ChatGPT says about your business, then fix it\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-09T22:02:11.596805+00:00"
+    },
+    {
+      "id": "6f51114266f5",
+      "name": "agent",
+      "url": "https://www.producthunt.com/products/agent-bridge-3",
+      "source": "Product Hunt AI (feed)",
+      "category": "coding",
+      "tags": [
+        "coding",
+        "agent"
+      ],
+      "pricing": "Free tier",
+      "description_it": "Let your AI coding agent use all your computers\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-09T22:02:11.596873+00:00"
+    },
+    {
+      "id": "c0b82958a771",
+      "name": "Lockwave",
+      "url": "https://www.producthunt.com/products/lockwave",
+      "source": "Product Hunt AI (feed)",
+      "category": "marketing",
+      "tags": [
+        "ad"
+      ],
+      "pricing": "Free tier",
+      "description_it": "Spin a 3D globe, tap a dot, hear live radio\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-09T22:02:11.596938+00:00"
+    },
+    {
+      "id": "226eaf7846b2",
+      "name": "StatsRaven",
+      "url": "https://www.producthunt.com/products/statsraven",
+      "source": "Product Hunt AI (feed)",
+      "category": "chat",
+      "tags": [
+        "talk",
+        "analyt"
+      ],
+      "pricing": "Free tier",
+      "description_it": "Self-hosted analytics you can talk to\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-09T22:02:11.597016+00:00"
+    },
+    {
+      "id": "3d74eb812798",
+      "name": "Player Roots",
+      "url": "https://www.producthunt.com/products/player-roots",
+      "source": "Product Hunt AI (feed)",
+      "category": "altro",
+      "tags": [],
+      "pricing": "Free tier",
+      "description_it": "Footballers' birthplaces and family roots on a 3D globe\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-09T22:02:11.597071+00:00"
+    },
+    {
+      "id": "6d9316f2f3eb",
+      "name": "Motionmallow",
+      "url": "https://www.producthunt.com/products/motionmallow",
+      "source": "Product Hunt AI (feed)",
+      "category": "coding",
+      "tags": [
+        "ide",
+        "editor",
+        "video",
+        "motion"
+      ],
+      "pricing": "Free tier",
+      "description_it": "The video editor that does the editing for you\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-09T22:02:11.597139+00:00"
     },
     {
       "id": "759c6493006c",
@@ -22449,21 +22748,6 @@
       "rating": 2,
       "featured": false,
       "discovered_at": "2026-09-23T12:34:16.760022+00:00"
-    },
-    {
-      "id": "e1ef0c61596a",
-      "name": "Solid",
-      "url": "https://www.producthunt.com/products/solid-3",
-      "source": "Product Hunt AI (feed)",
-      "category": "agent",
-      "tags": [
-        "agent"
-      ],
-      "pricing": "Free tier",
-      "description_it": "Agents with their own computers, accounts, and budgets.\n          \n          \n            Discussion\n            |\n            Link",
-      "rating": 2,
-      "featured": false,
-      "discovered_at": "2026-09-23T12:34:16.760100+00:00"
     },
     {
       "id": "eb179b087afd",
