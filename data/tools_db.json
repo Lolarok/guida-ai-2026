@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-09T22:02:11.834878+00:00",
-  "total": 4371,
+  "updated_at": "2026-12-10T23:45:51.508601+00:00",
+  "total": 4390,
   "tools": [
     {
       "name": "Cursor",
@@ -376,6 +376,315 @@
       "description_it": "Genera presentazioni da un prompt. Scegli lo stile, l'AI crea slide professionali. Alternativa AI a PowerPoint.",
       "rating": 3,
       "featured": false
+    },
+    {
+      "id": "9f21cf9244c8",
+      "name": "Bond",
+      "url": "https://www.producthunt.com/products/bond-12",
+      "source": "Product Hunt AI (feed)",
+      "category": "altro",
+      "tags": [],
+      "pricing": "Free tier",
+      "description_it": "The AI manager for your work\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-10T23:45:51.168291+00:00"
+    },
+    {
+      "id": "7d2338c8899f",
+      "name": "AI Search Console by Writesonic",
+      "url": "https://www.producthunt.com/products/writesonic-2",
+      "source": "Product Hunt AI (feed)",
+      "category": "chat",
+      "tags": [
+        "chat",
+        "gpt",
+        "search",
+        "write"
+      ],
+      "pricing": "Free tier",
+      "description_it": "Search Console for ChatGPT: from mention to conversion\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-10T23:45:51.168397+00:00"
+    },
+    {
+      "id": "4d568e62d697",
+      "name": "Ink",
+      "url": "https://www.producthunt.com/products/ink-9",
+      "source": "Product Hunt AI (feed)",
+      "category": "altro",
+      "tags": [],
+      "pricing": "Free tier",
+      "description_it": "Remove AI slop from text while keeping facts and meaning.\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-10T23:45:51.168461+00:00"
+    },
+    {
+      "id": "5258ff09eb57",
+      "name": "MiniMax Code",
+      "url": "https://www.producthunt.com/products/minimax",
+      "source": "Product Hunt AI (feed)",
+      "category": "coding",
+      "tags": [
+        "code",
+        "coding",
+        "agent"
+      ],
+      "pricing": "Free tier",
+      "description_it": "Coding harness and desktop agent built for token efficiency\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-10T23:45:51.168536+00:00"
+    },
+    {
+      "id": "49714802fbff",
+      "name": "Kilo Desktop",
+      "url": "https://www.producthunt.com/products/kilocode",
+      "source": "Product Hunt AI (feed)",
+      "category": "coding",
+      "tags": [
+        "coding",
+        "ide",
+        "agent"
+      ],
+      "pricing": "Free tier",
+      "description_it": "Run coding agents side by side in one window\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-10T23:45:51.168605+00:00"
+    },
+    {
+      "id": "5b2cb3381684",
+      "name": "Paranormal Activity Monitor",
+      "url": "https://www.producthunt.com/products/paranormal-activity-monitor",
+      "source": "Product Hunt AI (feed)",
+      "category": "agent",
+      "tags": [
+        "agent"
+      ],
+      "pricing": "Free tier",
+      "description_it": "Kill what your agent left running on your Mac.\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-10T23:45:51.168677+00:00"
+    },
+    {
+      "id": "371ef1631253",
+      "name": "baton",
+      "url": "https://www.producthunt.com/products/baton-10",
+      "source": "Product Hunt AI (feed)",
+      "category": "coding",
+      "tags": [
+        "coding",
+        "claude"
+      ],
+      "pricing": "Free tier",
+      "description_it": "Keep coding when one Claude subscription runs out\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-10T23:45:51.168752+00:00"
+    },
+    {
+      "id": "b14c5c27e33f",
+      "name": "Crew Chief",
+      "url": "https://www.producthunt.com/products/crew-chief-2",
+      "source": "Product Hunt AI (feed)",
+      "category": "chat",
+      "tags": [
+        "code",
+        "claude",
+        "ask",
+        "task"
+      ],
+      "pricing": "Free tier",
+      "description_it": "Claude Code as a manager that picks the best model per task\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-10T23:45:51.168827+00:00"
+    },
+    {
+      "id": "2560d0fad240",
+      "name": "AI Race 2026",
+      "url": "https://www.producthunt.com/products/arena-5",
+      "source": "Product Hunt AI (feed)",
+      "category": "altro",
+      "tags": [],
+      "pricing": "Free tier",
+      "description_it": "Relive AI evolving in 2026 & call the winner for 2027\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-10T23:45:51.168881+00:00"
+    },
+    {
+      "id": "8ec220262242",
+      "name": "Nawtara",
+      "url": "https://www.producthunt.com/products/nawtara",
+      "source": "Product Hunt AI (feed)",
+      "category": "immagini",
+      "tags": [
+        "art",
+        "music"
+      ],
+      "pricing": "Free tier",
+      "description_it": "Sheet music scanner with quarter tones\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-10T23:45:51.168964+00:00"
+    },
+    {
+      "id": "a77d7df7e511",
+      "name": "Programmable Tooltip for Mac",
+      "url": "https://www.producthunt.com/products/programmable-tooltip-for-mac",
+      "source": "Product Hunt AI (feed)",
+      "category": "agent",
+      "tags": [
+        "action"
+      ],
+      "pricing": "Free tier",
+      "description_it": "Select text and instantly run any custom action you created\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-10T23:45:51.169043+00:00"
+    },
+    {
+      "id": "32ca254ab6a7",
+      "name": "Mantle",
+      "url": "https://www.producthunt.com/products/withmantle",
+      "source": "Product Hunt AI (feed)",
+      "category": "altro",
+      "tags": [],
+      "pricing": "Free tier",
+      "description_it": "Model your next round in real time.\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-10T23:45:51.169094+00:00"
+    },
+    {
+      "id": "b67e91ac5533",
+      "name": "Playback",
+      "url": "https://www.producthunt.com/products/recap-10",
+      "source": "Product Hunt AI (feed)",
+      "category": "altro",
+      "tags": [],
+      "pricing": "Free",
+      "description_it": "Open-source session replay that runs in your own Supabase\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-10T23:45:51.169153+00:00"
+    },
+    {
+      "id": "fdb3436faf63",
+      "name": "Dicta",
+      "url": "https://www.producthunt.com/products/dicta-2",
+      "source": "Product Hunt AI (feed)",
+      "category": "audio",
+      "tags": [
+        "voice",
+        "action"
+      ],
+      "pricing": "Free tier",
+      "description_it": "Local dictation with voice triggers for custom actions\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-10T23:45:51.169222+00:00"
+    },
+    {
+      "id": "c6bba5329fbd",
+      "name": "SendMQ",
+      "url": "https://www.producthunt.com/products/sendmq",
+      "source": "Product Hunt AI (feed)",
+      "category": "coding",
+      "tags": [
+        "api",
+        "background"
+      ],
+      "pricing": "Free tier",
+      "description_it": "One API for background jobs and webhooks\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-10T23:45:51.169286+00:00"
+    },
+    {
+      "id": "906c3fa5ae84",
+      "name": "Global Weather Data",
+      "url": "https://www.producthunt.com/products/global-weather-data",
+      "source": "Product Hunt AI (feed)",
+      "category": "coding",
+      "tags": [
+        "api",
+        "data",
+        "ad"
+      ],
+      "pricing": "Free tier",
+      "description_it": "precise weather data anytime via API or download buttons\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-10T23:45:51.169357+00:00"
+    },
+    {
+      "id": "de64d6b4df3a",
+      "name": "Sky by SKYLARK",
+      "url": "https://www.producthunt.com/products/sky-by-skylark",
+      "source": "Product Hunt AI (feed)",
+      "category": "altro",
+      "tags": [],
+      "pricing": "Free tier",
+      "description_it": "Your AI travel concierge for luxury hotels\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-10T23:45:51.169406+00:00"
+    },
+    {
+      "id": "1433fa8c94f3",
+      "name": "Laminary",
+      "url": "https://www.producthunt.com/products/laminary",
+      "source": "Product Hunt AI (feed)",
+      "category": "coding",
+      "tags": [
+        "code"
+      ],
+      "pricing": "Free tier",
+      "description_it": "Each team's AI sees pending, in progress, and complete code\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-10T23:45:51.169475+00:00"
+    },
+    {
+      "id": "4c762000a5a8",
+      "name": "Gemini Minis",
+      "url": "https://www.producthunt.com/products/g-suite-2",
+      "source": "Product Hunt AI (feed)",
+      "category": "chat",
+      "tags": [
+        "gemini",
+        "agent"
+      ],
+      "pricing": "Free tier",
+      "description_it": "An agent model built for privacy and teamwork\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-10T23:45:51.169541+00:00"
+    },
+    {
+      "id": "22257ac997f8",
+      "name": "Dotmail by OpenAI",
+      "url": "https://www.producthunt.com/products/openai",
+      "source": "Product Hunt AI (feed)",
+      "category": "chat",
+      "tags": [
+        "chat",
+        "gpt",
+        "agent",
+        "email",
+        "ad"
+      ],
+      "pricing": "Free tier",
+      "description_it": "Give your ChatGPT agent its own email address\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-10T23:45:51.169608+00:00"
     },
     {
       "id": "2ef364b18334",
@@ -47249,19 +47558,6 @@
       "rating": 2,
       "featured": false,
       "discovered_at": "2026-06-11T11:24:09.059736+00:00"
-    },
-    {
-      "id": "9f21cf9244c8",
-      "name": "Bond",
-      "url": "https://www.producthunt.com/products/bond-12",
-      "source": "Product Hunt AI (feed)",
-      "category": "altro",
-      "tags": [],
-      "pricing": "Free tier",
-      "description_it": "The AI to-do list that does itself\n          \n          \n            Discussion\n            |\n            Link",
-      "rating": 2,
-      "featured": false,
-      "discovered_at": "2026-06-11T11:24:09.059789+00:00"
     },
     {
       "id": "cc6891684288",
