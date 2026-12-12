@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-12T00:10:26.893366+00:00",
-  "total": 4409,
+  "updated_at": "2026-12-12T22:55:32.873376+00:00",
+  "total": 4427,
   "tools": [
     {
       "name": "Cursor",
@@ -376,6 +376,314 @@
       "description_it": "Genera presentazioni da un prompt. Scegli lo stile, l'AI crea slide professionali. Alternativa AI a PowerPoint.",
       "rating": 3,
       "featured": false
+    },
+    {
+      "id": "bc8dc86e7a31",
+      "name": "Echoes",
+      "url": "https://www.producthunt.com/products/echoes-4",
+      "source": "Product Hunt AI (feed)",
+      "category": "audio",
+      "tags": [
+        "voice"
+      ],
+      "pricing": "Free tier",
+      "description_it": "Call anyone, in any language, in a voice like yours\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-12T22:55:32.696687+00:00"
+    },
+    {
+      "id": "56b2f8d91c9b",
+      "name": "Zetdva",
+      "url": "https://www.producthunt.com/products/zetdva",
+      "source": "Product Hunt AI (feed)",
+      "category": "immagini",
+      "tags": [
+        "art",
+        "screen"
+      ],
+      "pricing": "Free tier",
+      "description_it": "Heart rate zones on the iPhone Lock Screen, no watch needed\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-12T22:55:32.696759+00:00"
+    },
+    {
+      "id": "5a66ffce4f9c",
+      "name": "Tabifai",
+      "url": "https://www.producthunt.com/products/tabifai",
+      "source": "Product Hunt AI (feed)",
+      "category": "altro",
+      "tags": [],
+      "pricing": "Free tier",
+      "description_it": "AI builds and repairs your web scrapers\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-12T22:55:32.696795+00:00"
+    },
+    {
+      "id": "3ca5e7d2e78a",
+      "name": "Roma",
+      "url": "https://www.producthunt.com/products/roma-2",
+      "source": "Product Hunt AI (feed)",
+      "category": "agent",
+      "tags": [
+        "agent"
+      ],
+      "pricing": "Free tier",
+      "description_it": "The to-do list for your AI agents\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-12T22:55:32.696836+00:00"
+    },
+    {
+      "id": "587d362a3dba",
+      "name": "PdfMaker",
+      "url": "https://www.producthunt.com/products/pdfmaker",
+      "source": "Product Hunt AI (feed)",
+      "category": "marketing",
+      "tags": [
+        "ad"
+      ],
+      "pricing": "Free tier",
+      "description_it": "Turn HTML and CSS into print-ready CMYK PDF/X files\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-12T22:55:32.696881+00:00"
+    },
+    {
+      "id": "9894d42a725f",
+      "name": "KanaSensei",
+      "url": "https://www.producthunt.com/products/kanasensei",
+      "source": "Product Hunt AI (feed)",
+      "category": "altro",
+      "tags": [],
+      "pricing": "Free tier",
+      "description_it": "Learn hiragana, katakana and JLPT kanji\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-12T22:55:32.696911+00:00"
+    },
+    {
+      "id": "50f2178e2374",
+      "name": "Sonura 1.0",
+      "url": "https://www.producthunt.com/products/sonura",
+      "source": "Product Hunt AI (feed)",
+      "category": "immagini",
+      "tags": [
+        "visual",
+        "audio"
+      ],
+      "pricing": "Free tier",
+      "description_it": "Audio and visual studio with a browser-based DAW\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-12T22:55:32.696959+00:00"
+    },
+    {
+      "id": "11fb26779466",
+      "name": "Plooi",
+      "url": "https://www.producthunt.com/products/plooi",
+      "source": "Product Hunt AI (feed)",
+      "category": "altro",
+      "tags": [],
+      "pricing": "Free tier",
+      "description_it": "SFTP, SSH, SQL, sync & backups for every server you manage\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-12T22:55:32.696992+00:00"
+    },
+    {
+      "id": "c9e14f62ddf6",
+      "name": "Veinote",
+      "url": "https://www.producthunt.com/products/veinote",
+      "source": "Product Hunt AI (feed)",
+      "category": "musica",
+      "tags": [
+        "song",
+        "note",
+        "write"
+      ],
+      "pricing": "Free tier",
+      "description_it": "Write, record and co-write your songs in one place\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-12T22:55:32.697037+00:00"
+    },
+    {
+      "id": "8ccdbe1aab48",
+      "name": "ScreenRide for Tesla",
+      "url": "https://www.producthunt.com/products/screenride-for-tesla",
+      "source": "Product Hunt AI (feed)",
+      "category": "coding",
+      "tags": [
+        "ide",
+        "screen"
+      ],
+      "pricing": "Free tier",
+      "description_it": "Your Tesla's touchscreen as a Mac display and iPhone mirror\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-12T22:55:32.697095+00:00"
+    },
+    {
+      "id": "ea9f82e9e3d1",
+      "name": "Tickabee",
+      "url": "https://www.producthunt.com/products/tickabee",
+      "source": "Product Hunt AI (feed)",
+      "category": "chat",
+      "tags": [
+        "ide",
+        "chat",
+        "gpt",
+        "claude",
+        "schedule"
+      ],
+      "pricing": "Free tier",
+      "description_it": "Schedule social media inside ChatGPT and Claude\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-12T22:55:32.697136+00:00"
+    },
+    {
+      "id": "87542a084dcc",
+      "name": "Floodlight",
+      "url": "https://www.producthunt.com/products/floodlight",
+      "source": "Product Hunt AI (feed)",
+      "category": "coding",
+      "tags": [
+        "ide",
+        "dev",
+        "photo",
+        "video",
+        "search"
+      ],
+      "pricing": "Free",
+      "description_it": "Free, on-device photo and video search\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-12T22:55:32.697175+00:00"
+    },
+    {
+      "id": "d4389374f536",
+      "name": "BugSnap",
+      "url": "https://www.producthunt.com/products/bugsnap-2",
+      "source": "Product Hunt AI (feed)",
+      "category": "chat",
+      "tags": [
+        "ask"
+      ],
+      "pricing": "Free tier",
+      "description_it": "Invisible 18 KB bug widget with auto privacy masking\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-12T22:55:32.697217+00:00"
+    },
+    {
+      "id": "60fdf2b8b1ec",
+      "name": "horin",
+      "url": "https://www.producthunt.com/products/horin",
+      "source": "Product Hunt AI (feed)",
+      "category": "produttività",
+      "tags": [
+        "calendar"
+      ],
+      "pricing": "Free tier",
+      "description_it": "a minimalistic, fast, native calendar for macOS\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-12T22:55:32.697257+00:00"
+    },
+    {
+      "id": "946d20b3b0a2",
+      "name": "Athletica",
+      "url": "https://www.producthunt.com/products/athletica-3",
+      "source": "Product Hunt AI (feed)",
+      "category": "altro",
+      "tags": [],
+      "pricing": "Free tier",
+      "description_it": "Recovery and training for hybrid athletes\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-12T22:55:32.697286+00:00"
+    },
+    {
+      "id": "0590383d51de",
+      "name": "Wenya",
+      "url": "https://www.producthunt.com/products/wenya",
+      "source": "Product Hunt AI (feed)",
+      "category": "chat",
+      "tags": [
+        "chat",
+        "find"
+      ],
+      "pricing": "Free tier",
+      "description_it": "Find a time that works for everyone, right in the chat\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-12T22:55:32.697328+00:00"
+    },
+    {
+      "id": "605ef8bc20f9",
+      "name": "SnapDraw 2.0",
+      "url": "https://www.producthunt.com/products/snapdraw",
+      "source": "Product Hunt AI (feed)",
+      "category": "immagini",
+      "tags": [
+        "screenshot",
+        "screen",
+        "agent"
+      ],
+      "pricing": "Free tier",
+      "description_it": "Pin a screenshot on top and paste its path into your agent\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-12T22:55:32.697373+00:00"
+    },
+    {
+      "id": "3a3426cdc15d",
+      "name": "Tappla",
+      "url": "https://www.producthunt.com/products/tappla",
+      "source": "Product Hunt AI (feed)",
+      "category": "coding",
+      "tags": [
+        "ide",
+        "video",
+        "ad"
+      ],
+      "pricing": "Free tier",
+      "description_it": "Your own TV apps from the video you already have\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-12T22:55:32.697413+00:00"
+    },
+    {
+      "id": "f37950ca8d78",
+      "name": "Hipshot",
+      "url": "https://www.producthunt.com/products/hipshot",
+      "source": "Product Hunt AI (feed)",
+      "category": "altro",
+      "tags": [],
+      "pricing": "Free tier",
+      "description_it": "A waist-level camera for iPhone Duo\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-12T22:55:32.697440+00:00"
+    },
+    {
+      "id": "31d23650ff05",
+      "name": "GPT",
+      "url": "https://www.producthunt.com/products/openai",
+      "source": "Product Hunt AI (feed)",
+      "category": "chat",
+      "tags": [
+        "gpt"
+      ],
+      "pricing": "Free tier",
+      "description_it": "OpenAI's new flagship that sees, hears and works for hours\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-12T22:55:32.697482+00:00"
     },
     {
       "id": "e6b6dc2cd159",
@@ -22460,21 +22768,6 @@
       "discovered_at": "2026-09-27T12:44:42.206182+00:00"
     },
     {
-      "id": "31d23650ff05",
-      "name": "GPT",
-      "url": "https://www.producthunt.com/products/openai",
-      "source": "Product Hunt AI (feed)",
-      "category": "chat",
-      "tags": [
-        "gpt"
-      ],
-      "pricing": "Free tier",
-      "description_it": "Frontier AI intelligence, now at half the price\n          \n          \n            Discussion\n            |\n            Link",
-      "rating": 2,
-      "featured": false,
-      "discovered_at": "2026-09-27T12:44:42.206269+00:00"
-    },
-    {
       "id": "7dc5d5153a7f",
       "name": "Lisen",
       "url": "https://www.producthunt.com/products/lisen",
@@ -31473,21 +31766,6 @@
       "rating": 2,
       "featured": false,
       "discovered_at": "2026-08-23T07:32:10.497129+00:00"
-    },
-    {
-      "id": "9894d42a725f",
-      "name": "KanaSensei",
-      "url": "https://www.producthunt.com/products/kanasensei",
-      "source": "Product Hunt AI (feed)",
-      "category": "marketing",
-      "tags": [
-        "ad"
-      ],
-      "pricing": "Free tier",
-      "description_it": "Read Japanese kana in two weeks\n          \n          \n            Discussion\n            |\n            Link",
-      "rating": 2,
-      "featured": false,
-      "discovered_at": "2026-08-23T07:32:10.497196+00:00"
     },
     {
       "id": "511a449971b1",
