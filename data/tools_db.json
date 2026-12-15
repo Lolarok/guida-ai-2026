@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-13T22:35:24.521175+00:00",
-  "total": 4446,
+  "updated_at": "2026-12-15T03:11:59.737884+00:00",
+  "total": 4465,
   "tools": [
     {
       "name": "Cursor",
@@ -376,6 +376,328 @@
       "description_it": "Genera presentazioni da un prompt. Scegli lo stile, l'AI crea slide professionali. Alternativa AI a PowerPoint.",
       "rating": 3,
       "featured": false
+    },
+    {
+      "id": "81f2ea05c189",
+      "name": "Monid: Free Social API",
+      "url": "https://www.producthunt.com/products/monid",
+      "source": "Product Hunt AI (feed)",
+      "category": "video",
+      "tags": [
+        "api",
+        "youtube",
+        "tiktok"
+      ],
+      "pricing": "Free",
+      "description_it": "Scrape TikTok, YouTube, Reddit for free.\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-15T03:11:59.476944+00:00"
+    },
+    {
+      "id": "6be4dcc275f9",
+      "name": "Website Conversion Audit",
+      "url": "https://www.producthunt.com/products/website-conversion-audit",
+      "source": "Product Hunt AI (feed)",
+      "category": "ricerca",
+      "tags": [
+        "find"
+      ],
+      "pricing": "Free tier",
+      "description_it": "Find where your site loses conversions (5 minutes AI audit).\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-15T03:11:59.477075+00:00"
+    },
+    {
+      "id": "ffb861ccc721",
+      "name": "Arcjet",
+      "url": "https://www.producthunt.com/products/arcjet",
+      "source": "Product Hunt AI (feed)",
+      "category": "agent",
+      "tags": [
+        "agent"
+      ],
+      "pricing": "Free tier",
+      "description_it": "One set of rules for every AI agent your company runs\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-15T03:11:59.477136+00:00"
+    },
+    {
+      "id": "1b39321beec7",
+      "name": "CodeRabbit v2 Review Harness",
+      "url": "https://www.producthunt.com/products/coderabbit",
+      "source": "Product Hunt AI (feed)",
+      "category": "coding",
+      "tags": [
+        "code"
+      ],
+      "pricing": "Free tier",
+      "description_it": "Pay-per-review AI code checks with deeper codebase tracing\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-15T03:11:59.477203+00:00"
+    },
+    {
+      "id": "a9c44bc30a2b",
+      "name": "Doc2Doodle",
+      "url": "https://www.producthunt.com/products/doc2doodle",
+      "source": "Product Hunt AI (feed)",
+      "category": "coding",
+      "tags": [
+        "ide",
+        "video",
+        "document"
+      ],
+      "pricing": "Free tier",
+      "description_it": "Turn any document into an AI explainer video in minutes\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-15T03:11:59.477260+00:00"
+    },
+    {
+      "id": "57f73e667664",
+      "name": "Instinct app",
+      "url": "https://www.producthunt.com/products/instinct-3",
+      "source": "Product Hunt AI (feed)",
+      "category": "agent",
+      "tags": [
+        "agent"
+      ],
+      "pricing": "Free tier",
+      "description_it": "Message-first personal AI agent, now with its own app\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-15T03:11:59.477314+00:00"
+    },
+    {
+      "id": "56cbed15cc83",
+      "name": "SocialInbox",
+      "url": "https://www.producthunt.com/products/socialinbox",
+      "source": "Product Hunt AI (feed)",
+      "category": "marketing",
+      "tags": [
+        "ad"
+      ],
+      "pricing": "Free tier",
+      "description_it": "Read Threads and X in a Gmail- or Outlook-style inbox\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-15T03:11:59.477373+00:00"
+    },
+    {
+      "id": "be73e4d1095e",
+      "name": "Searchlight",
+      "url": "https://www.producthunt.com/products/searchlight-3",
+      "source": "Product Hunt AI (feed)",
+      "category": "coding",
+      "tags": [
+        "code",
+        "claude",
+        "search",
+        "ad"
+      ],
+      "pricing": "Free tier",
+      "description_it": "Search Mac apps, files and your Codex and Claude threads\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-15T03:11:59.477433+00:00"
+    },
+    {
+      "id": "c0be81523dca",
+      "name": "Alrighty",
+      "url": "https://www.producthunt.com/products/alrighty",
+      "source": "Product Hunt AI (feed)",
+      "category": "produttività",
+      "tags": [
+        "email"
+      ],
+      "pricing": "Free tier",
+      "description_it": "A 10x better email experience\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-15T03:11:59.477483+00:00"
+    },
+    {
+      "id": "1df5d36ba30f",
+      "name": "Oey! by VoiceTaking",
+      "url": "https://www.producthunt.com/products/voicetaking",
+      "source": "Product Hunt AI (feed)",
+      "category": "produttività",
+      "tags": [
+        "voice",
+        "note",
+        "meeting"
+      ],
+      "pricing": "Free tier",
+      "description_it": "Meeting notes with AI buddies, plus a one-line journal\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-15T03:11:59.477539+00:00"
+    },
+    {
+      "id": "38ce8e200875",
+      "name": "Lumier",
+      "url": "https://www.producthunt.com/products/lumier",
+      "source": "Product Hunt AI (feed)",
+      "category": "coding",
+      "tags": [
+        "ide",
+        "video",
+        "agent"
+      ],
+      "pricing": "Free tier",
+      "description_it": "Agentic Video Studio to Create and Edit studio-quality video\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-15T03:11:59.477594+00:00"
+    },
+    {
+      "id": "5ec137473f71",
+      "name": "Brandy",
+      "url": "https://www.producthunt.com/products/brandy-6",
+      "source": "Product Hunt AI (feed)",
+      "category": "chat",
+      "tags": [
+        "chat",
+        "gpt",
+        "gemini",
+        "perplexity",
+        "erp"
+      ],
+      "pricing": "Free tier",
+      "description_it": "See what ChatGPT, Gemini and Perplexity say about you\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-15T03:11:59.477642+00:00"
+    },
+    {
+      "id": "0aa7389e7769",
+      "name": "Jason AI 2.0",
+      "url": "https://www.producthunt.com/products/reply-io",
+      "source": "Product Hunt AI (feed)",
+      "category": "coding",
+      "tags": [
+        "ide",
+        "agent"
+      ],
+      "pricing": "Free tier",
+      "description_it": "A GTM team of nine specialists inside your AI agent\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-15T03:11:59.477697+00:00"
+    },
+    {
+      "id": "c6ef3aa1d975",
+      "name": "Voyager",
+      "url": "https://www.producthunt.com/products/voyager-8",
+      "source": "Product Hunt AI (feed)",
+      "category": "video",
+      "tags": [
+        "ide",
+        "music",
+        "video",
+        "animation"
+      ],
+      "pricing": "Free tier",
+      "description_it": "The AI studio for video, animation, music and 3D\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-15T03:11:59.477746+00:00"
+    },
+    {
+      "id": "0fa46d3a8913",
+      "name": "Filament",
+      "url": "https://www.producthunt.com/products/filament-3",
+      "source": "Product Hunt AI (feed)",
+      "category": "chat",
+      "tags": [
+        "chat",
+        "agent"
+      ],
+      "pricing": "Free",
+      "description_it": "The free group chat for friends and their agents\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-15T03:11:59.477798+00:00"
+    },
+    {
+      "id": "45e4058510e0",
+      "name": "Google Antigravity v2.39.0",
+      "url": "https://www.producthunt.com/products/google-antigravity",
+      "source": "Product Hunt AI (feed)",
+      "category": "chat",
+      "tags": [
+        "api",
+        "conversation",
+        "gemini"
+      ],
+      "pricing": "Free tier",
+      "description_it": "Fork conversations and bring your own Gemini API key\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-15T03:11:59.477852+00:00"
+    },
+    {
+      "id": "615fcde05e6d",
+      "name": "Enio",
+      "url": "https://www.producthunt.com/products/enio",
+      "source": "Product Hunt AI (feed)",
+      "category": "agent",
+      "tags": [
+        "agent"
+      ],
+      "pricing": "Free tier",
+      "description_it": "A local AI agent that does things on your computer\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-15T03:11:59.477901+00:00"
+    },
+    {
+      "id": "99a51c7f0458",
+      "name": "Ralio",
+      "url": "https://www.producthunt.com/products/ralio",
+      "source": "Product Hunt AI (feed)",
+      "category": "coding",
+      "tags": [
+        "ide",
+        "agent"
+      ],
+      "pricing": "Free tier",
+      "description_it": "Guardrails, identity and audit for AI agent payments\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-15T03:11:59.477952+00:00"
+    },
+    {
+      "id": "c32914e65410",
+      "name": "PixVerse V7",
+      "url": "https://www.producthunt.com/products/pixverse",
+      "source": "Product Hunt AI (feed)",
+      "category": "coding",
+      "tags": [
+        "ide",
+        "video"
+      ],
+      "pricing": "Free tier",
+      "description_it": "A flagship AI video model for fast, precise production\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-15T03:11:59.478019+00:00"
+    },
+    {
+      "id": "493b08200b8d",
+      "name": "own.page 2.0",
+      "url": "https://www.producthunt.com/products/own-page",
+      "source": "Product Hunt AI (feed)",
+      "category": "altro",
+      "tags": [],
+      "pricing": "Free tier",
+      "description_it": "Paste one link. AI builds your bento link in bio\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-15T03:11:59.478055+00:00"
     },
     {
       "id": "7edd3c73cad5",
@@ -24632,21 +24954,6 @@
       "rating": 2,
       "featured": false,
       "discovered_at": "2026-09-21T13:37:41.037437+00:00"
-    },
-    {
-      "id": "ffb861ccc721",
-      "name": "Arcjet",
-      "url": "https://www.producthunt.com/products/arcjet",
-      "source": "Product Hunt AI (feed)",
-      "category": "agent",
-      "tags": [
-        "agent"
-      ],
-      "pricing": "Free tier",
-      "description_it": "Secure the AI agents you're building at runtime\n          \n          \n            Discussion\n            |\n            Link",
-      "rating": 2,
-      "featured": false,
-      "discovered_at": "2026-09-21T13:37:41.037508+00:00"
     },
     {
       "id": "686ddc33b754",
