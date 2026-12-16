@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-16T02:48:36.514219+00:00",
-  "total": 4485,
+  "updated_at": "2026-12-16T17:47:31.090209+00:00",
+  "total": 4503,
   "tools": [
     {
       "name": "Cursor",
@@ -376,6 +376,296 @@
       "description_it": "Genera presentazioni da un prompt. Scegli lo stile, l'AI crea slide professionali. Alternativa AI a PowerPoint.",
       "rating": 3,
       "featured": false
+    },
+    {
+      "id": "cec05b39aa20",
+      "name": "Gleap 2",
+      "url": "https://www.producthunt.com/products/gleap",
+      "source": "Product Hunt AI (feed)",
+      "category": "coding",
+      "tags": [
+        "code",
+        "agent"
+      ],
+      "pricing": "Free tier",
+      "description_it": "AI agents that turn user support tickets into merged code\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-16T17:47:30.891433+00:00"
+    },
+    {
+      "id": "62687416f0e8",
+      "name": "AWS Amplify",
+      "url": "https://www.producthunt.com/products/aws",
+      "source": "Product Hunt AI (feed)",
+      "category": "altro",
+      "tags": [],
+      "pricing": "Free tier",
+      "description_it": "Fast Hosting, Postgres, and auth for web apps on AWS.\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-16T17:47:30.891498+00:00"
+    },
+    {
+      "id": "06c7cfcd1e74",
+      "name": "Solid Labs",
+      "url": "https://www.producthunt.com/products/solid-labs",
+      "source": "Product Hunt AI (feed)",
+      "category": "coding",
+      "tags": [
+        "ide",
+        "video",
+        "ad"
+      ],
+      "pricing": "Free tier",
+      "description_it": "AI creative engine for video ads from real footage\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-16T17:47:30.891566+00:00"
+    },
+    {
+      "id": "b4b03d1efe0e",
+      "name": "Opendive",
+      "url": "https://www.producthunt.com/products/opendive-2",
+      "source": "Product Hunt AI (feed)",
+      "category": "altro",
+      "tags": [],
+      "pricing": "Free",
+      "description_it": "Open-source Skydive alternative for Windows and macOS\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-16T17:47:30.891612+00:00"
+    },
+    {
+      "id": "7999fba5c13c",
+      "name": "RideMyPark",
+      "url": "https://www.producthunt.com/products/ridemypark",
+      "source": "Product Hunt AI (feed)",
+      "category": "coding",
+      "tags": [
+        "ide",
+        "find"
+      ],
+      "pricing": "Free tier",
+      "description_it": "Find skateparks, street spots and pump tracks near you\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-16T17:47:30.891670+00:00"
+    },
+    {
+      "id": "cd4a5a66b8b0",
+      "name": "AIDesigner Desktop",
+      "url": "https://www.producthunt.com/products/aidesigner",
+      "source": "Product Hunt AI (feed)",
+      "category": "coding",
+      "tags": [
+        "ide",
+        "design",
+        "agent"
+      ],
+      "pricing": "Free tier",
+      "description_it": "A design canvas your AI agents can work on\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-16T17:47:30.891729+00:00"
+    },
+    {
+      "id": "7399359ebe8d",
+      "name": "Cra",
+      "url": "https://www.producthunt.com/products/cra",
+      "source": "Product Hunt AI (feed)",
+      "category": "altro",
+      "tags": [],
+      "pricing": "Free",
+      "description_it": "The open-source browser with the same features from Arc\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-16T17:47:30.891793+00:00"
+    },
+    {
+      "id": "436283ba6c8f",
+      "name": "Loosn",
+      "url": "https://www.producthunt.com/products/loosn",
+      "source": "Product Hunt AI (feed)",
+      "category": "altro",
+      "tags": [],
+      "pricing": "Free tier",
+      "description_it": "13-minute AI physical therapy, backed by licensed PTs\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-16T17:47:30.891839+00:00"
+    },
+    {
+      "id": "9dd060655ea9",
+      "name": "Validere",
+      "url": "https://www.producthunt.com/products/validere",
+      "source": "Product Hunt AI (feed)",
+      "category": "coding",
+      "tags": [
+        "ide"
+      ],
+      "pricing": "Free tier",
+      "description_it": "Environmental Operations Software\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-16T17:47:30.891895+00:00"
+    },
+    {
+      "id": "2d3bb0a773c7",
+      "name": "Final Call",
+      "url": "https://www.producthunt.com/products/final-call",
+      "source": "Product Hunt AI (feed)",
+      "category": "video",
+      "tags": [
+        "screen",
+        "meeting"
+      ],
+      "pricing": "Free tier",
+      "description_it": "Fullscreen meeting alarm and notch teleprompter for Mac\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-16T17:47:30.891955+00:00"
+    },
+    {
+      "id": "6d9316f2f3eb",
+      "name": "Motionmallow",
+      "url": "https://www.producthunt.com/products/motionmallow",
+      "source": "Product Hunt AI (feed)",
+      "category": "coding",
+      "tags": [
+        "ide",
+        "editor",
+        "video",
+        "motion"
+      ],
+      "pricing": "Free tier",
+      "description_it": "The video editor for people who hate editing\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-16T17:47:30.892011+00:00"
+    },
+    {
+      "id": "fed6fbc7e8ba",
+      "name": "Willow Notetaker",
+      "url": "https://www.producthunt.com/products/willow-voice",
+      "source": "Product Hunt AI (feed)",
+      "category": "produttività",
+      "tags": [
+        "bot",
+        "note",
+        "meeting"
+      ],
+      "pricing": "Free tier",
+      "description_it": "Take meeting notes without inviting a bot\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-16T17:47:30.892067+00:00"
+    },
+    {
+      "id": "15f1e5285a3b",
+      "name": "viewtower.ai",
+      "url": "https://www.producthunt.com/products/viewtower-ai",
+      "source": "Product Hunt AI (feed)",
+      "category": "agent",
+      "tags": [
+        "agent"
+      ],
+      "pricing": "Free",
+      "description_it": "Manage and Sync AI Agent Skills across your team and agents.\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-16T17:47:30.892128+00:00"
+    },
+    {
+      "id": "3afd6e004732",
+      "name": "Sunflower",
+      "url": "https://www.producthunt.com/products/sunflower-3",
+      "source": "Product Hunt AI (feed)",
+      "category": "altro",
+      "tags": [],
+      "pricing": "Free tier",
+      "description_it": "A calm inbox that works, for you\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-16T17:47:30.892166+00:00"
+    },
+    {
+      "id": "ed9af3235d85",
+      "name": "CapTable by Lovie",
+      "url": "https://www.producthunt.com/products/captable-by-lovie",
+      "source": "Product Hunt AI (feed)",
+      "category": "altro",
+      "tags": [],
+      "pricing": "Free tier",
+      "description_it": "Your cap table, MCP first. Built from the SAFEs you signed.\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-16T17:47:30.892208+00:00"
+    },
+    {
+      "id": "4fe15a0e7576",
+      "name": "Blip AI for Linux",
+      "url": "https://www.producthunt.com/products/blip-ai-for-linux",
+      "source": "Product Hunt AI (feed)",
+      "category": "audio",
+      "tags": [
+        "speech"
+      ],
+      "pricing": "Free tier",
+      "description_it": "Speech-to-text that works in every Linux app\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-16T17:47:30.892262+00:00"
+    },
+    {
+      "id": "a707bf5026b7",
+      "name": "SparrowCRM",
+      "url": "https://www.producthunt.com/products/sparrowcrm",
+      "source": "Product Hunt AI (feed)",
+      "category": "ricerca",
+      "tags": [
+        "search",
+        "research",
+        "crm"
+      ],
+      "pricing": "Free tier",
+      "description_it": "Unified context AI CRM to research, reach & retain customers\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-16T17:47:30.892323+00:00"
+    },
+    {
+      "id": "e7099a9d38b0",
+      "name": "Paradev Cloud",
+      "url": "https://www.producthunt.com/products/superset-5",
+      "source": "Product Hunt AI (feed)",
+      "category": "coding",
+      "tags": [
+        "coding",
+        "dev",
+        "agent",
+        "ad"
+      ],
+      "pricing": "Free tier",
+      "description_it": "Run your coding agents in cloud workspaces\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-16T17:47:30.892378+00:00"
+    },
+    {
+      "id": "1827cc33751b",
+      "name": "Google Lyria 4",
+      "url": "https://www.producthunt.com/products/google",
+      "source": "Product Hunt AI (feed)",
+      "category": "musica",
+      "tags": [
+        "song"
+      ],
+      "pricing": "Freemium",
+      "description_it": "Make, edit and remix songs with stems and a song plan\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-16T17:47:30.892435+00:00"
     },
     {
       "id": "db1afc454415",
@@ -2530,24 +2820,6 @@
       "rating": 2,
       "featured": false,
       "discovered_at": "2026-12-09T22:02:11.597071+00:00"
-    },
-    {
-      "id": "6d9316f2f3eb",
-      "name": "Motionmallow",
-      "url": "https://www.producthunt.com/products/motionmallow",
-      "source": "Product Hunt AI (feed)",
-      "category": "coding",
-      "tags": [
-        "ide",
-        "editor",
-        "video",
-        "motion"
-      ],
-      "pricing": "Free tier",
-      "description_it": "The video editor that does the editing for you\n          \n          \n            Discussion\n            |\n            Link",
-      "rating": 2,
-      "featured": false,
-      "discovered_at": "2026-12-09T22:02:11.597139+00:00"
     },
     {
       "id": "759c6493006c",
