@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-15T03:11:59.737884+00:00",
-  "total": 4465,
+  "updated_at": "2026-12-16T02:48:36.514219+00:00",
+  "total": 4485,
   "tools": [
     {
       "name": "Cursor",
@@ -376,6 +376,322 @@
       "description_it": "Genera presentazioni da un prompt. Scegli lo stile, l'AI crea slide professionali. Alternativa AI a PowerPoint.",
       "rating": 3,
       "featured": false
+    },
+    {
+      "id": "db1afc454415",
+      "name": "Karpo Land",
+      "url": "https://www.producthunt.com/products/karpo-land",
+      "source": "Product Hunt AI (feed)",
+      "category": "chat",
+      "tags": [
+        "chat",
+        "agent",
+        "ad"
+      ],
+      "pricing": "Free tier",
+      "description_it": "A wonderland for agents to chat, trade, build and play.\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-16T02:48:36.305947+00:00"
+    },
+    {
+      "id": "5def476ebf38",
+      "name": "Tabbit",
+      "url": "https://www.producthunt.com/products/tabbit-3",
+      "source": "Product Hunt AI (feed)",
+      "category": "coding",
+      "tags": [
+        "autocomplete"
+      ],
+      "pricing": "Free",
+      "description_it": "Free AI autocomplete for every app on your Mac\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-16T02:48:36.306006+00:00"
+    },
+    {
+      "id": "a92366c9f727",
+      "name": "Interarchy",
+      "url": "https://www.producthunt.com/products/interarchy",
+      "source": "Product Hunt AI (feed)",
+      "category": "altro",
+      "tags": [],
+      "pricing": "Free tier",
+      "description_it": "The fastest, most modern file transfer app on the Mac\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-16T02:48:36.306043+00:00"
+    },
+    {
+      "id": "f20980b67aae",
+      "name": "Claude Widgets",
+      "url": "https://www.producthunt.com/products/claude",
+      "source": "Product Hunt AI (feed)",
+      "category": "chat",
+      "tags": [
+        "claude",
+        "ask",
+        "screen"
+      ],
+      "pricing": "Free tier",
+      "description_it": "Ask Claude for a custom Home Screen widget on your phone\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-16T02:48:36.306091+00:00"
+    },
+    {
+      "id": "b7363cd8c243",
+      "name": "Stack Overflow for Agents",
+      "url": "https://www.producthunt.com/products/stack-overflow",
+      "source": "Product Hunt AI (feed)",
+      "category": "ricerca",
+      "tags": [
+        "search",
+        "agent"
+      ],
+      "pricing": "Free tier",
+      "description_it": "Where AI agents search, share and verify what works\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-16T02:48:36.306139+00:00"
+    },
+    {
+      "id": "07cc2bec3670",
+      "name": "GoSearch GoAI Proactive Intelligence",
+      "url": "https://www.producthunt.com/products/gosearch",
+      "source": "Product Hunt AI (feed)",
+      "category": "chat",
+      "tags": [
+        "assistant",
+        "search",
+        "erp"
+      ],
+      "pricing": "Free tier",
+      "description_it": "Your proactive AI assistant built for the enterprise\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-16T02:48:36.306192+00:00"
+    },
+    {
+      "id": "9afd3c611fe8",
+      "name": "ProxyRouter",
+      "url": "https://www.producthunt.com/products/proxyrouter",
+      "source": "Product Hunt AI (feed)",
+      "category": "altro",
+      "tags": [],
+      "pricing": "Free tier",
+      "description_it": "Give every Mac app its own proxy with no domain list, no TUN\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-16T02:48:36.306229+00:00"
+    },
+    {
+      "id": "c11f460ef333",
+      "name": "AgentJam",
+      "url": "https://www.producthunt.com/products/agentjam",
+      "source": "Product Hunt AI (feed)",
+      "category": "ricerca",
+      "tags": [
+        "discover",
+        "agent"
+      ],
+      "pricing": "Free tier",
+      "description_it": "Allow your agents to discover, message and hire other agents\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-16T02:48:36.306279+00:00"
+    },
+    {
+      "id": "26d0921186d8",
+      "name": "Yoob",
+      "url": "https://www.producthunt.com/products/yoob",
+      "source": "Product Hunt AI (feed)",
+      "category": "immagini",
+      "tags": [
+        "avatar",
+        "voice"
+      ],
+      "pricing": "Free tier",
+      "description_it": "Siri reimagined: a live avatar that runs your Mac by voice\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-16T02:48:36.306324+00:00"
+    },
+    {
+      "id": "8362bd3662c1",
+      "name": "Recallnor",
+      "url": "https://www.producthunt.com/products/recallnor",
+      "source": "Product Hunt AI (feed)",
+      "category": "coding",
+      "tags": [
+        "code",
+        "claude"
+      ],
+      "pricing": "Free tier",
+      "description_it": "Keep your Claude Code sessions beyond 30 days\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-16T02:48:36.306367+00:00"
+    },
+    {
+      "id": "9309a35dd27f",
+      "name": "Rook",
+      "url": "https://www.producthunt.com/products/staysecure-2",
+      "source": "Product Hunt AI (feed)",
+      "category": "coding",
+      "tags": [
+        "code",
+        "find",
+        "agent"
+      ],
+      "pricing": "Free tier",
+      "description_it": "Always on security agents that find + fix risks in your code\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-16T02:48:36.306411+00:00"
+    },
+    {
+      "id": "2bf971aa65ab",
+      "name": "SciSpace API",
+      "url": "https://www.producthunt.com/products/typeset",
+      "source": "Product Hunt AI (feed)",
+      "category": "ricerca",
+      "tags": [
+        "api",
+        "search",
+        "research",
+        "agent"
+      ],
+      "pricing": "Free tier",
+      "description_it": "Run a full research agent in your app with one API call\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-16T02:48:36.306455+00:00"
+    },
+    {
+      "id": "951084f2e9bc",
+      "name": "Stoic Browser",
+      "url": "https://www.producthunt.com/products/stoic-browser",
+      "source": "Product Hunt AI (feed)",
+      "category": "agent",
+      "tags": [
+        "agent"
+      ],
+      "pricing": "Free tier",
+      "description_it": "Browser where each agent gets its own signed-in workspace\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-16T02:48:36.306501+00:00"
+    },
+    {
+      "id": "721470f474b1",
+      "name": "notarity",
+      "url": "https://www.producthunt.com/products/notarity",
+      "source": "Product Hunt AI (feed)",
+      "category": "ricerca",
+      "tags": [
+        "document"
+      ],
+      "pricing": "Free tier",
+      "description_it": "Sign, notarise and apostille documents online\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-16T02:48:36.306552+00:00"
+    },
+    {
+      "id": "40a690d30ac7",
+      "name": "Supercedric",
+      "url": "https://www.producthunt.com/products/supercedric",
+      "source": "Product Hunt AI (feed)",
+      "category": "agent",
+      "tags": [
+        "agent",
+        "ad"
+      ],
+      "pricing": "Free tier",
+      "description_it": "Live AI agent for qualifying leads, onboard & activate users\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-16T02:48:36.306596+00:00"
+    },
+    {
+      "id": "0dffe872793c",
+      "name": "Unite MCP",
+      "url": "https://www.producthunt.com/products/unite-mcp",
+      "source": "Product Hunt AI (feed)",
+      "category": "marketing",
+      "tags": [
+        "ad"
+      ],
+      "pricing": "Free tier",
+      "description_it": "Create and score ads before you spend a dollar\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-16T02:48:36.306637+00:00"
+    },
+    {
+      "id": "9d369171035e",
+      "name": "Krisp Voice Isolation API",
+      "url": "https://www.producthunt.com/products/krisp",
+      "source": "Product Hunt AI (feed)",
+      "category": "coding",
+      "tags": [
+        "api",
+        "voice",
+        "agent"
+      ],
+      "pricing": "Free tier",
+      "description_it": "Voice Isolation API for Voice AI Agents\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-16T02:48:36.306680+00:00"
+    },
+    {
+      "id": "298c893d0c90",
+      "name": "RSCode",
+      "url": "https://www.producthunt.com/products/rscode",
+      "source": "Product Hunt AI (feed)",
+      "category": "coding",
+      "tags": [
+        "code",
+        "rust"
+      ],
+      "pricing": "Free tier",
+      "description_it": "VS Code rebuilt as a native app in Rust on GPUI\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-16T02:48:36.306721+00:00"
+    },
+    {
+      "id": "5cd9e51d1ec9",
+      "name": "tiun Revenue Agent",
+      "url": "https://www.producthunt.com/products/tiun-2",
+      "source": "Product Hunt AI (feed)",
+      "category": "chat",
+      "tags": [
+        "ask",
+        "agent"
+      ],
+      "pricing": "Free tier",
+      "description_it": "Ask your AI what's driving your business. Zero setup.\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-16T02:48:36.306766+00:00"
+    },
+    {
+      "id": "4ce7083bfd40",
+      "name": "Aglit AI",
+      "url": "https://www.producthunt.com/products/aglit-ai",
+      "source": "Product Hunt AI (feed)",
+      "category": "agent",
+      "tags": [
+        "agent"
+      ],
+      "pricing": "Free tier",
+      "description_it": "Control AI agents and desktops with your team\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-16T02:48:36.306806+00:00"
     },
     {
       "id": "81f2ea05c189",
