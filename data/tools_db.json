@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-17T13:59:03.880625+00:00",
-  "total": 4522,
+  "updated_at": "2026-12-18T13:39:16.539598+00:00",
+  "total": 4541,
   "tools": [
     {
       "name": "Cursor",
@@ -376,6 +376,304 @@
       "description_it": "Genera presentazioni da un prompt. Scegli lo stile, l'AI crea slide professionali. Alternativa AI a PowerPoint.",
       "rating": 3,
       "featured": false
+    },
+    {
+      "id": "bf81ebbe5899",
+      "name": "Wandeo",
+      "url": "https://www.producthunt.com/products/wandeo",
+      "source": "Product Hunt AI (feed)",
+      "category": "coding",
+      "tags": [
+        "ide",
+        "video"
+      ],
+      "pricing": "Free tier",
+      "description_it": "Your end-to-end AI director for product videos\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-18T13:39:16.297952+00:00"
+    },
+    {
+      "id": "b4552e9d2f82",
+      "name": "Inflow AI",
+      "url": "https://www.producthunt.com/products/meridian-16",
+      "source": "Product Hunt AI (feed)",
+      "category": "altro",
+      "tags": [],
+      "pricing": "Free tier",
+      "description_it": "Bring AI to every text field for context aware output\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-18T13:39:16.298033+00:00"
+    },
+    {
+      "id": "67b811d59740",
+      "name": "Hebbian RUA",
+      "url": "https://www.producthunt.com/products/hebbian-rua",
+      "source": "Product Hunt AI (feed)",
+      "category": "agent",
+      "tags": [
+        "bot"
+      ],
+      "pricing": "Free tier",
+      "description_it": "The fastest, simplest way to control robots with AI\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-18T13:39:16.298116+00:00"
+    },
+    {
+      "id": "8168952ab761",
+      "name": "Aura",
+      "url": "https://www.producthunt.com/products/aura-50",
+      "source": "Product Hunt AI (feed)",
+      "category": "altro",
+      "tags": [],
+      "pricing": "Free tier",
+      "description_it": "Pendant that remembers your deliverables and gets them done\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-18T13:39:16.298168+00:00"
+    },
+    {
+      "id": "c57a8dc781ac",
+      "name": "Ichi Go",
+      "url": "https://www.producthunt.com/products/ichi-go",
+      "source": "Product Hunt AI (feed)",
+      "category": "altro",
+      "tags": [],
+      "pricing": "Freemium",
+      "description_it": "From a prompt to a 3D house and permit plans\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-18T13:39:16.298244+00:00"
+    },
+    {
+      "id": "930627ac5869",
+      "name": "Drift: One Life",
+      "url": "https://www.producthunt.com/products/drift-one-life",
+      "source": "Product Hunt AI (feed)",
+      "category": "coding",
+      "tags": [
+        "ide"
+      ],
+      "pricing": "Free tier",
+      "description_it": "Play a whole life from inside the human body\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-18T13:39:16.298309+00:00"
+    },
+    {
+      "id": "92fb647e70f4",
+      "name": "Suzu Transcribe",
+      "url": "https://www.producthunt.com/products/suzu-transcribe",
+      "source": "Product Hunt AI (feed)",
+      "category": "musica",
+      "tags": [
+        "music",
+        "song",
+        "instrument",
+        "transcri"
+      ],
+      "pricing": "Free tier",
+      "description_it": "Turn a song into sheet music for every instrument\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-18T13:39:16.298384+00:00"
+    },
+    {
+      "id": "916ca560167b",
+      "name": "Spitball",
+      "url": "https://www.producthunt.com/products/spitball",
+      "source": "Product Hunt AI (feed)",
+      "category": "altro",
+      "tags": [],
+      "pricing": "Free tier",
+      "description_it": "Turn team brainstorms into working prototypes\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-18T13:39:16.298437+00:00"
+    },
+    {
+      "id": "6ab6214853a4",
+      "name": "Gesit",
+      "url": "https://www.producthunt.com/products/gesit",
+      "source": "Product Hunt AI (feed)",
+      "category": "altro",
+      "tags": [],
+      "pricing": "Free tier",
+      "description_it": "Hands, eyes and ears for any AI app, and for accessibility\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-18T13:39:16.298485+00:00"
+    },
+    {
+      "id": "98dbdb7f622c",
+      "name": "Swytchcode Agent Policies",
+      "url": "https://www.producthunt.com/products/swytchcode",
+      "source": "Product Hunt AI (feed)",
+      "category": "coding",
+      "tags": [
+        "code",
+        "api",
+        "agent"
+      ],
+      "pricing": "Free tier",
+      "description_it": "Control how AI agents access and execute APIs\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-18T13:39:16.298555+00:00"
+    },
+    {
+      "id": "7299d3c28230",
+      "name": "Nabbra",
+      "url": "https://www.producthunt.com/products/nabbra",
+      "source": "Product Hunt AI (feed)",
+      "category": "audio",
+      "tags": [
+        "speech"
+      ],
+      "pricing": "Free",
+      "description_it": "Clearer speech for people with hearing loss, on your phone\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-18T13:39:16.298623+00:00"
+    },
+    {
+      "id": "4aa22f242b97",
+      "name": "TinySearch",
+      "url": "https://www.producthunt.com/products/tinysearch",
+      "source": "Product Hunt AI (feed)",
+      "category": "coding",
+      "tags": [
+        "api",
+        "search",
+        "agent"
+      ],
+      "pricing": "Free tier",
+      "description_it": "Web search API built for agents\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-18T13:39:16.298684+00:00"
+    },
+    {
+      "id": "0f77dc233158",
+      "name": "stepinside",
+      "url": "https://www.producthunt.com/products/stepinside",
+      "source": "Product Hunt AI (feed)",
+      "category": "coding",
+      "tags": [
+        "ide"
+      ],
+      "pricing": "Free tier",
+      "description_it": "Turn a real estate listing into a walkable 3D home tour\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-18T13:39:16.298753+00:00"
+    },
+    {
+      "id": "61546cffed62",
+      "name": "FindMeProfit",
+      "url": "https://www.producthunt.com/products/findmeprofit",
+      "source": "Product Hunt AI (feed)",
+      "category": "ricerca",
+      "tags": [
+        "find"
+      ],
+      "pricing": "Free tier",
+      "description_it": "Your second set of eyes at every garage sale.\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-18T13:39:16.298818+00:00"
+    },
+    {
+      "id": "5728bd33482c",
+      "name": "Open Racer Sim",
+      "url": "https://www.producthunt.com/products/open-racer-sim",
+      "source": "Product Hunt AI (feed)",
+      "category": "altro",
+      "tags": [],
+      "pricing": "Free tier",
+      "description_it": "A racing sim in your browser\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-18T13:39:16.298862+00:00"
+    },
+    {
+      "id": "9ebd7bd08bc1",
+      "name": "NanoCorp",
+      "url": "https://www.producthunt.com/products/nanocorp",
+      "source": "Product Hunt AI (feed)",
+      "category": "agent",
+      "tags": [
+        "agent"
+      ],
+      "pricing": "Free tier",
+      "description_it": "AI agents that build, launch and run your online business\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-18T13:39:16.298927+00:00"
+    },
+    {
+      "id": "8b27049b212d",
+      "name": "Tandem for Mac",
+      "url": "https://www.producthunt.com/products/tandem-for-mac",
+      "source": "Product Hunt AI (feed)",
+      "category": "audio",
+      "tags": [
+        "voice",
+        "agent"
+      ],
+      "pricing": "Free",
+      "description_it": "Open-source Skydive alternative: a voice agent for your Mac\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-18T13:39:16.298994+00:00"
+    },
+    {
+      "id": "3ad323f42e5b",
+      "name": "Murshid Browser",
+      "url": "https://www.producthunt.com/products/murshid-browser",
+      "source": "Product Hunt AI (feed)",
+      "category": "altro",
+      "tags": [],
+      "pricing": "Free",
+      "description_it": "An open-source Arc alternative with WebBrain AI in ⌘T\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-18T13:39:16.299064+00:00"
+    },
+    {
+      "id": "e02f323c5f49",
+      "name": "Hintora",
+      "url": "https://www.producthunt.com/products/hintora",
+      "source": "Product Hunt AI (feed)",
+      "category": "chat",
+      "tags": [
+        "talk",
+        "screen"
+      ],
+      "pricing": "Free tier",
+      "description_it": "Talk on facetime with an AI that can see your screen\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-18T13:39:16.299129+00:00"
+    },
+    {
+      "id": "3cf682cca3c6",
+      "name": "Proto",
+      "url": "https://www.producthunt.com/products/proto-mind",
+      "source": "Product Hunt AI (feed)",
+      "category": "video",
+      "tags": [
+        "chat",
+        "screen",
+        "recording"
+      ],
+      "pricing": "Free tier",
+      "description_it": "Turn a screen recording into a prototype you can try in chat\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-18T13:39:16.299207+00:00"
     },
     {
       "id": "4bb9c93ad3fb",
@@ -26381,19 +26679,6 @@
       "rating": 2,
       "featured": false,
       "discovered_at": "2026-09-19T11:47:47.068623+00:00"
-    },
-    {
-      "id": "3cf682cca3c6",
-      "name": "Proto",
-      "url": "https://www.producthunt.com/products/proto-mind",
-      "source": "Product Hunt AI (feed)",
-      "category": "altro",
-      "tags": [],
-      "pricing": "Free tier",
-      "description_it": "A floating AI workspace for your Mac\n          \n          \n            Discussion\n            |\n            Link",
-      "rating": 2,
-      "featured": false,
-      "discovered_at": "2026-09-19T11:47:47.068750+00:00"
     },
     {
       "id": "060059da1772",
