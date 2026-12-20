@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-19T12:57:15.719290+00:00",
-  "total": 4558,
+  "updated_at": "2026-12-20T13:02:14.838599+00:00",
+  "total": 4574,
   "tools": [
     {
       "name": "Cursor",
@@ -378,6 +378,310 @@
       "featured": false
     },
     {
+      "id": "417df5c37f21",
+      "name": "Morgen MCP",
+      "url": "https://www.producthunt.com/products/morgen",
+      "source": "Product Hunt AI (feed)",
+      "category": "chat",
+      "tags": [
+        "chat",
+        "gpt",
+        "claude",
+        "ask"
+      ],
+      "pricing": "Freemium",
+      "description_it": "Plan your day by asking Claude or ChatGPT\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-20T13:02:14.590075+00:00"
+    },
+    {
+      "id": "8026a9eee4d6",
+      "name": "Fish Audio Realtime1",
+      "url": "https://www.producthunt.com/products/fish-speech",
+      "source": "Product Hunt AI (feed)",
+      "category": "audio",
+      "tags": [
+        "audio",
+        "voice",
+        "agent"
+      ],
+      "pricing": "Free tier",
+      "description_it": "Open-weight full-duplex voice agent with 77 ms latency\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-20T13:02:14.590179+00:00"
+    },
+    {
+      "id": "85e733321bca",
+      "name": "Codetik",
+      "url": "https://www.producthunt.com/products/codetik",
+      "source": "Product Hunt AI (feed)",
+      "category": "coding",
+      "tags": [
+        "code",
+        "ide"
+      ],
+      "pricing": "Free tier",
+      "description_it": "Small apps for big ideas\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-20T13:02:14.590262+00:00"
+    },
+    {
+      "id": "8a4e0af50b0f",
+      "name": "NotchOne",
+      "url": "https://www.producthunt.com/products/notchone",
+      "source": "Product Hunt AI (feed)",
+      "category": "coding",
+      "tags": [
+        "coding",
+        "agent"
+      ],
+      "pricing": "Free tier",
+      "description_it": "Your Mac's notch, for coding agents and everyday tools\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-20T13:02:14.590338+00:00"
+    },
+    {
+      "id": "d2389addb04f",
+      "name": "Rocky",
+      "url": "https://www.producthunt.com/products/rocky-2",
+      "source": "Product Hunt AI (feed)",
+      "category": "coding",
+      "tags": [
+        "code"
+      ],
+      "pricing": "Free tier",
+      "description_it": "AI Code Review With Your Own Models & Cloud\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-20T13:02:14.590408+00:00"
+    },
+    {
+      "id": "d1e7046f8aee",
+      "name": "Upwind",
+      "url": "https://www.producthunt.com/products/upwind",
+      "source": "Product Hunt AI (feed)",
+      "category": "altro",
+      "tags": [],
+      "pricing": "Free",
+      "description_it": "Open-source Next.js runtime for Cloudflare Workers\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-20T13:02:14.590466+00:00"
+    },
+    {
+      "id": "52bf84409e99",
+      "name": "Aureum",
+      "url": "https://www.producthunt.com/products/aureum-3",
+      "source": "Product Hunt AI (feed)",
+      "category": "chat",
+      "tags": [
+        "talk",
+        "art"
+      ],
+      "pricing": "Free tier",
+      "description_it": "Talk to satellites. Track what’s really happening on Earth.\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-20T13:02:14.590573+00:00"
+    },
+    {
+      "id": "6b595a1c09f4",
+      "name": "Perch",
+      "url": "https://www.producthunt.com/products/perch-15",
+      "source": "Product Hunt AI (feed)",
+      "category": "coding",
+      "tags": [
+        "coding",
+        "agent"
+      ],
+      "pricing": "Free tier",
+      "description_it": "Your AI coding agents, in the Mac notch\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-20T13:02:14.590648+00:00"
+    },
+    {
+      "id": "8cfeecb8979b",
+      "name": "Helmo",
+      "url": "https://www.producthunt.com/products/helmo",
+      "source": "Product Hunt AI (feed)",
+      "category": "coding",
+      "tags": [
+        "coding",
+        "agent"
+      ],
+      "pricing": "Free tier",
+      "description_it": "Your coding agents, in the MacBook notch\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-20T13:02:14.590736+00:00"
+    },
+    {
+      "id": "8b806c0d6930",
+      "name": "Boop Diary",
+      "url": "https://www.producthunt.com/products/boop-diary",
+      "source": "Product Hunt AI (feed)",
+      "category": "altro",
+      "tags": [],
+      "pricing": "Free tier",
+      "description_it": "A doodle diary that draws your days for you\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-20T13:02:14.590793+00:00"
+    },
+    {
+      "id": "9dfd883aa908",
+      "name": "ZizkaDB",
+      "url": "https://www.producthunt.com/products/zizka-ai",
+      "source": "Product Hunt AI (feed)",
+      "category": "ricerca",
+      "tags": [
+        "data",
+        "agent",
+        "ad"
+      ],
+      "pricing": "Free",
+      "description_it": "Open-source compliance database for AI agents\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-20T13:02:14.590866+00:00"
+    },
+    {
+      "id": "a3d325b9aa9e",
+      "name": "Awake",
+      "url": "https://www.producthunt.com/products/awake-6",
+      "source": "Product Hunt AI (feed)",
+      "category": "altro",
+      "tags": [],
+      "pricing": "Free tier",
+      "description_it": "Keep your Mac awake when you need it\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-20T13:02:14.590917+00:00"
+    },
+    {
+      "id": "6e67950c60fc",
+      "name": "Hue",
+      "url": "https://www.producthunt.com/products/hue-5",
+      "source": "Product Hunt AI (feed)",
+      "category": "agent",
+      "tags": [
+        "agent"
+      ],
+      "pricing": "Free tier",
+      "description_it": "Test your AI agent in simulated Gmail, Slack and more\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-20T13:02:14.590992+00:00"
+    },
+    {
+      "id": "2508dc7b7088",
+      "name": "Circul",
+      "url": "https://www.producthunt.com/products/circul",
+      "source": "Product Hunt AI (feed)",
+      "category": "altro",
+      "tags": [],
+      "pricing": "Free tier",
+      "description_it": "Garbage collection days for 1,600+ cities in Japan\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-20T13:02:14.591045+00:00"
+    },
+    {
+      "id": "49c526d768c5",
+      "name": "FolderKlick",
+      "url": "https://www.producthunt.com/products/folderklick",
+      "source": "Product Hunt AI (feed)",
+      "category": "coding",
+      "tags": [
+        "cli",
+        "find"
+      ],
+      "pricing": "Free tier",
+      "description_it": "Click a Finder window and your save dialog jumps there\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-20T13:02:14.591115+00:00"
+    },
+    {
+      "id": "5b6da072c739",
+      "name": "Tarry",
+      "url": "https://www.producthunt.com/products/tarry",
+      "source": "Product Hunt AI (feed)",
+      "category": "chat",
+      "tags": [
+        "assistant"
+      ],
+      "pricing": "Free tier",
+      "description_it": "A personal assistant that runs the AI on your own PC\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-20T13:02:14.591185+00:00"
+    },
+    {
+      "id": "afdcf26a9f64",
+      "name": "Rebound Mixtape",
+      "url": "https://www.producthunt.com/products/rebound-mixtape",
+      "source": "Product Hunt AI (feed)",
+      "category": "altro",
+      "tags": [],
+      "pricing": "Free tier",
+      "description_it": "Make a mixtape for someone, or for the whole world\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-20T13:02:14.591238+00:00"
+    },
+    {
+      "id": "635f678f7e48",
+      "name": "Once UI 3.x",
+      "url": "https://www.producthunt.com/products/once-ui-for-figma",
+      "source": "Product Hunt AI (feed)",
+      "category": "immagini",
+      "tags": [
+        "design",
+        "agent",
+        "write"
+      ],
+      "pricing": "Free tier",
+      "description_it": "The design system your AI agent writes, checks and runs\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-20T13:02:14.591308+00:00"
+    },
+    {
+      "id": "b8ec1c840c4d",
+      "name": "HeyGen Identity Vault",
+      "url": "https://www.producthunt.com/products/heygen",
+      "source": "Product Hunt AI (feed)",
+      "category": "coding",
+      "tags": [
+        "ide",
+        "avatar"
+      ],
+      "pricing": "Free tier",
+      "description_it": "Protect your likeness from unauthorized AI avatar creation\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-20T13:02:14.591383+00:00"
+    },
+    {
+      "id": "25662e33f262",
+      "name": "DeepSeek",
+      "url": "https://www.producthunt.com/products/deepseek",
+      "source": "Product Hunt AI (feed)",
+      "category": "altro",
+      "tags": [],
+      "pricing": "Free tier",
+      "description_it": "Open-weight 1M-context model with parallel tool execution\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-20T13:02:14.591438+00:00"
+    },
+    {
       "id": "1521ca20ad1a",
       "name": "Muse Realtime Voice",
       "url": "https://www.producthunt.com/products/meta-ai",
@@ -454,19 +758,6 @@
       "discovered_at": "2026-12-19T12:57:15.575763+00:00"
     },
     {
-      "id": "25662e33f262",
-      "name": "DeepSeek",
-      "url": "https://www.producthunt.com/products/deepseek",
-      "source": "Product Hunt AI (feed)",
-      "category": "altro",
-      "tags": [],
-      "pricing": "Free tier",
-      "description_it": "Open-weight 1M-context model with parallel tool execution\n          \n          \n            Discussion\n            |\n            Link",
-      "rating": 2,
-      "featured": false,
-      "discovered_at": "2026-12-19T12:57:15.575807+00:00"
-    },
-    {
       "id": "5b2f1a8a20ff",
       "name": "ABBYY FineParser",
       "url": "https://www.producthunt.com/products/abbyy-fineparser",
@@ -499,23 +790,6 @@
       "discovered_at": "2026-12-19T12:57:15.575929+00:00"
     },
     {
-      "id": "635f678f7e48",
-      "name": "Once UI 3.x",
-      "url": "https://www.producthunt.com/products/once-ui-for-figma",
-      "source": "Product Hunt AI (feed)",
-      "category": "immagini",
-      "tags": [
-        "design",
-        "agent",
-        "write"
-      ],
-      "pricing": "Free tier",
-      "description_it": "The design system your AI agent writes, checks and runs\n          \n          \n            Discussion\n            |\n            Link",
-      "rating": 2,
-      "featured": false,
-      "discovered_at": "2026-12-19T12:57:15.575986+00:00"
-    },
-    {
       "id": "2358113d2477",
       "name": "NeedleVox",
       "url": "https://www.producthunt.com/products/needlevox",
@@ -530,22 +804,6 @@
       "rating": 2,
       "featured": false,
       "discovered_at": "2026-12-19T12:57:15.576039+00:00"
-    },
-    {
-      "id": "b8ec1c840c4d",
-      "name": "HeyGen Identity Vault",
-      "url": "https://www.producthunt.com/products/heygen",
-      "source": "Product Hunt AI (feed)",
-      "category": "coding",
-      "tags": [
-        "ide",
-        "avatar"
-      ],
-      "pricing": "Free tier",
-      "description_it": "Protect your likeness from unauthorized AI avatar creation\n          \n          \n            Discussion\n            |\n            Link",
-      "rating": 2,
-      "featured": false,
-      "discovered_at": "2026-12-19T12:57:15.576097+00:00"
     },
     {
       "id": "c5c370229059",
@@ -5050,22 +5308,6 @@
       "rating": 2,
       "featured": false,
       "discovered_at": "2026-12-04T15:40:30.376709+00:00"
-    },
-    {
-      "id": "8a4e0af50b0f",
-      "name": "NotchOne",
-      "url": "https://www.producthunt.com/products/notchone",
-      "source": "Product Hunt AI (feed)",
-      "category": "coding",
-      "tags": [
-        "code",
-        "claude"
-      ],
-      "pricing": "Free tier",
-      "description_it": "Claude Code and Codex, living in your notch\n          \n          \n            Discussion\n            |\n            Link",
-      "rating": 2,
-      "featured": false,
-      "discovered_at": "2026-12-04T15:40:30.376764+00:00"
     },
     {
       "id": "2c656cc72798",
