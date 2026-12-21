@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-20T13:02:14.838599+00:00",
-  "total": 4574,
+  "updated_at": "2026-12-21T16:37:25.272531+00:00",
+  "total": 4594,
   "tools": [
     {
       "name": "Cursor",
@@ -376,6 +376,319 @@
       "description_it": "Genera presentazioni da un prompt. Scegli lo stile, l'AI crea slide professionali. Alternativa AI a PowerPoint.",
       "rating": 3,
       "featured": false
+    },
+    {
+      "id": "8d9446ef81b2",
+      "name": "Cape",
+      "url": "https://www.producthunt.com/products/cape-2",
+      "source": "Product Hunt AI (feed)",
+      "category": "immagini",
+      "tags": [
+        "design",
+        "visual",
+        "agent"
+      ],
+      "pricing": "Free tier",
+      "description_it": "Visual canvas for agents + humans to design together\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-21T16:37:25.105412+00:00"
+    },
+    {
+      "id": "e00de3d51c9d",
+      "name": "A1152 Mouse Performance",
+      "url": "https://www.producthunt.com/products/a1152-mouse-performance",
+      "source": "Product Hunt AI (feed)",
+      "category": "altro",
+      "tags": [],
+      "pricing": "Free tier",
+      "description_it": "Bring your 20-year-old wired Apple Mouse up to speed\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-21T16:37:25.105485+00:00"
+    },
+    {
+      "id": "707757f297cb",
+      "name": "Foremerge",
+      "url": "https://www.producthunt.com/products/foremerge",
+      "source": "Product Hunt AI (feed)",
+      "category": "coding",
+      "tags": [
+        "code",
+        "git",
+        "agent",
+        "write"
+      ],
+      "pricing": "Free tier",
+      "description_it": "Like Git before your agents write code - prevent conflicts\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-21T16:37:25.105560+00:00"
+    },
+    {
+      "id": "ad2343d236f4",
+      "name": "Lake Browser",
+      "url": "https://www.producthunt.com/products/lake-browser",
+      "source": "Product Hunt AI (feed)",
+      "category": "coding",
+      "tags": [
+        "dev",
+        "data"
+      ],
+      "pricing": "Free tier",
+      "description_it": "Private iPhone browser where your data + AI stays on device\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-21T16:37:25.105638+00:00"
+    },
+    {
+      "id": "bf6ffc9fe190",
+      "name": "Elyx",
+      "url": "https://www.producthunt.com/products/elyx-2",
+      "source": "Product Hunt AI (feed)",
+      "category": "immagini",
+      "tags": [
+        "design",
+        "agent"
+      ],
+      "pricing": "Free tier",
+      "description_it": "Design in your repo, by hand or with any AI agent\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-21T16:37:25.105705+00:00"
+    },
+    {
+      "id": "6ed9c3f621fc",
+      "name": "Add to Sheets for Chrome",
+      "url": "https://www.producthunt.com/products/add-to-sheets",
+      "source": "Product Hunt AI (feed)",
+      "category": "marketing",
+      "tags": [
+        "ad"
+      ],
+      "pricing": "Free tier",
+      "description_it": "Save to Google Sheets without switching tabs\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-21T16:37:25.105775+00:00"
+    },
+    {
+      "id": "8b08f4214039",
+      "name": "AgentWeb",
+      "url": "https://www.producthunt.com/products/agentweb-3",
+      "source": "Product Hunt AI (feed)",
+      "category": "agent",
+      "tags": [
+        "agent",
+        "action"
+      ],
+      "pricing": "Free",
+      "description_it": "The action layer for agents across the signed-in web\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-21T16:37:25.105851+00:00"
+    },
+    {
+      "id": "349f8ad96a62",
+      "name": "CodeRabbit Secure",
+      "url": "https://www.producthunt.com/products/coderabbit",
+      "source": "Product Hunt AI (feed)",
+      "category": "coding",
+      "tags": [
+        "code",
+        "agent"
+      ],
+      "pricing": "Free tier",
+      "description_it": "Agentic security to fix hidden risks in your code\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-21T16:37:25.105925+00:00"
+    },
+    {
+      "id": "fa4ed1828a33",
+      "name": "Suno Spin",
+      "url": "https://www.producthunt.com/products/suno",
+      "source": "Product Hunt AI (feed)",
+      "category": "coding",
+      "tags": [
+        "ide",
+        "song",
+        "slide"
+      ],
+      "pricing": "Free tier",
+      "description_it": "Slide on any ingredient of your song to reshape it live\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-21T16:37:25.105994+00:00"
+    },
+    {
+      "id": "6d6ff6cb4536",
+      "name": "OpenWaka",
+      "url": "https://www.producthunt.com/products/openwaka",
+      "source": "Product Hunt AI (feed)",
+      "category": "altro",
+      "tags": [],
+      "pricing": "Free",
+      "description_it": "An open-source AI employee for your whole team\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-21T16:37:25.106043+00:00"
+    },
+    {
+      "id": "faac361a09db",
+      "name": "Year of Travel",
+      "url": "https://www.producthunt.com/products/year-of-travel",
+      "source": "Product Hunt AI (feed)",
+      "category": "altro",
+      "tags": [],
+      "pricing": "Free tier",
+      "description_it": "Your year of travel, drawn on a globe\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-21T16:37:25.106089+00:00"
+    },
+    {
+      "id": "c8ebbd633821",
+      "name": "SEO MCP by Screpy",
+      "url": "https://www.producthunt.com/products/screpy",
+      "source": "Product Hunt AI (feed)",
+      "category": "chat",
+      "tags": [
+        "code",
+        "chat",
+        "gpt",
+        "claude",
+        "talk"
+      ],
+      "pricing": "Free tier",
+      "description_it": "Talk to your SEO data in ChatGPT, Claude, Cursor, and Codex\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-21T16:37:25.106147+00:00"
+    },
+    {
+      "id": "2cea056ae986",
+      "name": "Tembo Bots",
+      "url": "https://www.producthunt.com/products/tembo-bots",
+      "source": "Product Hunt AI (feed)",
+      "category": "agent",
+      "tags": [
+        "bot"
+      ],
+      "pricing": "Free tier",
+      "description_it": "Hire AI teammates that own whole jobs, like QA or on-call\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-21T16:37:25.106230+00:00"
+    },
+    {
+      "id": "c7809c98e623",
+      "name": "Raycast Agents",
+      "url": "https://www.producthunt.com/products/raycast",
+      "source": "Product Hunt AI (feed)",
+      "category": "coding",
+      "tags": [
+        "code",
+        "claude",
+        "agent"
+      ],
+      "pricing": "Free tier",
+      "description_it": "Run Claude Code and Codex in one Mac app\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-21T16:37:25.106304+00:00"
+    },
+    {
+      "id": "d581226f9ead",
+      "name": "WhatsUp",
+      "url": "https://www.producthunt.com/products/whatsup",
+      "source": "Product Hunt AI (feed)",
+      "category": "ricerca",
+      "tags": [
+        "find",
+        "agent"
+      ],
+      "pricing": "Free tier",
+      "description_it": "Find the AI agent making your Mac run hot\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-21T16:37:25.106368+00:00"
+    },
+    {
+      "id": "e3b2419f1bc4",
+      "name": "Boski",
+      "url": "https://www.producthunt.com/products/boski",
+      "source": "Product Hunt AI (feed)",
+      "category": "altro",
+      "tags": [],
+      "pricing": "Free tier",
+      "description_it": "Text a shopper that buys, tracks and handles your returns\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-21T16:37:25.106417+00:00"
+    },
+    {
+      "id": "f6222fb10eeb",
+      "name": "Take Take Take",
+      "url": "https://www.producthunt.com/products/take-take-take",
+      "source": "Product Hunt AI (feed)",
+      "category": "altro",
+      "tags": [],
+      "pricing": "Free tier",
+      "description_it": "Play chess, improve your game, and share your journey\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-21T16:37:25.106465+00:00"
+    },
+    {
+      "id": "dbf9f89e91fa",
+      "name": "Readwise Books",
+      "url": "https://www.producthunt.com/products/readwise",
+      "source": "Product Hunt AI (feed)",
+      "category": "marketing",
+      "tags": [
+        "ad"
+      ],
+      "pricing": "Free tier",
+      "description_it": "Buy, read, and track all your books in one beautiful place\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-21T16:37:25.106530+00:00"
+    },
+    {
+      "id": "680365619d81",
+      "name": "Gemini Helium",
+      "url": "https://www.producthunt.com/products/google",
+      "source": "Product Hunt AI (feed)",
+      "category": "chat",
+      "tags": [
+        "gemini",
+        "ask",
+        "agent",
+        "task"
+      ],
+      "pricing": "Free tier",
+      "description_it": "Faster AI for everyday tasks and parallel agents\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-21T16:37:25.106599+00:00"
+    },
+    {
+      "id": "a39dbd9de6ff",
+      "name": "Pitch MCP",
+      "url": "https://www.producthunt.com/products/pitch",
+      "source": "Product Hunt AI (feed)",
+      "category": "presentazioni",
+      "tags": [
+        "deck",
+        "pitch",
+        "brand"
+      ],
+      "pricing": "Free tier",
+      "description_it": "Pull context from your tools and generate on-brand decks\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-21T16:37:25.106665+00:00"
     },
     {
       "id": "417df5c37f21",
