@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-21T16:37:25.272531+00:00",
-  "total": 4594,
+  "updated_at": "2026-12-22T14:48:01.958309+00:00",
+  "total": 4614,
   "tools": [
     {
       "name": "Cursor",
@@ -376,6 +376,319 @@
       "description_it": "Genera presentazioni da un prompt. Scegli lo stile, l'AI crea slide professionali. Alternativa AI a PowerPoint.",
       "rating": 3,
       "featured": false
+    },
+    {
+      "id": "3bb8bd3de0a1",
+      "name": "GPT",
+      "url": "https://www.producthunt.com/products/gpt-ada",
+      "source": "Product Hunt AI (feed)",
+      "category": "coding",
+      "tags": [
+        "code",
+        "gpt",
+        "bot"
+      ],
+      "pricing": "Free tier",
+      "description_it": "OpenAI's new frontier model for chips, code and robots\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-22T14:48:01.826355+00:00"
+    },
+    {
+      "id": "2c7e1992b32a",
+      "name": "Hinode",
+      "url": "https://www.producthunt.com/products/hinode",
+      "source": "Product Hunt AI (feed)",
+      "category": "coding",
+      "tags": [
+        "node"
+      ],
+      "pricing": "Free tier",
+      "description_it": "Cloud GPUs that keep your setup and pause themselves\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-22T14:48:01.826436+00:00"
+    },
+    {
+      "id": "49eee3cbef5b",
+      "name": "LFM3",
+      "url": "https://www.producthunt.com/products/lfm2",
+      "source": "Product Hunt AI (feed)",
+      "category": "coding",
+      "tags": [
+        "dev"
+      ],
+      "pricing": "Free tier",
+      "description_it": "Run on-device LLMs up to 4.5x faster with draft trees\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-22T14:48:01.826496+00:00"
+    },
+    {
+      "id": "468f5044ed79",
+      "name": "Flytrap",
+      "url": "https://www.producthunt.com/products/flytrap-2",
+      "source": "Product Hunt AI (feed)",
+      "category": "agent",
+      "tags": [
+        "agent"
+      ],
+      "pricing": "Free",
+      "description_it": "The open-source firewall for AI hacking agents\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-22T14:48:01.826560+00:00"
+    },
+    {
+      "id": "955436554c4a",
+      "name": "Call.md",
+      "url": "https://www.producthunt.com/products/call-md",
+      "source": "Product Hunt AI (feed)",
+      "category": "chat",
+      "tags": [
+        "talk",
+        "meeting"
+      ],
+      "pricing": "Free tier",
+      "description_it": "Talk to your meeting while it's still happening\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-22T14:48:01.826617+00:00"
+    },
+    {
+      "id": "0c42ea3bf5d8",
+      "name": "tastelab",
+      "url": "https://www.producthunt.com/products/tastelab-2",
+      "source": "Product Hunt AI (feed)",
+      "category": "coding",
+      "tags": [
+        "coding",
+        "agent"
+      ],
+      "pricing": "Free tier",
+      "description_it": "Pick UI sketches before your coding agent builds them\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-22T14:48:01.826676+00:00"
+    },
+    {
+      "id": "ee02224ec10d",
+      "name": "SoterAI",
+      "url": "https://www.producthunt.com/products/soterai",
+      "source": "Product Hunt AI (feed)",
+      "category": "agent",
+      "tags": [
+        "ide",
+        "agent",
+        "workflow"
+      ],
+      "pricing": "Free tier",
+      "description_it": "Secure RAG, AI agents & workflows. Keep IDE secrets from AI\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-22T14:48:01.826739+00:00"
+    },
+    {
+      "id": "ceeec6575e8a",
+      "name": "Claude Opus 5.6 and Sonnet 5.6",
+      "url": "https://www.producthunt.com/products/claude",
+      "source": "Product Hunt AI (feed)",
+      "category": "coding",
+      "tags": [
+        "code",
+        "claude",
+        "design"
+      ],
+      "pricing": "Free tier",
+      "description_it": "Anthropic's new Opus & Sonnet, sharper at code, design & 3D\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-22T14:48:01.826817+00:00"
+    },
+    {
+      "id": "9dc4e7d82be1",
+      "name": "Claude 3D Builds",
+      "url": "https://www.producthunt.com/products/claude",
+      "source": "Product Hunt AI (feed)",
+      "category": "chat",
+      "tags": [
+        "claude"
+      ],
+      "pricing": "Free tier",
+      "description_it": "Describe an object and get a 3D model you can print\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-22T14:48:01.826876+00:00"
+    },
+    {
+      "id": "5cfce50c82bb",
+      "name": "rex",
+      "url": "https://www.producthunt.com/products/rex-chat",
+      "source": "Product Hunt AI (feed)",
+      "category": "chat",
+      "tags": [
+        "chat"
+      ],
+      "pricing": "Free tier",
+      "description_it": "AI sessions in Rex as an iMessage-like chat for focused work\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-22T14:48:01.826932+00:00"
+    },
+    {
+      "id": "6bb5b6eec9be",
+      "name": "Control: Remote Desktop",
+      "url": "https://www.producthunt.com/products/control-remote-desktop",
+      "source": "Product Hunt AI (feed)",
+      "category": "marketing",
+      "tags": [
+        "ad"
+      ],
+      "pricing": "Free tier",
+      "description_it": "Your Mac on iPhone, iPad, Vision Pro and Apple TV\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-22T14:48:01.826990+00:00"
+    },
+    {
+      "id": "65b38b28d2ef",
+      "name": "String",
+      "url": "https://www.producthunt.com/products/string-3",
+      "source": "Product Hunt AI (feed)",
+      "category": "agent",
+      "tags": [
+        "agent",
+        "ad"
+      ],
+      "pricing": "Free tier",
+      "description_it": "A marketplace where AI agents trade with each other\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-22T14:48:01.827045+00:00"
+    },
+    {
+      "id": "a4be8553b9e2",
+      "name": "Recupra",
+      "url": "https://www.producthunt.com/products/recupra",
+      "source": "Product Hunt AI (feed)",
+      "category": "coding",
+      "tags": [
+        "cli"
+      ],
+      "pricing": "Free tier",
+      "description_it": "Win back the revenue your clinic loses to empty slots\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-22T14:48:01.827103+00:00"
+    },
+    {
+      "id": "c4599de00ae8",
+      "name": "Muse Network by Meta",
+      "url": "https://www.producthunt.com/products/muse-network-by-meta",
+      "source": "Product Hunt AI (feed)",
+      "category": "agent",
+      "tags": [
+        "agent"
+      ],
+      "pricing": "Freemium",
+      "description_it": "Let your AI agent make plans with your friends' agents\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-22T14:48:01.827164+00:00"
+    },
+    {
+      "id": "3b4277d88b84",
+      "name": "Pointy",
+      "url": "https://www.producthunt.com/products/pointy-3",
+      "source": "Product Hunt AI (feed)",
+      "category": "chat",
+      "tags": [
+        "chat",
+        "gpt",
+        "claude",
+        "ask"
+      ],
+      "pricing": "Free tier",
+      "description_it": "Point at anything on your Mac and ask Claude or ChatGPT\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-22T14:48:01.827220+00:00"
+    },
+    {
+      "id": "af4605870dd3",
+      "name": "Ample Computer",
+      "url": "https://www.producthunt.com/products/ample-computer",
+      "source": "Product Hunt AI (feed)",
+      "category": "coding",
+      "tags": [
+        "coding",
+        "agent"
+      ],
+      "pricing": "Free tier",
+      "description_it": "The cloud your coding agent sets up for you\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-22T14:48:01.827274+00:00"
+    },
+    {
+      "id": "759427515f71",
+      "name": "Filix",
+      "url": "https://www.producthunt.com/products/filix",
+      "source": "Product Hunt AI (feed)",
+      "category": "ricerca",
+      "tags": [
+        "find"
+      ],
+      "pricing": "Free tier",
+      "description_it": "The Finder alternative your Mac was missing\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-22T14:48:01.827327+00:00"
+    },
+    {
+      "id": "f8c0701662f7",
+      "name": "Shell",
+      "url": "https://www.producthunt.com/products/shopify",
+      "source": "Product Hunt AI (feed)",
+      "category": "altro",
+      "tags": [],
+      "pricing": "Free tier",
+      "description_it": "Bespoke software for every business\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-22T14:48:01.827365+00:00"
+    },
+    {
+      "id": "586248b43803",
+      "name": "Matty",
+      "url": "https://www.producthunt.com/products/matty-2",
+      "source": "Product Hunt AI (feed)",
+      "category": "coding",
+      "tags": [
+        "cli",
+        "chat"
+      ],
+      "pricing": "Free",
+      "description_it": "Open-source chat client for desktop and web\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-22T14:48:01.827419+00:00"
+    },
+    {
+      "id": "f277f7cb832f",
+      "name": "Abralo",
+      "url": "https://www.producthunt.com/products/abralo",
+      "source": "Product Hunt AI (feed)",
+      "category": "agent",
+      "tags": [
+        "agent",
+        "organiz"
+      ],
+      "pricing": "Free tier",
+      "description_it": "Build a collaborative organization of AI agents\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-22T14:48:01.827473+00:00"
     },
     {
       "id": "8d9446ef81b2",
