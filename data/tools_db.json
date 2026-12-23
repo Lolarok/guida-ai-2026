@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-22T14:48:01.958309+00:00",
-  "total": 4614,
+  "updated_at": "2026-12-23T14:39:33.100084+00:00",
+  "total": 4632,
   "tools": [
     {
       "name": "Cursor",
@@ -378,6 +378,316 @@
       "featured": false
     },
     {
+      "id": "fb2b677053c4",
+      "name": "MusicXML Singer",
+      "url": "https://www.producthunt.com/products/musicxml-singer",
+      "source": "Product Hunt AI (feed)",
+      "category": "immagini",
+      "tags": [
+        "art",
+        "music",
+        "agent"
+      ],
+      "pricing": "Free tier",
+      "description_it": "Hear every choir part sung, by you or by your AI agent\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-23T14:39:32.845948+00:00"
+    },
+    {
+      "id": "9dc4e7d82be1",
+      "name": "Claude 3D Builds",
+      "url": "https://www.producthunt.com/products/claude",
+      "source": "Product Hunt AI (feed)",
+      "category": "chat",
+      "tags": [
+        "claude"
+      ],
+      "pricing": "Free tier",
+      "description_it": "Describe an object and get a 3D model you can print\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-23T14:39:32.846042+00:00"
+    },
+    {
+      "id": "972c589b01cb",
+      "name": "Browser use Permission Layer for agents",
+      "url": "https://www.producthunt.com/products/browser-use-permission-layer-for-agents",
+      "source": "Product Hunt AI (feed)",
+      "category": "agent",
+      "tags": [
+        "agent"
+      ],
+      "pricing": "Free tier",
+      "description_it": "De-risk browser use for your agents\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-23T14:39:32.846115+00:00"
+    },
+    {
+      "id": "bc422b0814a4",
+      "name": "Things MCP",
+      "url": "https://www.producthunt.com/products/things",
+      "source": "Product Hunt AI (feed)",
+      "category": "chat",
+      "tags": [
+        "assistant",
+        "organiz"
+      ],
+      "pricing": "Free tier",
+      "description_it": "Let your AI assistant organize your to-dos in Things\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-23T14:39:32.846192+00:00"
+    },
+    {
+      "id": "1b788e29df48",
+      "name": "TraceX",
+      "url": "https://www.producthunt.com/products/tracex",
+      "source": "Product Hunt AI (feed)",
+      "category": "altro",
+      "tags": [],
+      "pricing": "Free tier",
+      "description_it": "Record a bug, get the root cause and the fix\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-23T14:39:32.846243+00:00"
+    },
+    {
+      "id": "71692a01b91b",
+      "name": "Speechless",
+      "url": "https://www.producthunt.com/products/speechless-2",
+      "source": "Product Hunt AI (feed)",
+      "category": "audio",
+      "tags": [
+        "speech"
+      ],
+      "pricing": "Free tier",
+      "description_it": "Silent Dictation for Mac\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-23T14:39:32.846307+00:00"
+    },
+    {
+      "id": "eed7029cbbdd",
+      "name": "Ideogram 4.6 Layerize",
+      "url": "https://www.producthunt.com/products/ideogram",
+      "source": "Product Hunt AI (feed)",
+      "category": "coding",
+      "tags": [
+        "ide",
+        "image"
+      ],
+      "pricing": "Free tier",
+      "description_it": "Turn any flat image into editable layers, text included\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-23T14:39:32.846385+00:00"
+    },
+    {
+      "id": "d8fe0d2644c8",
+      "name": "Playyy",
+      "url": "https://www.producthunt.com/products/playyy",
+      "source": "Product Hunt AI (feed)",
+      "category": "immagini",
+      "tags": [
+        "design",
+        "deck"
+      ],
+      "pricing": "Free tier",
+      "description_it": "Create editable designs, decks & sites on one AI canvas\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-23T14:39:32.846457+00:00"
+    },
+    {
+      "id": "753fbb35ddd4",
+      "name": "Devin for iPhone and iPad",
+      "url": "https://www.producthunt.com/products/devin-by-cognition",
+      "source": "Product Hunt AI (feed)",
+      "category": "coding",
+      "tags": [
+        "coding",
+        "dev",
+        "art",
+        "agent",
+        "ad"
+      ],
+      "pricing": "Free tier",
+      "description_it": "Start, steer and merge coding agent work from your phone\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-23T14:39:32.846529+00:00"
+    },
+    {
+      "id": "0a18aeeaca9d",
+      "name": "Snugward",
+      "url": "https://www.producthunt.com/products/snugward",
+      "source": "Product Hunt AI (feed)",
+      "category": "coding",
+      "tags": [
+        "api",
+        "find"
+      ],
+      "pricing": "Free tier",
+      "description_it": "Find leaked API keys on your Mac and clear out the junk\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-23T14:39:32.846597+00:00"
+    },
+    {
+      "id": "5f38b6a9e242",
+      "name": "GentleMail",
+      "url": "https://www.producthunt.com/products/gentlemail",
+      "source": "Product Hunt AI (feed)",
+      "category": "produttività",
+      "tags": [
+        "email"
+      ],
+      "pricing": "Free",
+      "description_it": "Open-source email platform on your Cloudflare account\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-23T14:39:32.846667+00:00"
+    },
+    {
+      "id": "fcc6573edfd0",
+      "name": "Perplexity Search API",
+      "url": "https://www.producthunt.com/products/perplexity-ai",
+      "source": "Product Hunt AI (feed)",
+      "category": "ricerca",
+      "tags": [
+        "api",
+        "search",
+        "perplexity",
+        "document",
+        "agent"
+      ],
+      "pricing": "Free tier",
+      "description_it": "Fast web search for AI agents, rebuilt on 100B+ documents\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-23T14:39:32.846749+00:00"
+    },
+    {
+      "id": "2dd2c73bd868",
+      "name": "SpareScope",
+      "url": "https://www.producthunt.com/products/sparescope",
+      "source": "Product Hunt AI (feed)",
+      "category": "altro",
+      "tags": [],
+      "pricing": "Free tier",
+      "description_it": "Turn a spare phone into a PCB microscope in your browser\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-23T14:39:32.846804+00:00"
+    },
+    {
+      "id": "ff40bc876efb",
+      "name": "Mistral 5",
+      "url": "https://www.producthunt.com/products/mistral-7b",
+      "source": "Product Hunt AI (feed)",
+      "category": "coding",
+      "tags": [
+        "coding",
+        "mistral",
+        "agent",
+        "ad"
+      ],
+      "pricing": "Free tier",
+      "description_it": "Open-weight frontier models for agentic and coding workloads\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-23T14:39:32.846879+00:00"
+    },
+    {
+      "id": "e91f6560686d",
+      "name": "Tabfall",
+      "url": "https://www.producthunt.com/products/tabfall",
+      "source": "Product Hunt AI (feed)",
+      "category": "altro",
+      "tags": [],
+      "pricing": "Free tier",
+      "description_it": "Falling guitar tab that listens to your real guitar\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-23T14:39:32.846928+00:00"
+    },
+    {
+      "id": "1b03ba744b37",
+      "name": "Pubbles",
+      "url": "https://www.producthunt.com/products/pubbles",
+      "source": "Product Hunt AI (feed)",
+      "category": "video",
+      "tags": [
+        "screen"
+      ],
+      "pricing": "Free tier",
+      "description_it": "Annotate your screen super fast, right from your cursor\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-23T14:39:32.846994+00:00"
+    },
+    {
+      "id": "fba2e65d91ce",
+      "name": "Statefold",
+      "url": "https://www.producthunt.com/products/statefold-2",
+      "source": "Product Hunt AI (feed)",
+      "category": "coding",
+      "tags": [
+        "code",
+        "claude"
+      ],
+      "pricing": "Freemium",
+      "description_it": "Run Claude Code, Codex and more in the cloud, on your plan\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-23T14:39:32.847061+00:00"
+    },
+    {
+      "id": "482bdd79dad4",
+      "name": "Starship Tracker",
+      "url": "https://www.producthunt.com/products/starship-tracker",
+      "source": "Product Hunt AI (feed)",
+      "category": "altro",
+      "tags": [],
+      "pricing": "Free tier",
+      "description_it": "See where SpaceX's Starship is and replay every flight\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-23T14:39:32.847115+00:00"
+    },
+    {
+      "id": "007057bc2ce9",
+      "name": "YoLearn Live Tutor",
+      "url": "https://www.producthunt.com/products/yolearn-voice-tutor",
+      "source": "Product Hunt AI (feed)",
+      "category": "chat",
+      "tags": [
+        "talk"
+      ],
+      "pricing": "Free tier",
+      "description_it": "Live AI tutors who talk, sketch & teach from your textbooks\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-23T14:39:32.847185+00:00"
+    },
+    {
+      "id": "7e5e1138e86d",
+      "name": "Tesla Dive",
+      "url": "https://www.producthunt.com/products/tesla-dive",
+      "source": "Product Hunt AI (feed)",
+      "category": "audio",
+      "tags": [
+        "voice"
+      ],
+      "pricing": "Free tier",
+      "description_it": "Control your Mac from your Tesla, by touch or voice\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-23T14:39:32.847250+00:00"
+    },
+    {
       "id": "3bb8bd3de0a1",
       "name": "GPT",
       "url": "https://www.producthunt.com/products/gpt-ada",
@@ -504,21 +814,6 @@
       "rating": 2,
       "featured": false,
       "discovered_at": "2026-12-22T14:48:01.826817+00:00"
-    },
-    {
-      "id": "9dc4e7d82be1",
-      "name": "Claude 3D Builds",
-      "url": "https://www.producthunt.com/products/claude",
-      "source": "Product Hunt AI (feed)",
-      "category": "chat",
-      "tags": [
-        "claude"
-      ],
-      "pricing": "Free tier",
-      "description_it": "Describe an object and get a 3D model you can print\n          \n          \n            Discussion\n            |\n            Link",
-      "rating": 2,
-      "featured": false,
-      "discovered_at": "2026-12-22T14:48:01.826876+00:00"
     },
     {
       "id": "5cfce50c82bb",
@@ -14136,19 +14431,6 @@
       "rating": 2,
       "featured": false,
       "discovered_at": "2026-11-06T14:47:44.954583+00:00"
-    },
-    {
-      "id": "1b788e29df48",
-      "name": "TraceX",
-      "url": "https://www.producthunt.com/products/tracex",
-      "source": "Product Hunt AI (feed)",
-      "category": "altro",
-      "tags": [],
-      "pricing": "Free tier",
-      "description_it": "The AI engineer for your production issues\n          \n          \n            Discussion\n            |\n            Link",
-      "rating": 2,
-      "featured": false,
-      "discovered_at": "2026-11-06T14:47:44.954624+00:00"
     },
     {
       "id": "c39d510c832d",
