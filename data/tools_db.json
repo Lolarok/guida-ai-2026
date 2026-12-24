@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-23T14:39:33.100084+00:00",
-  "total": 4632,
+  "updated_at": "2026-12-24T14:39:03.263670+00:00",
+  "total": 4648,
   "tools": [
     {
       "name": "Cursor",
@@ -378,6 +378,324 @@
       "featured": false
     },
     {
+      "id": "62a00e533a5e",
+      "name": "PlainReq",
+      "url": "https://www.producthunt.com/products/plainreq",
+      "source": "Product Hunt AI (feed)",
+      "category": "coding",
+      "tags": [
+        "code",
+        "git",
+        "api",
+        "cli"
+      ],
+      "pricing": "Free tier",
+      "description_it": "Local Git-native .http API client for VS Code & Cursor\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-24T14:39:03.053961+00:00"
+    },
+    {
+      "id": "576b413f8cf1",
+      "name": "21st",
+      "url": "https://www.producthunt.com/products/21st-dev-the-npm-for-design-engineers",
+      "source": "Product Hunt AI (feed)",
+      "category": "coding",
+      "tags": [
+        "coding",
+        "design",
+        "agent"
+      ],
+      "pricing": "Free tier",
+      "description_it": "Teach your coding agent your design taste\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-24T14:39:03.054032+00:00"
+    },
+    {
+      "id": "b4b177461322",
+      "name": "Skylight",
+      "url": "https://www.producthunt.com/products/skylight-5",
+      "source": "Product Hunt AI (feed)",
+      "category": "altro",
+      "tags": [],
+      "pricing": "Free",
+      "description_it": "The best open source dynamic island for Windows, Mac & Linux\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-24T14:39:03.054073+00:00"
+    },
+    {
+      "id": "efde20f69517",
+      "name": "Railway Express",
+      "url": "https://www.producthunt.com/products/railway-2",
+      "source": "Product Hunt AI (feed)",
+      "category": "coding",
+      "tags": [
+        "coding",
+        "agent",
+        "copy"
+      ],
+      "pricing": "Free tier",
+      "description_it": "Give every coding agent its own copy of your cloud stack\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-24T14:39:03.054128+00:00"
+    },
+    {
+      "id": "6ab37d041964",
+      "name": "Stream My Drone",
+      "url": "https://www.producthunt.com/products/dji-live-bridge",
+      "source": "Product Hunt AI (feed)",
+      "category": "video",
+      "tags": [
+        "stream"
+      ],
+      "pricing": "Free tier",
+      "description_it": "Live stream your DJI drone from your phone, no computer\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-24T14:39:03.054179+00:00"
+    },
+    {
+      "id": "117510c8e85c",
+      "name": "git.gp",
+      "url": "https://www.producthunt.com/products/git-gp",
+      "source": "Product Hunt AI (feed)",
+      "category": "coding",
+      "tags": [
+        "git",
+        "github"
+      ],
+      "pricing": "Free tier",
+      "description_it": "Turn your GitHub commits into a racing game\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-24T14:39:03.054226+00:00"
+    },
+    {
+      "id": "240ccd7c7502",
+      "name": "ChatGPT Dot for Meetings",
+      "url": "https://www.producthunt.com/products/openai",
+      "source": "Product Hunt AI (feed)",
+      "category": "chat",
+      "tags": [
+        "chat",
+        "assistant",
+        "gpt",
+        "meeting"
+      ],
+      "pricing": "Free tier",
+      "description_it": "An AI meeting assistant that acts on your next steps\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-24T14:39:03.054288+00:00"
+    },
+    {
+      "id": "83b5b5607282",
+      "name": "OpenSurgery",
+      "url": "https://www.producthunt.com/products/opensurgery",
+      "source": "Product Hunt AI (feed)",
+      "category": "marketing",
+      "tags": [
+        "ad"
+      ],
+      "pricing": "Free tier",
+      "description_it": "Take over a simulated gallbladder operation in your browser\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-24T14:39:03.054343+00:00"
+    },
+    {
+      "id": "5817e84fc5e4",
+      "name": "Fastdive",
+      "url": "https://www.producthunt.com/products/fastdive",
+      "source": "Product Hunt AI (feed)",
+      "category": "chat",
+      "tags": [
+        "talk",
+        "screen"
+      ],
+      "pricing": "Free tier",
+      "description_it": "Talk to your Mac: it sees your screen and does the work\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-24T14:39:03.054393+00:00"
+    },
+    {
+      "id": "6cbad1292eef",
+      "name": "n8n Werk",
+      "url": "https://www.producthunt.com/products/n8n-io",
+      "source": "Product Hunt AI (feed)",
+      "category": "agent",
+      "tags": [
+        "coding",
+        "agent",
+        "bot"
+      ],
+      "pricing": "Free",
+      "description_it": "Run coding agents and bots in one open-source workspace\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-24T14:39:03.054443+00:00"
+    },
+    {
+      "id": "d1da2f610f47",
+      "name": "Clips Collect",
+      "url": "https://www.producthunt.com/products/clips-collect",
+      "source": "Product Hunt AI (feed)",
+      "category": "coding",
+      "tags": [
+        "ide",
+        "cli",
+        "video",
+        "clip"
+      ],
+      "pricing": "Free tier",
+      "description_it": "Chord diagrams that sync to your guitar videos\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-24T14:39:03.054503+00:00"
+    },
+    {
+      "id": "4e8e5994452d",
+      "name": "Flights by The Weather Channel",
+      "url": "https://www.producthunt.com/products/flights-by-the-weather-channel",
+      "source": "Product Hunt AI (feed)",
+      "category": "altro",
+      "tags": [],
+      "pricing": "Free tier",
+      "description_it": "Know why your flight is late, not only that it is\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-24T14:39:03.054542+00:00"
+    },
+    {
+      "id": "fb461284e687",
+      "name": "Prismfold",
+      "url": "https://www.producthunt.com/products/prismfold",
+      "source": "Product Hunt AI (feed)",
+      "category": "altro",
+      "tags": [],
+      "pricing": "Free tier",
+      "description_it": "A kaleidoscope camera you play by folding your iPhone\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-24T14:39:03.054577+00:00"
+    },
+    {
+      "id": "c32c02876e43",
+      "name": "Roblox Build",
+      "url": "https://www.producthunt.com/products/roblox",
+      "source": "Product Hunt AI (feed)",
+      "category": "altro",
+      "tags": [],
+      "pricing": "Free tier",
+      "description_it": "Describe a game and Roblox builds it, right on your phone\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-24T14:39:03.054612+00:00"
+    },
+    {
+      "id": "1b788e29df48",
+      "name": "TraceX",
+      "url": "https://www.producthunt.com/products/tracex",
+      "source": "Product Hunt AI (feed)",
+      "category": "altro",
+      "tags": [],
+      "pricing": "Free tier",
+      "description_it": "Record a bug, get the root cause and the fix\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-24T14:39:03.054644+00:00"
+    },
+    {
+      "id": "75d7ce2c0a16",
+      "name": "Cherrypick",
+      "url": "https://www.producthunt.com/products/cherrypick-2",
+      "source": "Product Hunt AI (feed)",
+      "category": "immagini",
+      "tags": [
+        "design",
+        "visual",
+        "ad"
+      ],
+      "pricing": "Free tier",
+      "description_it": "Turn visual references into AI-ready design instructions\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-24T14:39:03.054695+00:00"
+    },
+    {
+      "id": "ff40bc876efb",
+      "name": "Mistral 5",
+      "url": "https://www.producthunt.com/products/mistral-7b",
+      "source": "Product Hunt AI (feed)",
+      "category": "coding",
+      "tags": [
+        "coding",
+        "mistral",
+        "agent",
+        "ad"
+      ],
+      "pricing": "Free tier",
+      "description_it": "Open-weight frontier models for agentic and coding workloads\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-24T14:39:03.054744+00:00"
+    },
+    {
+      "id": "753fbb35ddd4",
+      "name": "Devin for iPhone and iPad",
+      "url": "https://www.producthunt.com/products/devin-by-cognition",
+      "source": "Product Hunt AI (feed)",
+      "category": "coding",
+      "tags": [
+        "coding",
+        "dev",
+        "art",
+        "agent",
+        "ad"
+      ],
+      "pricing": "Free tier",
+      "description_it": "Start, steer and merge coding agent work from your phone\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-24T14:39:03.054796+00:00"
+    },
+    {
+      "id": "9c872684567b",
+      "name": "Muse Glimmer 1.5",
+      "url": "https://www.producthunt.com/products/muse-by-meta",
+      "source": "Product Hunt AI (feed)",
+      "category": "coding",
+      "tags": [
+        "coding",
+        "agent"
+      ],
+      "pricing": "Free tier",
+      "description_it": "Open-weight 30B AI for local coding and agents\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-24T14:39:03.054844+00:00"
+    },
+    {
+      "id": "eed7029cbbdd",
+      "name": "Ideogram 4.6 Layerize",
+      "url": "https://www.producthunt.com/products/ideogram",
+      "source": "Product Hunt AI (feed)",
+      "category": "coding",
+      "tags": [
+        "ide",
+        "image"
+      ],
+      "pricing": "Free tier",
+      "description_it": "Turn any flat image into editable layers, text included\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-24T14:39:03.054894+00:00"
+    },
+    {
       "id": "fb2b677053c4",
       "name": "MusicXML Singer",
       "url": "https://www.producthunt.com/products/musicxml-singer",
@@ -441,19 +759,6 @@
       "discovered_at": "2026-12-23T14:39:32.846192+00:00"
     },
     {
-      "id": "1b788e29df48",
-      "name": "TraceX",
-      "url": "https://www.producthunt.com/products/tracex",
-      "source": "Product Hunt AI (feed)",
-      "category": "altro",
-      "tags": [],
-      "pricing": "Free tier",
-      "description_it": "Record a bug, get the root cause and the fix\n          \n          \n            Discussion\n            |\n            Link",
-      "rating": 2,
-      "featured": false,
-      "discovered_at": "2026-12-23T14:39:32.846243+00:00"
-    },
-    {
       "id": "71692a01b91b",
       "name": "Speechless",
       "url": "https://www.producthunt.com/products/speechless-2",
@@ -467,22 +772,6 @@
       "rating": 2,
       "featured": false,
       "discovered_at": "2026-12-23T14:39:32.846307+00:00"
-    },
-    {
-      "id": "eed7029cbbdd",
-      "name": "Ideogram 4.6 Layerize",
-      "url": "https://www.producthunt.com/products/ideogram",
-      "source": "Product Hunt AI (feed)",
-      "category": "coding",
-      "tags": [
-        "ide",
-        "image"
-      ],
-      "pricing": "Free tier",
-      "description_it": "Turn any flat image into editable layers, text included\n          \n          \n            Discussion\n            |\n            Link",
-      "rating": 2,
-      "featured": false,
-      "discovered_at": "2026-12-23T14:39:32.846385+00:00"
     },
     {
       "id": "d8fe0d2644c8",
@@ -499,25 +788,6 @@
       "rating": 2,
       "featured": false,
       "discovered_at": "2026-12-23T14:39:32.846457+00:00"
-    },
-    {
-      "id": "753fbb35ddd4",
-      "name": "Devin for iPhone and iPad",
-      "url": "https://www.producthunt.com/products/devin-by-cognition",
-      "source": "Product Hunt AI (feed)",
-      "category": "coding",
-      "tags": [
-        "coding",
-        "dev",
-        "art",
-        "agent",
-        "ad"
-      ],
-      "pricing": "Free tier",
-      "description_it": "Start, steer and merge coding agent work from your phone\n          \n          \n            Discussion\n            |\n            Link",
-      "rating": 2,
-      "featured": false,
-      "discovered_at": "2026-12-23T14:39:32.846529+00:00"
     },
     {
       "id": "0a18aeeaca9d",
@@ -581,24 +851,6 @@
       "rating": 2,
       "featured": false,
       "discovered_at": "2026-12-23T14:39:32.846804+00:00"
-    },
-    {
-      "id": "ff40bc876efb",
-      "name": "Mistral 5",
-      "url": "https://www.producthunt.com/products/mistral-7b",
-      "source": "Product Hunt AI (feed)",
-      "category": "coding",
-      "tags": [
-        "coding",
-        "mistral",
-        "agent",
-        "ad"
-      ],
-      "pricing": "Free tier",
-      "description_it": "Open-weight frontier models for agentic and coding workloads\n          \n          \n            Discussion\n            |\n            Link",
-      "rating": 2,
-      "featured": false,
-      "discovered_at": "2026-12-23T14:39:32.846879+00:00"
     },
     {
       "id": "e91f6560686d",
