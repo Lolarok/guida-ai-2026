@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-24T14:39:03.263670+00:00",
-  "total": 4648,
+  "updated_at": "2026-12-25T14:31:05.500033+00:00",
+  "total": 4663,
   "tools": [
     {
       "name": "Cursor",
@@ -378,22 +378,287 @@
       "featured": false
     },
     {
-      "id": "62a00e533a5e",
-      "name": "PlainReq",
-      "url": "https://www.producthunt.com/products/plainreq",
+      "id": "19385e28f205",
+      "name": "Vercel Drives",
+      "url": "https://www.producthunt.com/products/vercel",
+      "source": "Product Hunt AI (feed)",
+      "category": "agent",
+      "tags": [
+        "agent"
+      ],
+      "pricing": "Free tier",
+      "description_it": "Persistent file storage for AI agents without a sandbox\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-25T14:31:05.313862+00:00"
+    },
+    {
+      "id": "1c3bf3c2861b",
+      "name": "s in ElevenCreative",
+      "url": "https://www.producthunt.com/products/elevencreative-by-elevenlabs",
+      "source": "Product Hunt AI (feed)",
+      "category": "coding",
+      "tags": [
+        "cli"
+      ],
+      "pricing": "Free tier",
+      "description_it": "Turn the creative work you repeat into a one-click tool\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-25T14:31:05.313966+00:00"
+    },
+    {
+      "id": "e14f1ca99e7e",
+      "name": "Airgen",
+      "url": "https://www.producthunt.com/products/airgen",
+      "source": "Product Hunt AI (feed)",
+      "category": "agent",
+      "tags": [
+        "agent"
+      ],
+      "pricing": "Free tier",
+      "description_it": "Self-improving AI agent teams in your own cloud\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-25T14:31:05.314043+00:00"
+    },
+    {
+      "id": "7e6ca936bc64",
+      "name": "Hey Mint",
+      "url": "https://www.producthunt.com/products/hey-mint",
+      "source": "Product Hunt AI (feed)",
+      "category": "chat",
+      "tags": [
+        "assistant",
+        "voice"
+      ],
+      "pricing": "Free",
+      "description_it": "Open-source voice assistant that lives in your Mac's notch\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-25T14:31:05.314129+00:00"
+    },
+    {
+      "id": "a9e6f88ed2e8",
+      "name": "Key Weave",
+      "url": "https://www.producthunt.com/products/key-weave",
+      "source": "Product Hunt AI (feed)",
+      "category": "altro",
+      "tags": [],
+      "pricing": "Free tier",
+      "description_it": "Offline two-hand piano accompaniment plugin (VST3/AU)\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-25T14:31:05.314188+00:00"
+    },
+    {
+      "id": "3a20839f0718",
+      "name": "Diffkind",
+      "url": "https://www.producthunt.com/products/diffkind",
+      "source": "Product Hunt AI (feed)",
+      "category": "coding",
+      "tags": [
+        "api"
+      ],
+      "pricing": "Free tier",
+      "description_it": "Catch broken API calls and get draft PRs when APIs change\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-25T14:31:05.314262+00:00"
+    },
+    {
+      "id": "f48d3b6f5c00",
+      "name": "Bun 1.5",
+      "url": "https://www.producthunt.com/products/bun-4",
+      "source": "Product Hunt AI (feed)",
+      "category": "coding",
+      "tags": [
+        "javascript",
+        "typescript"
+      ],
+      "pricing": "Free tier",
+      "description_it": "Compile TypeScript and JavaScript to native executables\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-25T14:31:05.314343+00:00"
+    },
+    {
+      "id": "060059da1772",
+      "name": "Pushary",
+      "url": "https://www.producthunt.com/products/pushary",
+      "source": "Product Hunt AI (feed)",
+      "category": "agent",
+      "tags": [
+        "agent"
+      ],
+      "pricing": "Free tier",
+      "description_it": "Bring users back when your AI agent needs their OK\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-25T14:31:05.314431+00:00"
+    },
+    {
+      "id": "1f38560a2ebe",
+      "name": "Fixa 2.0",
+      "url": "https://www.producthunt.com/products/fixa-dev",
+      "source": "Product Hunt AI (feed)",
+      "category": "altro",
+      "tags": [],
+      "pricing": "Free tier",
+      "description_it": "Assign it work like a teammate, get back a pull request\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-25T14:31:05.314486+00:00"
+    },
+    {
+      "id": "98a4be9fe00d",
+      "name": "Sound Generation in ChatGPT and Codex",
+      "url": "https://www.producthunt.com/products/chatgpt",
       "source": "Product Hunt AI (feed)",
       "category": "coding",
       "tags": [
         "code",
-        "git",
-        "api",
-        "cli"
+        "ide",
+        "chat",
+        "gpt",
+        "sound"
       ],
       "pricing": "Free tier",
-      "description_it": "Local Git-native .http API client for VS Code & Cursor\n          \n          \n            Discussion\n            |\n            Link",
+      "description_it": "Generate realistic sound for games, videos and animations\n          \n          \n            Discussion\n            |\n            Link",
       "rating": 2,
       "featured": false,
-      "discovered_at": "2026-12-24T14:39:03.053961+00:00"
+      "discovered_at": "2026-12-25T14:31:05.314557+00:00"
+    },
+    {
+      "id": "e86267b4c8c9",
+      "name": "Creature Lab",
+      "url": "https://www.producthunt.com/products/creature-lab",
+      "source": "Product Hunt AI (feed)",
+      "category": "agent",
+      "tags": [
+        "bot"
+      ],
+      "pricing": "Free tier",
+      "description_it": "Turn a robot's fall into a regression test\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-25T14:31:05.314626+00:00"
+    },
+    {
+      "id": "1c4a03c04db6",
+      "name": "LangChain raven",
+      "url": "https://www.producthunt.com/products/langchain",
+      "source": "Product Hunt AI (feed)",
+      "category": "coding",
+      "tags": [
+        "ide",
+        "answer",
+        "agent"
+      ],
+      "pricing": "Free tier",
+      "description_it": "Evaluate agent trajectories with answers tied to evidence\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-25T14:31:05.314702+00:00"
+    },
+    {
+      "id": "32356511126d",
+      "name": "Comilla",
+      "url": "https://www.producthunt.com/products/comilla",
+      "source": "Product Hunt AI (feed)",
+      "category": "audio",
+      "tags": [
+        "microphone"
+      ],
+      "pricing": "Free tier",
+      "description_it": "Type on your Mac by moving your lips, no microphone\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-25T14:31:05.314771+00:00"
+    },
+    {
+      "id": "70c3854da646",
+      "name": "Hunted Space 3",
+      "url": "https://www.producthunt.com/products/hunted-space",
+      "source": "Product Hunt AI (feed)",
+      "category": "ricerca",
+      "tags": [
+        "insight"
+      ],
+      "pricing": "Free tier",
+      "description_it": "Your Product Hunt HQ: early stats, insights and dashboards\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-25T14:31:05.314847+00:00"
+    },
+    {
+      "id": "747a1d8856d2",
+      "name": "Neutrino",
+      "url": "https://www.producthunt.com/products/neutrino-2",
+      "source": "Product Hunt AI (feed)",
+      "category": "altro",
+      "tags": [],
+      "pricing": "Free tier",
+      "description_it": "Frontier 26B reasoning in 4.8GB\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-25T14:31:05.314895+00:00"
+    },
+    {
+      "id": "6cbad1292eef",
+      "name": "n8n Werk",
+      "url": "https://www.producthunt.com/products/n8n-io",
+      "source": "Product Hunt AI (feed)",
+      "category": "agent",
+      "tags": [
+        "coding",
+        "agent",
+        "bot"
+      ],
+      "pricing": "Free",
+      "description_it": "Run coding agents and bots in one open-source workspace\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-25T14:31:05.314966+00:00"
+    },
+    {
+      "id": "b4b177461322",
+      "name": "Skylight",
+      "url": "https://www.producthunt.com/products/skylight-5",
+      "source": "Product Hunt AI (feed)",
+      "category": "altro",
+      "tags": [],
+      "pricing": "Free",
+      "description_it": "The best open source dynamic island for Windows, Mac & Linux\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-25T14:31:05.315019+00:00"
+    },
+    {
+      "id": "fb461284e687",
+      "name": "Prismfold",
+      "url": "https://www.producthunt.com/products/prismfold",
+      "source": "Product Hunt AI (feed)",
+      "category": "altro",
+      "tags": [],
+      "pricing": "Free tier",
+      "description_it": "A kaleidoscope camera you play by folding your iPhone\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-25T14:31:05.315074+00:00"
+    },
+    {
+      "id": "9661c33706ff",
+      "name": "Flights by The Weather Channel",
+      "url": "https://www.producthunt.com/products/the-weather-channel",
+      "source": "Product Hunt AI (feed)",
+      "category": "altro",
+      "tags": [],
+      "pricing": "Free tier",
+      "description_it": "Know why your flight is late, not only that it is\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-25T14:31:05.315128+00:00"
     },
     {
       "id": "576b413f8cf1",
@@ -410,20 +675,25 @@
       "description_it": "Teach your coding agent your design taste\n          \n          \n            Discussion\n            |\n            Link",
       "rating": 2,
       "featured": false,
-      "discovered_at": "2026-12-24T14:39:03.054032+00:00"
+      "discovered_at": "2026-12-25T14:31:05.315197+00:00"
     },
     {
-      "id": "b4b177461322",
-      "name": "Skylight",
-      "url": "https://www.producthunt.com/products/skylight-5",
+      "id": "62a00e533a5e",
+      "name": "PlainReq",
+      "url": "https://www.producthunt.com/products/plainreq",
       "source": "Product Hunt AI (feed)",
-      "category": "altro",
-      "tags": [],
-      "pricing": "Free",
-      "description_it": "The best open source dynamic island for Windows, Mac & Linux\n          \n          \n            Discussion\n            |\n            Link",
+      "category": "coding",
+      "tags": [
+        "code",
+        "git",
+        "api",
+        "cli"
+      ],
+      "pricing": "Free tier",
+      "description_it": "Local Git-native .http API client for VS Code & Cursor\n          \n          \n            Discussion\n            |\n            Link",
       "rating": 2,
       "featured": false,
-      "discovered_at": "2026-12-24T14:39:03.054073+00:00"
+      "discovered_at": "2026-12-24T14:39:03.053961+00:00"
     },
     {
       "id": "efde20f69517",
@@ -523,23 +793,6 @@
       "discovered_at": "2026-12-24T14:39:03.054393+00:00"
     },
     {
-      "id": "6cbad1292eef",
-      "name": "n8n Werk",
-      "url": "https://www.producthunt.com/products/n8n-io",
-      "source": "Product Hunt AI (feed)",
-      "category": "agent",
-      "tags": [
-        "coding",
-        "agent",
-        "bot"
-      ],
-      "pricing": "Free",
-      "description_it": "Run coding agents and bots in one open-source workspace\n          \n          \n            Discussion\n            |\n            Link",
-      "rating": 2,
-      "featured": false,
-      "discovered_at": "2026-12-24T14:39:03.054443+00:00"
-    },
-    {
       "id": "d1da2f610f47",
       "name": "Clips Collect",
       "url": "https://www.producthunt.com/products/clips-collect",
@@ -569,19 +822,6 @@
       "rating": 2,
       "featured": false,
       "discovered_at": "2026-12-24T14:39:03.054542+00:00"
-    },
-    {
-      "id": "fb461284e687",
-      "name": "Prismfold",
-      "url": "https://www.producthunt.com/products/prismfold",
-      "source": "Product Hunt AI (feed)",
-      "category": "altro",
-      "tags": [],
-      "pricing": "Free tier",
-      "description_it": "A kaleidoscope camera you play by folding your iPhone\n          \n          \n            Discussion\n            |\n            Link",
-      "rating": 2,
-      "featured": false,
-      "discovered_at": "2026-12-24T14:39:03.054577+00:00"
     },
     {
       "id": "c32c02876e43",
@@ -28357,21 +28597,6 @@
       "rating": 2,
       "featured": false,
       "discovered_at": "2026-09-19T11:47:47.068623+00:00"
-    },
-    {
-      "id": "060059da1772",
-      "name": "Pushary",
-      "url": "https://www.producthunt.com/products/pushary",
-      "source": "Product Hunt AI (feed)",
-      "category": "agent",
-      "tags": [
-        "agent"
-      ],
-      "pricing": "Free tier",
-      "description_it": "Every agent accessible via your Mac’s notch\n          \n          \n            Discussion\n            |\n            Link",
-      "rating": 2,
-      "featured": false,
-      "discovered_at": "2026-09-19T11:47:47.068864+00:00"
     },
     {
       "id": "ba7df730c64d",
