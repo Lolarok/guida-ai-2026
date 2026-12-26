@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-25T14:31:05.500033+00:00",
-  "total": 4663,
+  "updated_at": "2026-12-26T13:58:56.849746+00:00",
+  "total": 4673,
   "tools": [
     {
       "name": "Cursor",
@@ -378,19 +378,183 @@
       "featured": false
     },
     {
-      "id": "19385e28f205",
-      "name": "Vercel Drives",
+      "id": "5170076536ba",
+      "name": "Second Brain for AI 4.2",
+      "url": "https://www.producthunt.com/products/second-brain-cloudflare",
+      "source": "Product Hunt AI (feed)",
+      "category": "chat",
+      "tags": [
+        "chat",
+        "gpt",
+        "claude"
+      ],
+      "pricing": "Free",
+      "description_it": "One open-source memory for Claude, ChatGPT and Cursor\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-26T13:58:56.610628+00:00"
+    },
+    {
+      "id": "57e2452dd57f",
+      "name": "Google Stitch Skills",
+      "url": "https://www.producthunt.com/products/stitch-by-google",
+      "source": "Product Hunt AI (feed)",
+      "category": "coding",
+      "tags": [
+        "coding",
+        "agent"
+      ],
+      "pricing": "Free tier",
+      "description_it": "Give AI coding agents the power of Google Stitch\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-26T13:58:56.610707+00:00"
+    },
+    {
+      "id": "31d23650ff05",
+      "name": "GPT",
+      "url": "https://www.producthunt.com/products/openai",
+      "source": "Product Hunt AI (feed)",
+      "category": "chat",
+      "tags": [
+        "gpt"
+      ],
+      "pricing": "Free tier",
+      "description_it": "OpenAI's security model for exploits, patches and binaries\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-26T13:58:56.610765+00:00"
+    },
+    {
+      "id": "58d2465fdf08",
+      "name": "SolidCraft",
+      "url": "https://www.producthunt.com/products/solidcraft",
+      "source": "Product Hunt AI (feed)",
+      "category": "coding",
+      "tags": [
+        "coding",
+        "agent",
+        "ad"
+      ],
+      "pricing": "Free",
+      "description_it": "Open-source 3D CAD for you and your coding agent\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-26T13:58:56.610822+00:00"
+    },
+    {
+      "id": "6c826b2b8eb1",
+      "name": "Vercel Racing Club",
       "url": "https://www.producthunt.com/products/vercel",
+      "source": "Product Hunt AI (feed)",
+      "category": "marketing",
+      "tags": [
+        "ad"
+      ],
+      "pricing": "Free tier",
+      "description_it": "Race against drivers trained by leading AI models\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-26T13:58:56.610876+00:00"
+    },
+    {
+      "id": "c21581c796ae",
+      "name": "Google Flow Agent",
+      "url": "https://www.producthunt.com/products/google-flow",
+      "source": "Product Hunt AI (feed)",
+      "category": "coding",
+      "tags": [
+        "ide",
+        "chat",
+        "music",
+        "video",
+        "voice"
+      ],
+      "pricing": "Free tier",
+      "description_it": "Make a 60-second video with voice and music in one chat\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-26T13:58:56.610926+00:00"
+    },
+    {
+      "id": "7cb999b55f57",
+      "name": "Figma for ChatGPT",
+      "url": "https://www.producthunt.com/products/figma",
+      "source": "Product Hunt AI (feed)",
+      "category": "chat",
+      "tags": [
+        "code",
+        "chat",
+        "gpt",
+        "design"
+      ],
+      "pricing": "Free tier",
+      "description_it": "Design, spec and hand off to code without leaving ChatGPT\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-26T13:58:56.610985+00:00"
+    },
+    {
+      "id": "3bbbf265686d",
+      "name": "ThinkRail",
+      "url": "https://www.producthunt.com/products/thinkrail",
+      "source": "Product Hunt AI (feed)",
+      "category": "coding",
+      "tags": [
+        "ide",
+        "agent"
+      ],
+      "pricing": "Free tier",
+      "description_it": "the agentic IDE that gets better every time you use it\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-26T13:58:56.611051+00:00"
+    },
+    {
+      "id": "b694bb6fa373",
+      "name": "Loglane",
+      "url": "https://www.producthunt.com/products/polylane",
       "source": "Product Hunt AI (feed)",
       "category": "agent",
       "tags": [
         "agent"
       ],
-      "pricing": "Free tier",
-      "description_it": "Persistent file storage for AI agents without a sandbox\n          \n          \n            Discussion\n            |\n            Link",
+      "pricing": "Free",
+      "description_it": "Free Open Source observability for you and your agents\n          \n          \n            Discussion\n            |\n            Link",
       "rating": 2,
       "featured": false,
-      "discovered_at": "2026-12-25T14:31:05.313862+00:00"
+      "discovered_at": "2026-12-26T13:58:56.611108+00:00"
+    },
+    {
+      "id": "70c3854da646",
+      "name": "Hunted Space 3",
+      "url": "https://www.producthunt.com/products/hunted-space",
+      "source": "Product Hunt AI (feed)",
+      "category": "ricerca",
+      "tags": [
+        "insight"
+      ],
+      "pricing": "Free tier",
+      "description_it": "Your Product Hunt HQ: early stats, insights and dashboards\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-26T13:58:56.611163+00:00"
+    },
+    {
+      "id": "f11c5f2da08e",
+      "name": "HeyMint",
+      "url": "https://www.producthunt.com/products/hey-mint",
+      "source": "Product Hunt AI (feed)",
+      "category": "chat",
+      "tags": [
+        "assistant",
+        "voice"
+      ],
+      "pricing": "Free",
+      "description_it": "Open-source voice assistant that lives in your Mac's notch\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-26T13:58:56.611230+00:00"
     },
     {
       "id": "1c3bf3c2861b",
@@ -405,7 +569,40 @@
       "description_it": "Turn the creative work you repeat into a one-click tool\n          \n          \n            Discussion\n            |\n            Link",
       "rating": 2,
       "featured": false,
-      "discovered_at": "2026-12-25T14:31:05.313966+00:00"
+      "discovered_at": "2026-12-26T13:58:56.611291+00:00"
+    },
+    {
+      "id": "371c488dcb11",
+      "name": "Pushary for Partners",
+      "url": "https://www.producthunt.com/products/pushary",
+      "source": "Product Hunt AI (feed)",
+      "category": "immagini",
+      "tags": [
+        "art",
+        "agent"
+      ],
+      "pricing": "Free tier",
+      "description_it": "Bring users back when your AI agent needs their OK\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-26T13:58:56.611348+00:00"
+    },
+    {
+      "id": "1c4a03c04db6",
+      "name": "LangChain raven",
+      "url": "https://www.producthunt.com/products/langchain",
+      "source": "Product Hunt AI (feed)",
+      "category": "coding",
+      "tags": [
+        "ide",
+        "answer",
+        "agent"
+      ],
+      "pricing": "Free tier",
+      "description_it": "Evaluate agent trajectories with answers tied to evidence\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-26T13:58:56.611410+00:00"
     },
     {
       "id": "e14f1ca99e7e",
@@ -420,7 +617,79 @@
       "description_it": "Self-improving AI agent teams in your own cloud\n          \n          \n            Discussion\n            |\n            Link",
       "rating": 2,
       "featured": false,
-      "discovered_at": "2026-12-25T14:31:05.314043+00:00"
+      "discovered_at": "2026-12-26T13:58:56.611460+00:00"
+    },
+    {
+      "id": "a9e6f88ed2e8",
+      "name": "Key Weave",
+      "url": "https://www.producthunt.com/products/key-weave",
+      "source": "Product Hunt AI (feed)",
+      "category": "altro",
+      "tags": [],
+      "pricing": "Free tier",
+      "description_it": "Offline two-hand piano accompaniment plugin (VST3/AU)\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-26T13:58:56.611497+00:00"
+    },
+    {
+      "id": "f48d3b6f5c00",
+      "name": "Bun 1.5",
+      "url": "https://www.producthunt.com/products/bun-4",
+      "source": "Product Hunt AI (feed)",
+      "category": "coding",
+      "tags": [
+        "javascript",
+        "typescript"
+      ],
+      "pricing": "Free tier",
+      "description_it": "Compile TypeScript and JavaScript to native executables\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-26T13:58:56.611550+00:00"
+    },
+    {
+      "id": "32356511126d",
+      "name": "Comilla",
+      "url": "https://www.producthunt.com/products/comilla",
+      "source": "Product Hunt AI (feed)",
+      "category": "audio",
+      "tags": [
+        "microphone"
+      ],
+      "pricing": "Free tier",
+      "description_it": "Type on your Mac by moving your lips, no microphone\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-26T13:58:56.611600+00:00"
+    },
+    {
+      "id": "19385e28f205",
+      "name": "Vercel Drives",
+      "url": "https://www.producthunt.com/products/vercel",
+      "source": "Product Hunt AI (feed)",
+      "category": "agent",
+      "tags": [
+        "agent"
+      ],
+      "pricing": "Free tier",
+      "description_it": "Persistent file storage for AI agents without a sandbox\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-26T13:58:56.611654+00:00"
+    },
+    {
+      "id": "747a1d8856d2",
+      "name": "Neutrino",
+      "url": "https://www.producthunt.com/products/neutrino-2",
+      "source": "Product Hunt AI (feed)",
+      "category": "altro",
+      "tags": [],
+      "pricing": "Free tier",
+      "description_it": "Frontier 26B reasoning in 4.8GB\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-26T13:58:56.611687+00:00"
     },
     {
       "id": "7e6ca936bc64",
@@ -439,19 +708,6 @@
       "discovered_at": "2026-12-25T14:31:05.314129+00:00"
     },
     {
-      "id": "a9e6f88ed2e8",
-      "name": "Key Weave",
-      "url": "https://www.producthunt.com/products/key-weave",
-      "source": "Product Hunt AI (feed)",
-      "category": "altro",
-      "tags": [],
-      "pricing": "Free tier",
-      "description_it": "Offline two-hand piano accompaniment plugin (VST3/AU)\n          \n          \n            Discussion\n            |\n            Link",
-      "rating": 2,
-      "featured": false,
-      "discovered_at": "2026-12-25T14:31:05.314188+00:00"
-    },
-    {
       "id": "3a20839f0718",
       "name": "Diffkind",
       "url": "https://www.producthunt.com/products/diffkind",
@@ -465,22 +721,6 @@
       "rating": 2,
       "featured": false,
       "discovered_at": "2026-12-25T14:31:05.314262+00:00"
-    },
-    {
-      "id": "f48d3b6f5c00",
-      "name": "Bun 1.5",
-      "url": "https://www.producthunt.com/products/bun-4",
-      "source": "Product Hunt AI (feed)",
-      "category": "coding",
-      "tags": [
-        "javascript",
-        "typescript"
-      ],
-      "pricing": "Free tier",
-      "description_it": "Compile TypeScript and JavaScript to native executables\n          \n          \n            Discussion\n            |\n            Link",
-      "rating": 2,
-      "featured": false,
-      "discovered_at": "2026-12-25T14:31:05.314343+00:00"
     },
     {
       "id": "060059da1772",
@@ -543,66 +783,6 @@
       "rating": 2,
       "featured": false,
       "discovered_at": "2026-12-25T14:31:05.314626+00:00"
-    },
-    {
-      "id": "1c4a03c04db6",
-      "name": "LangChain raven",
-      "url": "https://www.producthunt.com/products/langchain",
-      "source": "Product Hunt AI (feed)",
-      "category": "coding",
-      "tags": [
-        "ide",
-        "answer",
-        "agent"
-      ],
-      "pricing": "Free tier",
-      "description_it": "Evaluate agent trajectories with answers tied to evidence\n          \n          \n            Discussion\n            |\n            Link",
-      "rating": 2,
-      "featured": false,
-      "discovered_at": "2026-12-25T14:31:05.314702+00:00"
-    },
-    {
-      "id": "32356511126d",
-      "name": "Comilla",
-      "url": "https://www.producthunt.com/products/comilla",
-      "source": "Product Hunt AI (feed)",
-      "category": "audio",
-      "tags": [
-        "microphone"
-      ],
-      "pricing": "Free tier",
-      "description_it": "Type on your Mac by moving your lips, no microphone\n          \n          \n            Discussion\n            |\n            Link",
-      "rating": 2,
-      "featured": false,
-      "discovered_at": "2026-12-25T14:31:05.314771+00:00"
-    },
-    {
-      "id": "70c3854da646",
-      "name": "Hunted Space 3",
-      "url": "https://www.producthunt.com/products/hunted-space",
-      "source": "Product Hunt AI (feed)",
-      "category": "ricerca",
-      "tags": [
-        "insight"
-      ],
-      "pricing": "Free tier",
-      "description_it": "Your Product Hunt HQ: early stats, insights and dashboards\n          \n          \n            Discussion\n            |\n            Link",
-      "rating": 2,
-      "featured": false,
-      "discovered_at": "2026-12-25T14:31:05.314847+00:00"
-    },
-    {
-      "id": "747a1d8856d2",
-      "name": "Neutrino",
-      "url": "https://www.producthunt.com/products/neutrino-2",
-      "source": "Product Hunt AI (feed)",
-      "category": "altro",
-      "tags": [],
-      "pricing": "Free tier",
-      "description_it": "Frontier 26B reasoning in 4.8GB\n          \n          \n            Discussion\n            |\n            Link",
-      "rating": 2,
-      "featured": false,
-      "discovered_at": "2026-12-25T14:31:05.314895+00:00"
     },
     {
       "id": "6cbad1292eef",
@@ -4458,21 +4638,6 @@
       "rating": 2,
       "featured": false,
       "discovered_at": "2026-12-12T22:55:32.697440+00:00"
-    },
-    {
-      "id": "31d23650ff05",
-      "name": "GPT",
-      "url": "https://www.producthunt.com/products/openai",
-      "source": "Product Hunt AI (feed)",
-      "category": "chat",
-      "tags": [
-        "gpt"
-      ],
-      "pricing": "Free tier",
-      "description_it": "OpenAI's new flagship that sees, hears and works for hours\n          \n          \n            Discussion\n            |\n            Link",
-      "rating": 2,
-      "featured": false,
-      "discovered_at": "2026-12-12T22:55:32.697482+00:00"
     },
     {
       "id": "e6b6dc2cd159",
