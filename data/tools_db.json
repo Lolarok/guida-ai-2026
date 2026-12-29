@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-28T17:30:02.823434+00:00",
-  "total": 4696,
+  "updated_at": "2026-12-29T15:37:41.080244+00:00",
+  "total": 4716,
   "tools": [
     {
       "name": "Cursor",
@@ -376,6 +376,319 @@
       "description_it": "Genera presentazioni da un prompt. Scegli lo stile, l'AI crea slide professionali. Alternativa AI a PowerPoint.",
       "rating": 3,
       "featured": false
+    },
+    {
+      "id": "10ce5f2abc2e",
+      "name": "Rimlet",
+      "url": "https://www.producthunt.com/products/rimlet",
+      "source": "Product Hunt AI (feed)",
+      "category": "marketing",
+      "tags": [
+        "ad"
+      ],
+      "pricing": "Free tier",
+      "description_it": "Control your Mac from the edges of its trackpad\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-29T15:37:40.853736+00:00"
+    },
+    {
+      "id": "3747b3f68c48",
+      "name": "Trinkets",
+      "url": "https://www.producthunt.com/products/trinkets",
+      "source": "Product Hunt AI (feed)",
+      "category": "immagini",
+      "tags": [
+        "illustration"
+      ],
+      "pricing": "Free tier",
+      "description_it": "Tiny animated SVG illustrations\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-29T15:37:40.853809+00:00"
+    },
+    {
+      "id": "bbef02cf16a3",
+      "name": "Wee Woo",
+      "url": "https://www.producthunt.com/products/wee-woo",
+      "source": "Product Hunt AI (feed)",
+      "category": "altro",
+      "tags": [],
+      "pricing": "Free tier",
+      "description_it": "A security guard for your MacBook\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-29T15:37:40.853850+00:00"
+    },
+    {
+      "id": "8dba4c65382f",
+      "name": "Invofox Field Provenance",
+      "url": "https://www.producthunt.com/products/invofox",
+      "source": "Product Hunt AI (feed)",
+      "category": "altro",
+      "tags": [],
+      "pricing": "Free tier",
+      "description_it": "See where every extracted value came from\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-29T15:37:40.853899+00:00"
+    },
+    {
+      "id": "fb1fb6beac9c",
+      "name": "Perplexity Guardian 1 Decider",
+      "url": "https://www.producthunt.com/products/perplexity-ai",
+      "source": "Product Hunt AI (feed)",
+      "category": "coding",
+      "tags": [
+        "ide",
+        "perplexity",
+        "erp"
+      ],
+      "pricing": "Free tier",
+      "description_it": "A fast security model that scores threats in one pass\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-29T15:37:40.853964+00:00"
+    },
+    {
+      "id": "504327a4b38f",
+      "name": "Nuko",
+      "url": "https://www.producthunt.com/products/nuko",
+      "source": "Product Hunt AI (feed)",
+      "category": "immagini",
+      "tags": [
+        "design",
+        "motion"
+      ],
+      "pricing": "Free tier",
+      "description_it": "AI-friendly browser-based motion design tool\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-29T15:37:40.854019+00:00"
+    },
+    {
+      "id": "e409e8b96ce3",
+      "name": "TinyASR by Telegram",
+      "url": "https://www.producthunt.com/products/telegram-messenger",
+      "source": "Product Hunt AI (feed)",
+      "category": "audio",
+      "tags": [
+        "speech"
+      ],
+      "pricing": "Free tier",
+      "description_it": "Offline speech to text in 75 languages, about 35 MB a model\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-29T15:37:40.854083+00:00"
+    },
+    {
+      "id": "e853228a5eae",
+      "name": "Jife",
+      "url": "https://www.producthunt.com/products/jife",
+      "source": "Product Hunt AI (feed)",
+      "category": "video",
+      "tags": [
+        "subtitle"
+      ],
+      "pricing": "Free tier",
+      "description_it": "Live English subtitles for Japanese TV, on your Google TV\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-29T15:37:40.854142+00:00"
+    },
+    {
+      "id": "bc4ab7683be3",
+      "name": "Geulsoe",
+      "url": "https://www.producthunt.com/products/geulsoe",
+      "source": "Product Hunt AI (feed)",
+      "category": "scrittura",
+      "tags": [
+        "write"
+      ],
+      "pricing": "Free tier",
+      "description_it": "A typewriter diary for 2027 that never leaves your PC\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-29T15:37:40.854199+00:00"
+    },
+    {
+      "id": "f2b913540bd3",
+      "name": "SwapCap",
+      "url": "https://www.producthunt.com/products/swapcap",
+      "source": "Product Hunt AI (feed)",
+      "category": "immagini",
+      "tags": [
+        "visual"
+      ],
+      "pricing": "Free tier",
+      "description_it": "Remap your Mac keyboard visually like swapping keycaps\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-29T15:37:40.854266+00:00"
+    },
+    {
+      "id": "3e2cd6ba3e0f",
+      "name": "Step Code",
+      "url": "https://www.producthunt.com/products/step-3-5-flash",
+      "source": "Product Hunt AI (feed)",
+      "category": "coding",
+      "tags": [
+        "code",
+        "coding",
+        "ask",
+        "agent",
+        "task"
+      ],
+      "pricing": "Free tier",
+      "description_it": "StepFun’s coding agent for long-running tasks\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-29T15:37:40.854340+00:00"
+    },
+    {
+      "id": "fa093dce24e9",
+      "name": "Latte",
+      "url": "https://www.producthunt.com/products/latte",
+      "source": "Product Hunt AI (feed)",
+      "category": "coding",
+      "tags": [
+        "code",
+        "claude"
+      ],
+      "pricing": "Free tier",
+      "description_it": "Queue up Claude Code, close your laptop, go to bed\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-29T15:37:40.854394+00:00"
+    },
+    {
+      "id": "8550d99fd8bb",
+      "name": "Resaved",
+      "url": "https://www.producthunt.com/products/resaved",
+      "source": "Product Hunt AI (feed)",
+      "category": "altro",
+      "tags": [],
+      "pricing": "Free tier",
+      "description_it": "Every post you saved. One library on your Mac\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-29T15:37:40.854433+00:00"
+    },
+    {
+      "id": "36a76788ebf9",
+      "name": "Poolside Desktop Assistant",
+      "url": "https://www.producthunt.com/products/poolside",
+      "source": "Product Hunt AI (feed)",
+      "category": "coding",
+      "tags": [
+        "coding",
+        "ide",
+        "assistant",
+        "agent"
+      ],
+      "pricing": "Free tier",
+      "description_it": "Run multiple coding agents on macOS\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-29T15:37:40.854492+00:00"
+    },
+    {
+      "id": "eeafc05fcf98",
+      "name": "NVIDIA Open Computer Agent (NOCA)",
+      "url": "https://www.producthunt.com/products/nvidia",
+      "source": "Product Hunt AI (feed)",
+      "category": "agent",
+      "tags": [
+        "agent",
+        "automat"
+      ],
+      "pricing": "Free",
+      "description_it": "Open-source AI agent for secure computer automation\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-29T15:37:40.854554+00:00"
+    },
+    {
+      "id": "55c11dd37a6c",
+      "name": "Stint Browser",
+      "url": "https://www.producthunt.com/products/stint",
+      "source": "Product Hunt AI (feed)",
+      "category": "coding",
+      "tags": [
+        "rust",
+        "agent",
+        "ad"
+      ],
+      "pricing": "Free tier",
+      "description_it": "A headless browser in Rust for scripts, crawlers and agents\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-29T15:37:40.854613+00:00"
+    },
+    {
+      "id": "78eaf52b2a9c",
+      "name": "Andromedus",
+      "url": "https://www.producthunt.com/products/andromedus",
+      "source": "Product Hunt AI (feed)",
+      "category": "coding",
+      "tags": [
+        "typescript",
+        "data"
+      ],
+      "pricing": "Free",
+      "description_it": "The open-source realtime database for TypeScript\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-29T15:37:40.854671+00:00"
+    },
+    {
+      "id": "7f0eb3e21904",
+      "name": "Vessel",
+      "url": "https://www.producthunt.com/products/vessel-10",
+      "source": "Product Hunt AI (feed)",
+      "category": "coding",
+      "tags": [
+        "react"
+      ],
+      "pricing": "Free tier",
+      "description_it": "The fastest React framework\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-29T15:37:40.854721+00:00"
+    },
+    {
+      "id": "9d50810a307f",
+      "name": "Claude Saved Logins",
+      "url": "https://www.producthunt.com/products/claude",
+      "source": "Product Hunt AI (feed)",
+      "category": "chat",
+      "tags": [
+        "claude"
+      ],
+      "pricing": "Free tier",
+      "description_it": "Let Claude sign in to websites and keep working for you\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-29T15:37:40.854777+00:00"
+    },
+    {
+      "id": "3b9b6f965ae0",
+      "name": "ClipStyles",
+      "url": "https://www.producthunt.com/products/clipstyles",
+      "source": "Product Hunt AI (feed)",
+      "category": "coding",
+      "tags": [
+        "ide",
+        "editor",
+        "cli",
+        "claude",
+        "video"
+      ],
+      "pricing": "Free tier",
+      "description_it": "The video editor for Claude that makes finished reels\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-29T15:37:40.854825+00:00"
     },
     {
       "id": "e9362501007c",
