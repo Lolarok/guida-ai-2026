@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-30T14:53:39.485763+00:00",
-  "total": 4736,
+  "updated_at": "2026-12-31T15:04:03.104900+00:00",
+  "total": 4744,
   "tools": [
     {
       "name": "Cursor",
@@ -378,6 +378,322 @@
       "featured": false
     },
     {
+      "id": "fd18e0fd1f6e",
+      "name": "Firecrawl People Search",
+      "url": "https://www.producthunt.com/products/extract-by-firecrawl",
+      "source": "Product Hunt AI (feed)",
+      "category": "chat",
+      "tags": [
+        "chat",
+        "gpt",
+        "claude",
+        "search"
+      ],
+      "pricing": "Free tier",
+      "description_it": "Search 250M+ people directly in ChatGPT and Claude\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-31T15:04:02.885813+00:00"
+    },
+    {
+      "id": "b8cde8ceee0f",
+      "name": "blood",
+      "url": "https://www.producthunt.com/products/blood-dav",
+      "source": "Product Hunt AI (feed)",
+      "category": "altro",
+      "tags": [],
+      "pricing": "Free tier",
+      "description_it": "WebDAV in one binary. Written in Blood.\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-31T15:04:02.885871+00:00"
+    },
+    {
+      "id": "2c0b0b22647f",
+      "name": "0security",
+      "url": "https://www.producthunt.com/products/0security",
+      "source": "Product Hunt AI (feed)",
+      "category": "ricerca",
+      "tags": [
+        "find",
+        "agent"
+      ],
+      "pricing": "Free",
+      "description_it": "Open source AI agents that find and fix security holes\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-31T15:04:02.885925+00:00"
+    },
+    {
+      "id": "b557e0b5f854",
+      "name": "Stem Fission by Meta",
+      "url": "https://www.producthunt.com/products/meta",
+      "source": "Product Hunt AI (feed)",
+      "category": "musica",
+      "tags": [
+        "song",
+        "vocal"
+      ],
+      "pricing": "Free tier",
+      "description_it": "Split any song into vocals, drums, bass and the rest\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-31T15:04:02.885980+00:00"
+    },
+    {
+      "id": "fb1841ad24a9",
+      "name": "Notion Custom Blocks",
+      "url": "https://www.producthunt.com/products/notion",
+      "source": "Product Hunt AI (feed)",
+      "category": "coding",
+      "tags": [
+        "ide"
+      ],
+      "pricing": "Free tier",
+      "description_it": "Build your own tools inside Notion by describing them\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-31T15:04:02.886029+00:00"
+    },
+    {
+      "id": "0b19c07a9c66",
+      "name": "ActionMeshV2 by Meta",
+      "url": "https://www.producthunt.com/products/meta",
+      "source": "Product Hunt AI (feed)",
+      "category": "coding",
+      "tags": [
+        "ide",
+        "video",
+        "action"
+      ],
+      "pricing": "Free tier",
+      "description_it": "Turn a video into a moving 3D model\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-31T15:04:02.886074+00:00"
+    },
+    {
+      "id": "295aa59b209c",
+      "name": "Unsloth Creative Studio",
+      "url": "https://www.producthunt.com/products/unsloth",
+      "source": "Product Hunt AI (feed)",
+      "category": "coding",
+      "tags": [
+        "ide",
+        "image",
+        "audio",
+        "video"
+      ],
+      "pricing": "Free tier",
+      "description_it": "Create images, video and audio with local AI\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-31T15:04:02.886129+00:00"
+    },
+    {
+      "id": "2f480b7cba23",
+      "name": "Murror: Practice Care",
+      "url": "https://www.producthunt.com/products/murror",
+      "source": "Product Hunt AI (feed)",
+      "category": "altro",
+      "tags": [],
+      "pricing": "Free tier",
+      "description_it": "Practice giving care, and feel it come back\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-31T15:04:02.886166+00:00"
+    },
+    {
+      "id": "d83b8fd5adb5",
+      "name": "Dingbat",
+      "url": "https://www.producthunt.com/products/dingbat",
+      "source": "Product Hunt AI (feed)",
+      "category": "altro",
+      "tags": [],
+      "pricing": "Free",
+      "description_it": "A free Mac widget that tells you which app just dinged\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-31T15:04:02.886200+00:00"
+    },
+    {
+      "id": "dc0a1bbd5100",
+      "name": "workflou",
+      "url": "https://www.producthunt.com/products/workflou",
+      "source": "Product Hunt AI (feed)",
+      "category": "altro",
+      "tags": [],
+      "pricing": "Free tier",
+      "description_it": "AI wrote your app. Now see how it works.\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-31T15:04:02.886230+00:00"
+    },
+    {
+      "id": "c6229e033a51",
+      "name": "Tesser",
+      "url": "https://www.producthunt.com/products/tesser-2",
+      "source": "Product Hunt AI (feed)",
+      "category": "coding",
+      "tags": [
+        "coding",
+        "agent"
+      ],
+      "pricing": "Free tier",
+      "description_it": "A cloud machine for every coding agent and worktree\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-31T15:04:02.886276+00:00"
+    },
+    {
+      "id": "bf68ee5f9978",
+      "name": "TapeREC",
+      "url": "https://www.producthunt.com/products/taperec-cassette-memo",
+      "source": "Product Hunt AI (feed)",
+      "category": "audio",
+      "tags": [
+        "voice"
+      ],
+      "pricing": "Free tier",
+      "description_it": "A tactile analog cassette voice recorder for iPhone\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-31T15:04:02.886323+00:00"
+    },
+    {
+      "id": "1f8a934f7d21",
+      "name": "GitHub Copilot Automations for JetBrains",
+      "url": "https://www.producthunt.com/products/github-copilot",
+      "source": "Product Hunt AI (feed)",
+      "category": "coding",
+      "tags": [
+        "coding",
+        "ide",
+        "copilot",
+        "git",
+        "github"
+      ],
+      "pricing": "Free tier",
+      "description_it": "Schedule recurring AI coding tasks in JetBrains IDEs\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-31T15:04:02.886362+00:00"
+    },
+    {
+      "id": "60af194a7ddf",
+      "name": "git",
+      "url": "https://www.producthunt.com/products/git-jukebox",
+      "source": "Product Hunt AI (feed)",
+      "category": "coding",
+      "tags": [
+        "git",
+        "github",
+        "song"
+      ],
+      "pricing": "Free tier",
+      "description_it": "Turn your GitHub commits into a cozy little song\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-31T15:04:02.886407+00:00"
+    },
+    {
+      "id": "db8f375cbc4a",
+      "name": "Outpost",
+      "url": "https://www.producthunt.com/products/outpost-7",
+      "source": "Product Hunt AI (feed)",
+      "category": "altro",
+      "tags": [],
+      "pricing": "Free tier",
+      "description_it": "Security for the machines that build software\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-31T15:04:02.886437+00:00"
+    },
+    {
+      "id": "4f45258ca7b0",
+      "name": "Tencent Hy Hypa",
+      "url": "https://www.producthunt.com/products/hunyuan-a13b",
+      "source": "Product Hunt AI (feed)",
+      "category": "agent",
+      "tags": [
+        "coding",
+        "agent",
+        "bot",
+        "ad"
+      ],
+      "pricing": "Free tier",
+      "description_it": "Coding-agent harnesses, adapted to control robots\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-31T15:04:02.886484+00:00"
+    },
+    {
+      "id": "04e5d8d16e80",
+      "name": "Ideogram Canvas",
+      "url": "https://www.producthunt.com/products/ideogram",
+      "source": "Product Hunt AI (feed)",
+      "category": "coding",
+      "tags": [
+        "ide",
+        "image",
+        "video",
+        "workflow"
+      ],
+      "pricing": "Free tier",
+      "description_it": "Build reusable AI workflows for image, video and 3D\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-31T15:04:02.886528+00:00"
+    },
+    {
+      "id": "506eab157193",
+      "name": "AI USB Hub",
+      "url": "https://www.producthunt.com/products/ai-usb-hub",
+      "source": "Product Hunt AI (feed)",
+      "category": "coding",
+      "tags": [
+        "dev",
+        "agent"
+      ],
+      "pricing": "Free tier",
+      "description_it": "Let your AI agent reboot one USB device at a time\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-31T15:04:02.886573+00:00"
+    },
+    {
+      "id": "9cfced164440",
+      "name": "Anvil",
+      "url": "https://www.producthunt.com/products/anvil-9",
+      "source": "Product Hunt AI (feed)",
+      "category": "coding",
+      "tags": [
+        "code",
+        "claude",
+        "agent"
+      ],
+      "pricing": "Free tier",
+      "description_it": "Train open models with Claude Code, Codex, or any agent\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-31T15:04:02.886617+00:00"
+    },
+    {
+      "id": "6abbc20ce0d6",
+      "name": "Magic Middle Click",
+      "url": "https://www.producthunt.com/products/magic-middle-click",
+      "source": "Product Hunt AI (feed)",
+      "category": "coding",
+      "tags": [
+        "cli"
+      ],
+      "pricing": "Free tier",
+      "description_it": "Middle click for the Apple Magic Mouse\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2026-12-31T15:04:02.886660+00:00"
+    },
+    {
       "id": "d725c595872c",
       "name": "Bloodmotion",
       "url": "https://www.producthunt.com/products/bloodmotion",
@@ -411,88 +727,6 @@
       "discovered_at": "2026-12-30T14:53:39.360152+00:00"
     },
     {
-      "id": "bf68ee5f9978",
-      "name": "TapeREC",
-      "url": "https://www.producthunt.com/products/taperec-cassette-memo",
-      "source": "Product Hunt AI (feed)",
-      "category": "audio",
-      "tags": [
-        "voice"
-      ],
-      "pricing": "Free tier",
-      "description_it": "A tactile analog cassette voice recorder for iPhone\n          \n          \n            Discussion\n            |\n            Link",
-      "rating": 2,
-      "featured": false,
-      "discovered_at": "2026-12-30T14:53:39.360227+00:00"
-    },
-    {
-      "id": "04e5d8d16e80",
-      "name": "Ideogram Canvas",
-      "url": "https://www.producthunt.com/products/ideogram",
-      "source": "Product Hunt AI (feed)",
-      "category": "coding",
-      "tags": [
-        "ide",
-        "image",
-        "video",
-        "workflow"
-      ],
-      "pricing": "Free tier",
-      "description_it": "Build reusable AI workflows for image, video and 3D\n          \n          \n            Discussion\n            |\n            Link",
-      "rating": 2,
-      "featured": false,
-      "discovered_at": "2026-12-30T14:53:39.360305+00:00"
-    },
-    {
-      "id": "9cfced164440",
-      "name": "Anvil",
-      "url": "https://www.producthunt.com/products/anvil-9",
-      "source": "Product Hunt AI (feed)",
-      "category": "coding",
-      "tags": [
-        "code",
-        "claude",
-        "agent"
-      ],
-      "pricing": "Free tier",
-      "description_it": "Train open models with Claude Code, Codex, or any agent\n          \n          \n            Discussion\n            |\n            Link",
-      "rating": 2,
-      "featured": false,
-      "discovered_at": "2026-12-30T14:53:39.360377+00:00"
-    },
-    {
-      "id": "1f8a934f7d21",
-      "name": "GitHub Copilot Automations for JetBrains",
-      "url": "https://www.producthunt.com/products/github-copilot",
-      "source": "Product Hunt AI (feed)",
-      "category": "coding",
-      "tags": [
-        "coding",
-        "ide",
-        "copilot",
-        "git",
-        "github"
-      ],
-      "pricing": "Free tier",
-      "description_it": "Schedule recurring AI coding tasks in JetBrains IDEs\n          \n          \n            Discussion\n            |\n            Link",
-      "rating": 2,
-      "featured": false,
-      "discovered_at": "2026-12-30T14:53:39.360439+00:00"
-    },
-    {
-      "id": "db8f375cbc4a",
-      "name": "Outpost",
-      "url": "https://www.producthunt.com/products/outpost-7",
-      "source": "Product Hunt AI (feed)",
-      "category": "altro",
-      "tags": [],
-      "pricing": "Free tier",
-      "description_it": "Security for the machines that build software\n          \n          \n            Discussion\n            |\n            Link",
-      "rating": 2,
-      "featured": false,
-      "discovered_at": "2026-12-30T14:53:39.360496+00:00"
-    },
-    {
       "id": "e9b41bbeea3f",
       "name": "Fumadocs Factory",
       "url": "https://www.producthunt.com/products/fumadocs",
@@ -509,21 +743,6 @@
       "discovered_at": "2026-12-30T14:53:39.360567+00:00"
     },
     {
-      "id": "6abbc20ce0d6",
-      "name": "Magic Middle Click",
-      "url": "https://www.producthunt.com/products/magic-middle-click",
-      "source": "Product Hunt AI (feed)",
-      "category": "coding",
-      "tags": [
-        "cli"
-      ],
-      "pricing": "Free tier",
-      "description_it": "Middle click for the Apple Magic Mouse\n          \n          \n            Discussion\n            |\n            Link",
-      "rating": 2,
-      "featured": false,
-      "discovered_at": "2026-12-30T14:53:39.360636+00:00"
-    },
-    {
       "id": "c30def6b2dd2",
       "name": "YapShelf",
       "url": "https://www.producthunt.com/products/yapshelf",
@@ -538,19 +757,6 @@
       "rating": 2,
       "featured": false,
       "discovered_at": "2026-12-30T14:53:39.360705+00:00"
-    },
-    {
-      "id": "dc0a1bbd5100",
-      "name": "workflou",
-      "url": "https://www.producthunt.com/products/workflou",
-      "source": "Product Hunt AI (feed)",
-      "category": "altro",
-      "tags": [],
-      "pricing": "Free tier",
-      "description_it": "AI wrote your app. Now see how it works.\n          \n          \n            Discussion\n            |\n            Link",
-      "rating": 2,
-      "featured": false,
-      "discovered_at": "2026-12-30T14:53:39.360754+00:00"
     },
     {
       "id": "4bb2155f542c",
@@ -586,36 +792,6 @@
       "discovered_at": "2026-12-30T14:53:39.360886+00:00"
     },
     {
-      "id": "60af194a7ddf",
-      "name": "git",
-      "url": "https://www.producthunt.com/products/git-jukebox",
-      "source": "Product Hunt AI (feed)",
-      "category": "coding",
-      "tags": [
-        "git",
-        "github",
-        "song"
-      ],
-      "pricing": "Free tier",
-      "description_it": "Turn your GitHub commits into a cozy little song\n          \n          \n            Discussion\n            |\n            Link",
-      "rating": 2,
-      "featured": false,
-      "discovered_at": "2026-12-30T14:53:39.360972+00:00"
-    },
-    {
-      "id": "d83b8fd5adb5",
-      "name": "Dingbat",
-      "url": "https://www.producthunt.com/products/dingbat",
-      "source": "Product Hunt AI (feed)",
-      "category": "altro",
-      "tags": [],
-      "pricing": "Free",
-      "description_it": "A free Mac widget that tells you which app just dinged\n          \n          \n            Discussion\n            |\n            Link",
-      "rating": 2,
-      "featured": false,
-      "discovered_at": "2026-12-30T14:53:39.361027+00:00"
-    },
-    {
       "id": "a60da3162049",
       "name": "Wislet",
       "url": "https://www.producthunt.com/products/wislet",
@@ -627,56 +803,6 @@
       "rating": 2,
       "featured": false,
       "discovered_at": "2026-12-30T14:53:39.361074+00:00"
-    },
-    {
-      "id": "506eab157193",
-      "name": "AI USB Hub",
-      "url": "https://www.producthunt.com/products/ai-usb-hub",
-      "source": "Product Hunt AI (feed)",
-      "category": "coding",
-      "tags": [
-        "dev",
-        "agent"
-      ],
-      "pricing": "Free tier",
-      "description_it": "Let your AI agent reboot one USB device at a time\n          \n          \n            Discussion\n            |\n            Link",
-      "rating": 2,
-      "featured": false,
-      "discovered_at": "2026-12-30T14:53:39.361141+00:00"
-    },
-    {
-      "id": "c6229e033a51",
-      "name": "Tesser",
-      "url": "https://www.producthunt.com/products/tesser-2",
-      "source": "Product Hunt AI (feed)",
-      "category": "coding",
-      "tags": [
-        "coding",
-        "agent"
-      ],
-      "pricing": "Free tier",
-      "description_it": "A cloud machine for every coding agent and worktree\n          \n          \n            Discussion\n            |\n            Link",
-      "rating": 2,
-      "featured": false,
-      "discovered_at": "2026-12-30T14:53:39.361208+00:00"
-    },
-    {
-      "id": "4f45258ca7b0",
-      "name": "Tencent Hy Hypa",
-      "url": "https://www.producthunt.com/products/hunyuan-a13b",
-      "source": "Product Hunt AI (feed)",
-      "category": "agent",
-      "tags": [
-        "coding",
-        "agent",
-        "bot",
-        "ad"
-      ],
-      "pricing": "Free tier",
-      "description_it": "Coding-agent harnesses, adapted to control robots\n          \n          \n            Discussion\n            |\n            Link",
-      "rating": 2,
-      "featured": false,
-      "discovered_at": "2026-12-30T14:53:39.361277+00:00"
     },
     {
       "id": "4d9201d36342",
