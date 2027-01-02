@@ -1,6 +1,6 @@
 {
-  "updated_at": "2027-01-01T15:34:51.169792+00:00",
-  "total": 4764,
+  "updated_at": "2027-01-02T14:15:49.619162+00:00",
+  "total": 4775,
   "tools": [
     {
       "name": "Cursor",
@@ -378,20 +378,159 @@
       "featured": false
     },
     {
-      "id": "d50df14b4028",
-      "name": "Graphify",
-      "url": "https://www.producthunt.com/products/graphify-4",
+      "id": "101f98f588fc",
+      "name": "Lusor",
+      "url": "https://www.producthunt.com/products/lusor",
       "source": "Product Hunt AI (feed)",
-      "category": "coding",
+      "category": "agent",
       "tags": [
-        "coding",
         "agent"
       ],
       "pricing": "Free tier",
-      "description_it": "Shared context for your team and AI coding agents\n          \n          \n            Discussion\n            |\n            Link",
+      "description_it": "Let your AI agent use real apps on iPhone and Android\n          \n          \n            Discussion\n            |\n            Link",
       "rating": 2,
       "featured": false,
-      "discovered_at": "2027-01-01T15:34:50.932177+00:00"
+      "discovered_at": "2027-01-02T14:15:49.376920+00:00"
+    },
+    {
+      "id": "44c5d6ccddc1",
+      "name": "Pastry",
+      "url": "https://www.producthunt.com/products/pastry-2",
+      "source": "Product Hunt AI (feed)",
+      "category": "coding",
+      "tags": [
+        "code",
+        "claude",
+        "design"
+      ],
+      "pricing": "Free tier",
+      "description_it": "A Mac design app you share with Claude, Codex and Cursor\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2027-01-02T14:15:49.377053+00:00"
+    },
+    {
+      "id": "d5214508c8dd",
+      "name": "Spotter",
+      "url": "https://www.producthunt.com/products/spotter-7",
+      "source": "Product Hunt AI (feed)",
+      "category": "altro",
+      "tags": [],
+      "pricing": "Free tier",
+      "description_it": "See every window on your Mac, and where it is\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2027-01-02T14:15:49.377130+00:00"
+    },
+    {
+      "id": "a31193c6d3da",
+      "name": "Memo",
+      "url": "https://www.producthunt.com/products/memo-20",
+      "source": "Product Hunt AI (feed)",
+      "category": "agent",
+      "tags": [
+        "agent"
+      ],
+      "pricing": "Free tier",
+      "description_it": "One memory for every agent you use\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2027-01-02T14:15:49.377225+00:00"
+    },
+    {
+      "id": "fe19c40fe6f9",
+      "name": "iClare Mail",
+      "url": "https://www.producthunt.com/products/iclare-mail",
+      "source": "Product Hunt AI (feed)",
+      "category": "coding",
+      "tags": [
+        "cli",
+        "agent",
+        "email"
+      ],
+      "pricing": "Free",
+      "description_it": "Open-source email client with an AI agent you control\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2027-01-02T14:15:49.377318+00:00"
+    },
+    {
+      "id": "9b9cdce07502",
+      "name": "Fluid",
+      "url": "https://www.producthunt.com/products/fluid-8",
+      "source": "Product Hunt AI (feed)",
+      "category": "agent",
+      "tags": [
+        "agent"
+      ],
+      "pricing": "Free tier",
+      "description_it": "GPU machines for AI agents that you can pause and fork\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2027-01-02T14:15:49.377393+00:00"
+    },
+    {
+      "id": "2e6534400f29",
+      "name": "Timbrel",
+      "url": "https://www.producthunt.com/products/timbrel",
+      "source": "Product Hunt AI (feed)",
+      "category": "immagini",
+      "tags": [
+        "art",
+        "song"
+      ],
+      "pricing": "Free tier",
+      "description_it": "Split any song into stems and play your part\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2027-01-02T14:15:49.377486+00:00"
+    },
+    {
+      "id": "951a6cc5b840",
+      "name": "TypeKite",
+      "url": "https://www.producthunt.com/products/typekite",
+      "source": "Product Hunt AI (feed)",
+      "category": "chat",
+      "tags": [
+        "ask"
+      ],
+      "pricing": "Free tier",
+      "description_it": "The AI keyboard that asks before it changes your text\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2027-01-02T14:15:49.377563+00:00"
+    },
+    {
+      "id": "5cf287e5bc7e",
+      "name": "Repertoire",
+      "url": "https://www.producthunt.com/products/repertoire-2",
+      "source": "Product Hunt AI (feed)",
+      "category": "coding",
+      "tags": [
+        "code",
+        "claude",
+        "find"
+      ],
+      "pricing": "Free tier",
+      "description_it": "Find and reuse your Claude Code, Codex and Cursor prompts\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2027-01-02T14:15:49.377645+00:00"
+    },
+    {
+      "id": "2da2355cd39c",
+      "name": "Agent Doctor",
+      "url": "https://www.producthunt.com/products/agent-doctor",
+      "source": "Product Hunt AI (feed)",
+      "category": "agent",
+      "tags": [
+        "agent"
+      ],
+      "pricing": "Free tier",
+      "description_it": "Your AI agent got it wrong. Let a domain expert fix it.\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2027-01-02T14:15:49.377726+00:00"
     },
     {
       "id": "6aa7ba72d7f7",
@@ -407,20 +546,164 @@
       "description_it": "Give your AI agent taste in design\n          \n          \n            Discussion\n            |\n            Link",
       "rating": 2,
       "featured": false,
-      "discovered_at": "2027-01-01T15:34:50.932264+00:00"
+      "discovered_at": "2027-01-02T14:15:49.377793+00:00"
+    },
+    {
+      "id": "f5cf991550c6",
+      "name": "Grumbo",
+      "url": "https://www.producthunt.com/products/grumbo",
+      "source": "Product Hunt AI (feed)",
+      "category": "agent",
+      "tags": [
+        "agent"
+      ],
+      "pricing": "Free tier",
+      "description_it": "A goblin that forces you back to work when your agent’s done\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2027-01-02T14:15:49.377888+00:00"
+    },
+    {
+      "id": "416dc0d40b33",
+      "name": "Metal",
+      "url": "https://www.producthunt.com/products/metal-3",
+      "source": "Product Hunt AI (feed)",
+      "category": "coding",
+      "tags": [
+        "coding",
+        "agent"
+      ],
+      "pricing": "Free tier",
+      "description_it": "Run coding agents in parallel on your Mac\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2027-01-02T14:15:49.377957+00:00"
     },
     {
       "id": "d10a678f7696",
       "name": "Sturdy",
       "url": "https://www.producthunt.com/products/sturdy-2",
       "source": "Product Hunt AI (feed)",
+      "category": "agent",
+      "tags": [
+        "automat",
+        "workflow"
+      ],
+      "pricing": "Free tier",
+      "description_it": "Workflow automation that doesn't crash in production\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2027-01-02T14:15:49.378070+00:00"
+    },
+    {
+      "id": "09c6d863e52d",
+      "name": "Omi TeamUp",
+      "url": "https://www.producthunt.com/products/omi-teamup",
+      "source": "Product Hunt AI (feed)",
       "category": "altro",
       "tags": [],
       "pricing": "Free tier",
-      "description_it": "n8n alternative that doesn't crash in production\n          \n          \n            Discussion\n            |\n            Link",
+      "description_it": "AI teammates with their own computer\n          \n          \n            Discussion\n            |\n            Link",
       "rating": 2,
       "featured": false,
-      "discovered_at": "2027-01-01T15:34:50.932317+00:00"
+      "discovered_at": "2027-01-02T14:15:49.378127+00:00"
+    },
+    {
+      "id": "76d8beeb25ed",
+      "name": "Audial Audio to MIDI",
+      "url": "https://www.producthunt.com/products/audialmusic-ai",
+      "source": "Product Hunt AI (feed)",
+      "category": "musica",
+      "tags": [
+        "audio",
+        "note"
+      ],
+      "pricing": "Free tier",
+      "description_it": "Turn any stem into MIDI. 94% of drum notes right.\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2027-01-02T14:15:49.378199+00:00"
+    },
+    {
+      "id": "1073929c0a66",
+      "name": "Lucebox",
+      "url": "https://www.producthunt.com/products/lucebox",
+      "source": "Product Hunt AI (feed)",
+      "category": "coding",
+      "tags": [
+        "coding",
+        "agent"
+      ],
+      "pricing": "Free tier",
+      "description_it": "Run your coding agents on a box under your desk\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2027-01-02T14:15:49.378267+00:00"
+    },
+    {
+      "id": "d5809997637e",
+      "name": "StarVessel",
+      "url": "https://www.producthunt.com/products/starvessel",
+      "source": "Product Hunt AI (feed)",
+      "category": "coding",
+      "tags": [
+        "coding",
+        "agent"
+      ],
+      "pricing": "Free tier",
+      "description_it": "A coding agent that shows what went into each model request\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2027-01-02T14:15:49.378339+00:00"
+    },
+    {
+      "id": "5d2cdab20e01",
+      "name": "Xiaomi",
+      "url": "https://www.producthunt.com/products/xiaomi",
+      "source": "Product Hunt AI (feed)",
+      "category": "chat",
+      "tags": [
+        "ask",
+        "bot",
+        "task"
+      ],
+      "pricing": "Free tier",
+      "description_it": "One AI model for 200+ real-world robot tasks\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2027-01-02T14:15:49.378407+00:00"
+    },
+    {
+      "id": "6607e8eacf01",
+      "name": "Claude Live Translation",
+      "url": "https://www.producthunt.com/products/claude",
+      "source": "Product Hunt AI (feed)",
+      "category": "chat",
+      "tags": [
+        "claude",
+        "voice"
+      ],
+      "pricing": "Free tier",
+      "description_it": "Turn one phone into a two-way voice translator\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2027-01-02T14:15:49.378481+00:00"
+    },
+    {
+      "id": "d50df14b4028",
+      "name": "Graphify",
+      "url": "https://www.producthunt.com/products/graphify-4",
+      "source": "Product Hunt AI (feed)",
+      "category": "coding",
+      "tags": [
+        "coding",
+        "agent"
+      ],
+      "pricing": "Free tier",
+      "description_it": "Shared context for your team and AI coding agents\n          \n          \n            Discussion\n            |\n            Link",
+      "rating": 2,
+      "featured": false,
+      "discovered_at": "2027-01-01T15:34:50.932177+00:00"
     },
     {
       "id": "cda4d07b6eee",
@@ -438,21 +721,6 @@
       "discovered_at": "2027-01-01T15:34:50.932390+00:00"
     },
     {
-      "id": "f5cf991550c6",
-      "name": "Grumbo",
-      "url": "https://www.producthunt.com/products/grumbo",
-      "source": "Product Hunt AI (feed)",
-      "category": "agent",
-      "tags": [
-        "agent"
-      ],
-      "pricing": "Free tier",
-      "description_it": "A goblin that forces you back to work when your agent’s done\n          \n          \n            Discussion\n            |\n            Link",
-      "rating": 2,
-      "featured": false,
-      "discovered_at": "2027-01-01T15:34:50.932471+00:00"
-    },
-    {
       "id": "c4110842b4b8",
       "name": "Autumn",
       "url": "https://www.producthunt.com/products/autumn-5",
@@ -466,19 +734,6 @@
       "rating": 2,
       "featured": false,
       "discovered_at": "2027-01-01T15:34:50.932538+00:00"
-    },
-    {
-      "id": "09c6d863e52d",
-      "name": "Omi TeamUp",
-      "url": "https://www.producthunt.com/products/omi-teamup",
-      "source": "Product Hunt AI (feed)",
-      "category": "altro",
-      "tags": [],
-      "pricing": "Free tier",
-      "description_it": "AI teammates with their own computer\n          \n          \n            Discussion\n            |\n            Link",
-      "rating": 2,
-      "featured": false,
-      "discovered_at": "2027-01-01T15:34:50.932584+00:00"
     },
     {
       "id": "255cbff4c9e3",
@@ -525,22 +780,6 @@
       "discovered_at": "2027-01-01T15:34:50.932748+00:00"
     },
     {
-      "id": "6607e8eacf01",
-      "name": "Claude Live Translation",
-      "url": "https://www.producthunt.com/products/claude",
-      "source": "Product Hunt AI (feed)",
-      "category": "chat",
-      "tags": [
-        "claude",
-        "voice"
-      ],
-      "pricing": "Free tier",
-      "description_it": "Turn one phone into a two-way voice translator\n          \n          \n            Discussion\n            |\n            Link",
-      "rating": 2,
-      "featured": false,
-      "discovered_at": "2027-01-01T15:34:50.932824+00:00"
-    },
-    {
       "id": "c8773f57bc05",
       "name": "ZipTwig",
       "url": "https://www.producthunt.com/products/ziptwig",
@@ -552,22 +791,6 @@
       "rating": 2,
       "featured": false,
       "discovered_at": "2027-01-01T15:34:50.932862+00:00"
-    },
-    {
-      "id": "d5809997637e",
-      "name": "StarVessel",
-      "url": "https://www.producthunt.com/products/starvessel",
-      "source": "Product Hunt AI (feed)",
-      "category": "coding",
-      "tags": [
-        "coding",
-        "agent"
-      ],
-      "pricing": "Free tier",
-      "description_it": "A coding agent that shows what went into each model request\n          \n          \n            Discussion\n            |\n            Link",
-      "rating": 2,
-      "featured": false,
-      "discovered_at": "2027-01-01T15:34:50.932916+00:00"
     },
     {
       "id": "707c6371528b",
@@ -603,23 +826,6 @@
       "discovered_at": "2027-01-01T15:34:50.933020+00:00"
     },
     {
-      "id": "5d2cdab20e01",
-      "name": "Xiaomi",
-      "url": "https://www.producthunt.com/products/xiaomi",
-      "source": "Product Hunt AI (feed)",
-      "category": "chat",
-      "tags": [
-        "ask",
-        "bot",
-        "task"
-      ],
-      "pricing": "Free tier",
-      "description_it": "One AI model for 200+ real-world robot tasks\n          \n          \n            Discussion\n            |\n            Link",
-      "rating": 2,
-      "featured": false,
-      "discovered_at": "2027-01-01T15:34:50.933069+00:00"
-    },
-    {
       "id": "7dc9ba93d5ae",
       "name": "DevRevenue",
       "url": "https://www.producthunt.com/products/devrevenue",
@@ -634,38 +840,6 @@
       "rating": 2,
       "featured": false,
       "discovered_at": "2027-01-01T15:34:50.933120+00:00"
-    },
-    {
-      "id": "1073929c0a66",
-      "name": "Lucebox",
-      "url": "https://www.producthunt.com/products/lucebox",
-      "source": "Product Hunt AI (feed)",
-      "category": "coding",
-      "tags": [
-        "coding",
-        "agent"
-      ],
-      "pricing": "Free tier",
-      "description_it": "Run your coding agents on a box under your desk\n          \n          \n            Discussion\n            |\n            Link",
-      "rating": 2,
-      "featured": false,
-      "discovered_at": "2027-01-01T15:34:50.933169+00:00"
-    },
-    {
-      "id": "416dc0d40b33",
-      "name": "Metal",
-      "url": "https://www.producthunt.com/products/metal-3",
-      "source": "Product Hunt AI (feed)",
-      "category": "coding",
-      "tags": [
-        "coding",
-        "agent"
-      ],
-      "pricing": "Free tier",
-      "description_it": "Run coding agents in parallel on your Mac\n          \n          \n            Discussion\n            |\n            Link",
-      "rating": 2,
-      "featured": false,
-      "discovered_at": "2027-01-01T15:34:50.933217+00:00"
     },
     {
       "id": "6e00e27ced84",
